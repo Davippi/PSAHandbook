@@ -185,15 +185,17 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       })),
   }
 
-  const width = graph.offsetWidth
-  const height = Math.max(graph.offsetHeight, 250)
+  const isLocalGraph = graph.classList.contains("graph-container")
+  const width = graph.offsetWidth || 248
+  const height = graph.offsetHeight || 258
+  const showAllLocalLabels = isLocalGraph && graphData.nodes.length <= 9
 
   // we virtualize the simulation and use pixi to actually render it
   const simulation: Simulation<NodeData, LinkData> = forceSimulation<NodeData>(graphData.nodes)
     .force("charge", forceManyBody().strength(-100 * repelForce))
     .force("center", forceCenter().strength(centerForce))
     .force("link", forceLink(graphData.links).distance(linkDistance))
-    .force("collide", forceCollide<NodeData>((n) => nodeRadius(n)).iterations(3))
+    .force("collide", forceCollide<NodeData>((n) => nodeRadius(n) + (isLocalGraph ? 12 : 2)).iterations(3))
 
   const radius = (Math.min(width, height) / 2) * 0.8
   if (enableRadial) simulation.force("radial", forceRadial(radius).strength(0.2))
@@ -208,10 +210,16 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     "--dark",
     "--darkgray",
     "--bodyFont",
+    "--psa-graph-node",
+    "--psa-graph-current",
+    "--psa-graph-visited",
+    "--psa-graph-edge",
+    "--psa-graph-edge-active",
+    "--psa-graph-label",
   ] as const
   const computedStyleMap = cssVars.reduce(
     (acc, key) => {
-      acc[key] = getComputedStyle(document.documentElement).getPropertyValue(key)
+      acc[key] = getComputedStyle(document.documentElement).getPropertyValue(key).trim()
       return acc
     },
     {} as Record<(typeof cssVars)[number], string>,
@@ -221,11 +229,11 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   const color = (d: NodeData) => {
     const isCurrent = d.id === slug
     if (isCurrent) {
-      return computedStyleMap["--secondary"]
+      return computedStyleMap["--psa-graph-current"]
     } else if (visited.has(d.id) || d.id.startsWith("tags/")) {
-      return computedStyleMap["--tertiary"]
+      return computedStyleMap["--psa-graph-visited"]
     } else {
-      return computedStyleMap["--gray"]
+      return computedStyleMap["--psa-graph-node"]
     }
   }
 
@@ -233,7 +241,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     const numLinks = graphData.links.filter(
       (l) => l.source.id === d.id || l.target.id === d.id,
     ).length
-    return 2 + Math.sqrt(numLinks)
+    return 3 + Math.sqrt(numLinks) + (d.id === slug ? 2 : 0)
   }
 
   let hoveredNodeId: string | null = null
@@ -286,7 +294,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
         alpha = l.active ? 1 : 0.2
       }
 
-      l.color = l.active ? computedStyleMap["--gray"] : computedStyleMap["--lightgray"]
+      l.color = l.active ? computedStyleMap["--psa-graph-edge-active"] : computedStyleMap["--psa-graph-edge"]
       tweenGroup.add(new Tweened<LinkRenderData>(l).to({ alpha }, 200))
     }
 
@@ -403,11 +411,14 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       interactive: false,
       eventMode: "none",
       text: n.text,
-      alpha: 0,
-      anchor: { x: 0.5, y: 1.2 },
+      alpha: showAllLocalLabels || nodeId === slug ? 1 : 0,
+      anchor: { x: 0.5, y: 0 },
       style: {
         fontSize: fontSize * 15,
-        fill: computedStyleMap["--dark"],
+        fill: computedStyleMap["--psa-graph-label"],
+        wordWrap: isLocalGraph,
+        wordWrapWidth: 112,
+        align: "center",
         fontFamily: computedStyleMap["--bodyFont"],
       },
       resolution: window.devicePixelRatio * 4,
@@ -466,7 +477,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     const linkRenderDatum: LinkRenderData = {
       simulationData: l,
       gfx,
-      color: computedStyleMap["--lightgray"],
+      color: computedStyleMap["--psa-graph-edge"],
       alpha: 1,
       active: false,
     }
@@ -539,13 +550,56 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
           let scaleOpacity = Math.max((scale - 1) / 3.75, 0)
           const activeNodes = nodeRenderData.filter((n) => n.active).flatMap((n) => n.label)
 
-          for (const label of labelsContainer.children) {
-            if (!activeNodes.includes(label)) {
-              label.alpha = scaleOpacity
+          for (const node of nodeRenderData) {
+            if (!activeNodes.includes(node.label)) {
+              node.label.alpha = showAllLocalLabels || node.simulationData.id === slug
+                ? 1
+                : Math.min(scaleOpacity, 1)
             }
           }
         }),
     )
+  }
+
+  // Small local graphs show their names immediately. Position labels around the
+  // actual nodes instead of allowing two adjacent titles to cover each other.
+  type Rect = { left: number; top: number; right: number; bottom: number }
+  const intersects = (a: Rect, b: Rect) =>
+    a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top
+
+  function placeLocalLabels() {
+    const occupied: Rect[] = nodeRenderData.map((n) => {
+      const r = nodeRadius(n.simulationData) + 2
+      const { x, y } = n.gfx.position
+      return { left: x - r, right: x + r, top: y - r, bottom: y + r }
+    })
+    const ordered = [...nodeRenderData].sort((a, b) => {
+      const priority = (n: NodeRenderData) =>
+        n.simulationData.id === hoveredNodeId ? 2 : n.simulationData.id === slug ? 1 : 0
+      return priority(b) - priority(a)
+    })
+    for (const n of ordered) {
+      const { x, y } = n.gfx.position
+      const w = n.label.width
+      const h = n.label.height
+      const r = nodeRadius(n.simulationData) + 5
+      const candidates = [
+        [x - w / 2, y + r],
+        [x - w / 2, y - r - h],
+        [x - r - w, y - h / 2],
+        [x + r, y - h / 2],
+        [x - r - w, y + r],
+        [x + r, y - r - h],
+      ]
+      const rects = candidates.map(([left, top]) => {
+        left = Math.max(5, Math.min(left, width - w - 5))
+        top = Math.max(26, Math.min(top, height - h - 26))
+        return { left, top, right: left + w, bottom: top + h }
+      })
+      const best = rects.find((rect) => !occupied.some((other) => intersects(rect, other))) ?? rects[0]
+      n.label.position.set(best.left + w / 2, best.top)
+      occupied.push({ left: best.left - 2, top: best.top - 2, right: best.right + 2, bottom: best.bottom + 2 })
+    }
   }
 
   let stopAnimation = false
@@ -553,12 +607,14 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     if (stopAnimation) return
     for (const n of nodeRenderData) {
       const { x, y } = n.simulationData
-      if (!x || !y) continue
+      if (x === undefined || y === undefined) continue
       n.gfx.position.set(x + width / 2, y + height / 2)
       if (n.label) {
-        n.label.position.set(x + width / 2, y + height / 2)
+        n.label.position.set(x + width / 2, y + height / 2 + nodeRadius(n.simulationData) + 4)
       }
     }
+
+    if (showAllLocalLabels) placeLocalLabels()
 
     for (const l of linkRenderData) {
       const linkData = l.simulationData
@@ -577,6 +633,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   requestAnimationFrame(animate)
   return () => {
     stopAnimation = true
+    simulation.stop()
     app.destroy()
   }
 }

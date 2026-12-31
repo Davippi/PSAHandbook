@@ -1,0 +1,59 @@
+"""Fail builds missing any currently published note. Generate exact canonical sitemap and legacy 301s."""
+from pathlib import Path
+from urllib.parse import urlsplit,unquote,unquote_plus,quote
+from html.parser import HTMLParser
+import xml.etree.ElementTree as ET
+import json,os
+ROOT=Path(__file__).resolve().parents[1]
+DIST=ROOT/'dist'
+legacy=json.loads((ROOT/'migration/legacy-urls.json').read_text())
+index=json.loads((DIST/'static/contentIndex.json').read_text())
+byfile={v['filePath']:slug for slug,v in index.items()}
+mode=os.environ.get('PSA_BUILD_MODE','staging')
+host='docs.primesystemsacademy.com' if mode=='production' else os.environ.get('PSA_STAGING_HOST','psa-quartz-staging.invalid')
+class Page(HTMLParser):
+    def __init__(self):super().__init__();self.canonicals=[];self.robots=''
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='link' and a.get('rel')=='canonical':self.canonicals.append(a.get('href'))
+        if tag=='meta' and a.get('name')=='robots':self.robots=a.get('content','')
+missing=[v for v in legacy.values() if v not in byfile]
+if missing and os.environ.get('PSA_REQUIRE_ALL_LEGACY','1')=='1':raise SystemExit(f'{len(missing)} published notes missing from build: {missing[:15]}')
+redirects={};canonical_by_legacy={};all_canonicals={}
+for path,slug in byfile.items():
+    disk=DIST/(slug+'.html')
+    if not disk.is_file():raise SystemExit('Missing emitted page '+str(disk))
+    page=Page();page.feed(disk.read_text())
+    assert len(page.canonicals)==1,(path,page.canonicals)
+    url=page.canonicals[0]
+    assert urlsplit(url).scheme=='https' and urlsplit(url).netloc==host,(path,url)
+    assert url not in all_canonicals.values(),('duplicate canonical',path,url)
+    assert ('noindex' not in page.robots if mode=='production' else 'noindex' in page.robots),(path,page.robots)
+    all_canonicals[path]=url
+for old,path in legacy.items():
+    if path not in all_canonicals:continue # intentionally unpublished after cutover
+    new=all_canonicals[path]
+    old_path=urlsplit(old).path
+    new_path=urlsplit(new).path
+    canonical_by_legacy[old]=new
+    decoded=unquote_plus(old_path)
+    for variant in {old_path,quote(decoded,safe="/-._~")}:
+        if unquote(variant)==unquote(new_path):continue
+        if variant in redirects and redirects[variant]!=new_path:raise SystemExit('Ambiguous redirect '+variant)
+        redirects[variant]=new_path
+# Include old Welcome and all exact historic plus-space URL paths. No chain or loop.
+assert len(redirects)<=2000, f'{len(redirects)} redirects exceeds Cloudflare Pages static limit'
+assert not any(dst in redirects for dst in redirects.values()),'Redirect chain detected'
+(DIST/'_redirects').write_text(''.join(f'{a} {b} 301\n' for a,b in sorted(redirects.items())))
+# Sitemap uses the canonical URL emitted in each real content page, rather than a second URL serializer.
+# Do not invent lastmod dates from migration file timestamps.
+ns='http://www.sitemaps.org/schemas/sitemap/0.9'
+ET.register_namespace('',ns)
+root=ET.Element(f'{{{ns}}}urlset')
+for url in sorted(all_canonicals.values()):
+    ET.SubElement(ET.SubElement(root,f'{{{ns}}}url'),f'{{{ns}}}loc').text=url
+ET.ElementTree(root).write(DIST/'sitemap.xml',encoding='utf-8',xml_declaration=True)
+summary={'mode':mode,'host':host,'current_published_notes':len(legacy),'built_notes':len(byfile),'canonical_count':len(all_canonicals),'legacy_redirects':len(redirects),'missing':missing}
+(ROOT/'migration/build-check.json').write_text(json.dumps(summary,indent=2))
+(ROOT/'migration/url-map.json').write_text(json.dumps(canonical_by_legacy,indent=2,ensure_ascii=False))
+print(json.dumps(summary))

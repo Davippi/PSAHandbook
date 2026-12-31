@@ -1,0 +1,3602 @@
+[
+  {
+    "source": "0. Private/Attachments/Corona Discharge Glow.png",
+    "dest": "content/_media/197a57a1c337-Corona-Discharge-Glow.png",
+    "sha256": "8a89f4f118224e425da70870d576a2889b0e3e0a27e374c3e1d660c3adf76a93",
+    "bytes": 3675754
+  },
+  {
+    "source": "0. Private/Attachments/Screen Recording 2025-11-23 at 7.22.58 PM.gif",
+    "dest": "content/_media/5ab56a27a70c-Screen-Recording-2025-11-23-at-7.22.58-PM.gif",
+    "sha256": "60d299f73d98b1b488f3346af89fe20eabc1406ee3964a14b344cbd4abc12ff1",
+    "bytes": 433037
+  },
+  {
+    "source": "0. Private/Attachments/The Three Core Functions of Switchgear - visual selection.png",
+    "dest": "content/_media/6759b7a4c682-The-Three-Core-Functions-of-Switchgear---visual-selection.png",
+    "sha256": "a334370b2c5734ff5b0cab4db9e1187a6e7057230b2656e9c86d3f93bcf4caa3",
+    "bytes": 121413
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Earth Testing - Fall-of-potential sweep.png",
+    "dest": "content/_media/ada9aefa1273-PSA---Earth-Testing---Fall-of-potential-sweep.png",
+    "sha256": "35fc1c00fe28ba21636a0540f730dfd530280843c54513ecf964c3787c79cdd5",
+    "bytes": 54534
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Earth Testing - Four-pin soil survey.png",
+    "dest": "content/_media/264cef8c2c27-PSA---Earth-Testing---Four-pin-soil-survey.png",
+    "sha256": "6416d745f197f67cea788924d1a5280cf5dbe5354abdfb7a01e680d1e9cb1c1e",
+    "bytes": 48682
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Earth Testing - Large-grid slope method.png",
+    "dest": "content/_media/3d4ce8b12fdf-PSA---Earth-Testing---Large-grid-slope-method.png",
+    "sha256": "5cf9c613e1ff7cdbb0d53e4c714bb85135df7a7e240914fa868931ae62a62a46",
+    "bytes": 58291
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Earth Testing - Selective ground test.png",
+    "dest": "content/_media/0e996d41cd3a-PSA---Earth-Testing---Selective-ground-test.png",
+    "sha256": "82f833fb3dc08e1dd49687a8af210d508a7b1aecdb45d9be70c05239688460a0",
+    "bytes": 62208
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Earth Testing - Stakeless clamp test.png",
+    "dest": "content/_media/76bdd9522620-PSA---Earth-Testing---Stakeless-clamp-test.png",
+    "sha256": "50bdd8a768f9457e91da1733492e445f15d2b353b88b6811dc0e99d1efa447fa",
+    "bytes": 57067
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Earth Testing - Step and touch potential.png",
+    "dest": "content/_media/42ee1bfe97be-PSA---Earth-Testing---Step-and-touch-potential.png",
+    "sha256": "16aa7e29c1db2acd85a57a227c4c7ad444c56b47cc8c314740989d492628a55d",
+    "bytes": 48451
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Earth Testing - Two-point earth test.png",
+    "dest": "content/_media/8de10dd748ab-PSA---Earth-Testing---Two-point-earth-test.png",
+    "sha256": "ec3e383c882f6cc519c8d886d215520b0fcc099627ebec3e1ece59fd83bd4135",
+    "bytes": 53844
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Ground Lab - 01 Evidence map.png",
+    "dest": "content/_media/f1cd5dc5e8cc-PSA---Ground-Lab---01-Evidence-map.png",
+    "sha256": "72c8d0b35ab55b25b0393000e1c581db831bf80cfe40a13bf517d32d4e661963",
+    "bytes": 127324
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Ground Lab - 02 Case fault loop.png",
+    "dest": "content/_media/00deff06f2f1-PSA---Ground-Lab---02-Case-fault-loop.png",
+    "sha256": "0dc54dd652b899955e313c612cd8ef69d7f12e6bf7c9e06d00da418a439eaad5",
+    "bytes": 119429
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Ground Lab - 03 Return paths.png",
+    "dest": "content/_media/cd728339ec89-PSA---Ground-Lab---03-Return-paths.png",
+    "sha256": "65684efa2f3a15b0028c642dc34101986e5ff3f5cd6ac5e2fbc4b65f131b4e36",
+    "bytes": 128336
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Ground Lab - 04 Wenner array.png",
+    "dest": "content/_media/41e152d78086-PSA---Ground-Lab---04-Wenner-array.png",
+    "sha256": "ad79fe450edc36039fd8e46422e7e26196a510e1821afb0f6d7edeb30e3fa78b",
+    "bytes": 83266
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Ground Lab - 05 Soil profile.png",
+    "dest": "content/_media/ad87f4a570dd-PSA---Ground-Lab---05-Soil-profile.png",
+    "sha256": "735d2eeb63e7a64d8c958b97fad7d59da8c7fb97622280d7902d317c01e35810",
+    "bytes": 113725
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Ground Lab - 06 Probe sweep.png",
+    "dest": "content/_media/a7fd6f065ccf-PSA---Ground-Lab---06-Probe-sweep.png",
+    "sha256": "97be8ff6348033e3cd99194b350a684b35525da67c8188578c93681f3e8137e3",
+    "bytes": 138638
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Ground Lab - 07 Bond readings.png",
+    "dest": "content/_media/4cb54920f0ed-PSA---Ground-Lab---07-Bond-readings.png",
+    "sha256": "62d2ce96725a42a3ba9d00ad6ea6979171a3cdbc758850a261ee9b892e22f2a3",
+    "bytes": 138327
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Ground Lab - 08 Residual timing.png",
+    "dest": "content/_media/e4956d62c5d5-PSA---Ground-Lab---08-Residual-timing.png",
+    "sha256": "6ee2e37bc7a481080d1c62e25b9c2d33ca6e458b3630a386d5681e4aa224ac35",
+    "bytes": 137011
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Ground Lab - 09 Trip path.png",
+    "dest": "content/_media/3cd45c94dcb0-PSA---Ground-Lab---09-Trip-path.png",
+    "sha256": "2e10106494672c1a71b73ee01085ab680dde7d05576a9709f8836129602b0c09",
+    "bytes": 127354
+  },
+  {
+    "source": "Electrical Theory/G. Grounding and Bonding/4. Power Lab/Illustrations/PSA - Ground Lab - 10 Recloser review.png",
+    "dest": "content/_media/0de870bb3466-PSA---Ground-Lab---10-Recloser-review.png",
+    "sha256": "ec0e0a672b2ee99c2579bb3252ac96065e466692fb58bbedbf018bf365f412a9",
+    "bytes": 149365
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - AF 01 - Arc flash study outputs.png",
+    "dest": "content/_media/b41d2956ac92-PSA---AF-01---Arc-flash-study-outputs.png",
+    "sha256": "d1c39841068b7b4f85f6ccc8d641dd60d82eca50be5dec4727f597ff0d8f0295",
+    "bytes": 93430
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - AF 02 - Arc flash case inputs.png",
+    "dest": "content/_media/7ed1221dc2e3-PSA---AF-02---Arc-flash-case-inputs.png",
+    "sha256": "1145de1b4ebfe3c2f7571dc4ec16f9ccdec8f171194a0ac9abf00f956b2052d1",
+    "bytes": 86136
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - AF 03 - Arcing current and clearing response.png",
+    "dest": "content/_media/9673ee9103fc-PSA---AF-03---Arcing-current-and-clearing-response.png",
+    "sha256": "27573eb20cf730f7a8114491be80cdefce02f210ac4ba65be8e97872e349dc18",
+    "bytes": 73242
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - AF 04 - Working distance and arc flash boundary.png",
+    "dest": "content/_media/92eca30dfa12-PSA---AF-04---Working-distance-and-arc-flash-boundary.png",
+    "sha256": "95c390057a2bbd1cf94f242df389a037bab1d8c3e84e146c4b2b73822ad18757",
+    "bytes": 82882
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - AF 05 - Compare the governing arc flash cases.png",
+    "dest": "content/_media/200d08a6f817-PSA---AF-05---Compare-the-governing-arc-flash-cases.png",
+    "sha256": "626f08ca4c6b632d3a892a15ab1a5771c9a7a7e2a42efa8e28f6379a9fde671a",
+    "bytes": 88194
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - AF 06 - Trace the label to the study record.png",
+    "dest": "content/_media/e66f113dd245-PSA---AF-06---Trace-the-label-to-the-study-record.png",
+    "sha256": "5efc2f488928de6fef915611588d13d0dc2513f5f446e6ba10adebc5f5777135",
+    "bytes": 85262
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - AF 07 - Arc flash study change and review triggers.png",
+    "dest": "content/_media/de9f2fed0278-PSA---AF-07---Arc-flash-study-change-and-review-triggers.png",
+    "sha256": "cb8201b12fa651674061b0a66cd3a0b44343ea2627b04232d374f37e0eaa966f",
+    "bytes": 103095
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - Branch current phasors.png",
+    "dest": "content/_media/acac3289ae7e-PSA---Branch-current-phasors.png",
+    "sha256": "558a6a11baf5cd49ab8b1ab64bba3f106295bea45a8fae7fd632e794a2ead7e5",
+    "bytes": 116886
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CA 01 - System overview.png",
+    "dest": "content/_media/6660ca89fae0-PSA---CA-01---System-overview.png",
+    "sha256": "2a643a1221118cf4d30264e1bed5d1898e419f482abc25746dfb883d61053649",
+    "bytes": 113181
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CA 02 - Bit mask.png",
+    "dest": "content/_media/0a67e58b2e95-PSA---CA-02---Bit-mask.png",
+    "sha256": "2f21eed6e88de92ed6cec51fb2cb31199ded3ba635e446afeefed81fba594fb2",
+    "bytes": 109127
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CA 03 - Memory map.png",
+    "dest": "content/_media/904e722ce568-PSA---CA-03---Memory-map.png",
+    "sha256": "48fbf2d698d5bc69bd1c5abbe29405bd5a347b0027322bf4eb99e302ae0dd3e7",
+    "bytes": 139666
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CA 04 - Bus transfers.png",
+    "dest": "content/_media/87a3f155db8b-PSA---CA-04---Bus-transfers.png",
+    "sha256": "4567f2056755083081a15f683f819244aca3c6ac12a087f4d61ad53a3830493b",
+    "bytes": 133916
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CA 05 - Status polling.png",
+    "dest": "content/_media/47bc7aa6fa76-PSA---CA-05---Status-polling.png",
+    "sha256": "4d74d283ec62f779cd762a64a25134a11daa71c277f889bca488e44bf2267abd",
+    "bytes": 130578
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CBS 01 - Operating mechanism.png",
+    "dest": "content/_media/82391ddb2d60-PSA---CBS-01---Operating-mechanism.png",
+    "sha256": "890b9b4816d53f27cc62704a9d040f7fb548ba932218425822b64f291bfe9e13",
+    "bytes": 124498
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CBS 02 - Interruption sequence.png",
+    "dest": "content/_media/c20f88a98ecc-PSA---CBS-02---Interruption-sequence.png",
+    "sha256": "b0032e996d05488da15426bd834b709559337567b7cbcb8f58088932ecdda7b3",
+    "bytes": 154351
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CBS 03 - Ratings.png",
+    "dest": "content/_media/b7fc2c5b9a33-PSA---CBS-03---Ratings.png",
+    "sha256": "41e30362be39c829115bdc81a3efac660375d979f030f7eb33aeb8d9209f5bd1",
+    "bytes": 151056
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CBS 04 - Trip functions.png",
+    "dest": "content/_media/08d6069efcca-PSA---CBS-04---Trip-functions.png",
+    "sha256": "1bafb51678b7bf58ac9a0a007f017c66bbb49fc2e47f3e6a9facb3d8146ddb21",
+    "bytes": 129769
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CBS 05 - Assembly compartments.png",
+    "dest": "content/_media/454e4b6132ec-PSA---CBS-05---Assembly-compartments.png",
+    "sha256": "5ad808b3af66b80152f4b243f43b8f51098dd51fee23ae49d435090ac014fc9e",
+    "bytes": 150172
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CBS 06 - Drawout positions.png",
+    "dest": "content/_media/2dd64bbcc6ef-PSA---CBS-06---Drawout-positions.png",
+    "sha256": "d760c56cab7862c807ac829cd01b60986f9795c360e27e671684dac55f9f02e1",
+    "bytes": 151893
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CBS 07 - Anti-pump.png",
+    "dest": "content/_media/62d5d62af89e-PSA---CBS-07---Anti-pump.png",
+    "sha256": "e94fb271edaf353e3a2c074ad732fe26f9b43dfc1706685623eb7beeb254e986",
+    "bytes": 150567
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CBS 08 - Internal arc performance.png",
+    "dest": "content/_media/19df54778555-PSA---CBS-08---Internal-arc-performance.png",
+    "sha256": "876f974c9b3e11a89e6b51a5f2954d04e68aba6dd534b536733f8f4276d64873",
+    "bytes": 138525
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CBS 09 - Contact travel and timing.png",
+    "dest": "content/_media/4f1eb4868b11-PSA---CBS-09---Contact-travel-and-timing.png",
+    "sha256": "704af81eb1b3e37917299e5a5018441af97d60ad384d3bd81dae38c07969b4bb",
+    "bytes": 125028
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CBS 10 - Breaker test record.png",
+    "dest": "content/_media/56bc7f39a11d-PSA---CBS-10---Breaker-test-record.png",
+    "sha256": "18171606119f558c62a61dab55a16b577d000018de5a80d95a50ba96411ee34c",
+    "bytes": 147702
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CC 01 - Carry chain.png",
+    "dest": "content/_media/ad3bd9df76d8-PSA---CC-01---Carry-chain.png",
+    "sha256": "66ffc4cb099d863603fed56b51c7fbf27451e55b8ec3b539494252be39e8ede1",
+    "bytes": 92972
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CC 02 - Priority encoder.png",
+    "dest": "content/_media/ab1a7288ddbe-PSA---CC-02---Priority-encoder.png",
+    "sha256": "4acc099779a2eba6c9916d7a96f6df73269737e58112e4e110ed9477acdab2c3",
+    "bytes": 108532
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CC 03 - Address decoding.png",
+    "dest": "content/_media/c2f55c69d35a-PSA---CC-03---Address-decoding.png",
+    "sha256": "ed34707ead3510ac1ad78e80dd590a320180addf60c002e0fe4c5641dbc02243",
+    "bytes": 98899
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CC 04 - Selector tree.png",
+    "dest": "content/_media/6899e55813b1-PSA---CC-04---Selector-tree.png",
+    "sha256": "f3a4876c9982eef346e53ef906615f9e16899f4f2b304be32370b85f5e67d8e6",
+    "bytes": 116759
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CC 05 - Data distribution.png",
+    "dest": "content/_media/aa2fa04098a3-PSA---CC-05---Data-distribution.png",
+    "sha256": "98ca83aa62679023827df4a89373567b9351e38bd7aa9babe56705136377f844",
+    "bytes": 116059
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 001 - What is Potential Difference.png",
+    "dest": "content/_media/a6328894ce9e-PSA---CNT-001---What-is-Potential-Difference.png",
+    "sha256": "7453b642e9ed5216d433665a07c169881e7a65e116a86213c154ca5a5c97df4a",
+    "bytes": 91391
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 002 - Free Electrons and Current Flow.png",
+    "dest": "content/_media/2057bdc28004-PSA---CNT-002---Free-Electrons-and-Current-Flow.png",
+    "sha256": "e778be4c3ac3bbda3f487ff2cf3a57cd2eb24e039502cc0c1a05e787edda9fe5",
+    "bytes": 96990
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 003 - What is Resistance.png",
+    "dest": "content/_media/5284adbd27a2-PSA---CNT-003---What-is-Resistance.png",
+    "sha256": "93a1770814729bfb1de1e6c913514d1f90b0816b62115c9613999c69474ee22b",
+    "bytes": 101652
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 004 - Factors Affecting Resistance.png",
+    "dest": "content/_media/73b8d87427b0-PSA---CNT-004---Factors-Affecting-Resistance.png",
+    "sha256": "292194491dfe4c1a0934ad4ea1f7b7aa9698b2eab0ecd980a395b6b58fc7071c",
+    "bytes": 96941
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 005 - Understanding a Simple Circuit.png",
+    "dest": "content/_media/175ebd564c8e-PSA---CNT-005---Understanding-a-Simple-Circuit.png",
+    "sha256": "b2895075bf11fb0bc97126f07ea4f597b0e0b50b69a3a4ea5c0a2ff14876a272",
+    "bytes": 119891
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 007 - What is Electrical Power.png",
+    "dest": "content/_media/585283efefc2-PSA---CNT-007---What-is-Electrical-Power.png",
+    "sha256": "ae0e2b7a6002730e44b01536e7ddeeb4b7c7d041ab7bf1f2cc10fc1bb21ed677",
+    "bytes": 110154
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 008 - Power Calculations and Practical Uses.png",
+    "dest": "content/_media/c2cda2ad8cef-PSA---CNT-008---Power-Calculations-and-Practical-Uses.png",
+    "sha256": "0661f2e4ef936dff077967c0a02a1993947224844960cc25fcae003ac6ceccb6",
+    "bytes": 119321
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 009 - Building Simple Circuits.png",
+    "dest": "content/_media/b67e20063e33-PSA---CNT-009---Building-Simple-Circuits.png",
+    "sha256": "9d97b4a451562d70e815241952e61dbd22822457e0e7961a4f5800be526578bf",
+    "bytes": 98826
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 010 - What is Circuit Analysis.png",
+    "dest": "content/_media/d74b925a0ea4-PSA---CNT-010---What-is-Circuit-Analysis.png",
+    "sha256": "8fbe5cdde6d77ea96e50c98f59c88373578592d28f1da6ea6d4f92c26d616d33",
+    "bytes": 82353
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 011 - Why DC Comes First.png",
+    "dest": "content/_media/575166af8936-PSA---CNT-011---Why-DC-Comes-First.png",
+    "sha256": "60ece58c0260aef21c170abefee79411e248a732700f508defd7c6861e469241",
+    "bytes": 102721
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 012 - Review of Voltage Current Resistance.png",
+    "dest": "content/_media/cbca1def6b0d-PSA---CNT-012---Review-of-Voltage-Current-Resistance.png",
+    "sha256": "fad751676832df69e93f8edc725ffb94179f8a7360de42301cfecb0f84e962b5",
+    "bytes": 91227
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 013 - Review of Simple Circuits.png",
+    "dest": "content/_media/e4fb9f3a6454-PSA---CNT-013---Review-of-Simple-Circuits.png",
+    "sha256": "067f7a84ef4928a9af187285785750f942d8ffb3620bf40f82de8fc4a6a1f649",
+    "bytes": 103907
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 015 - Current in Series Circuits.png",
+    "dest": "content/_media/929a664cb93d-PSA---CNT-015---Current-in-Series-Circuits.png",
+    "sha256": "ccad2de24242def366988c64b4504ada9f98cf3f3a8a45f5516da439aa1b4251",
+    "bytes": 93480
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 016 - Voltage Distribution in Series Circuits.png",
+    "dest": "content/_media/63cf50f9333e-PSA---CNT-016---Voltage-Distribution-in-Series-Circuits.png",
+    "sha256": "caebe0fb2b53b5e89077c59228f4764ec75e0bf3223f621a31175af0218858be",
+    "bytes": 118301
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 017 - Resistance in Series Circuits.png",
+    "dest": "content/_media/0693385cd62c-PSA---CNT-017---Resistance-in-Series-Circuits.png",
+    "sha256": "4964d11f916ab78033cf6b589cddaecbd2fc618e893551d41f4164e861b2260c",
+    "bytes": 100787
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 018 - Power in Parallel Circuits.png",
+    "dest": "content/_media/41cf2856a2bc-PSA---CNT-018---Power-in-Parallel-Circuits.png",
+    "sha256": "cab59ec1b12464a3ae1faf566c8b782b319da49c453c61fd3c16a59421defc45",
+    "bytes": 95963
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 019 - Current Divider Rule.png",
+    "dest": "content/_media/3ba118306170-PSA---CNT-019---Current-Divider-Rule.png",
+    "sha256": "4ddcf872393dcb02f033a9dcd6c79ef69372b9bed3fc6e237a77a7f5f1d41b87",
+    "bytes": 89605
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 020 - Parallel Circuit Calculations.png",
+    "dest": "content/_media/6e8f6dd77744-PSA---CNT-020---Parallel-Circuit-Calculations.png",
+    "sha256": "acd88e91e60c70cacf18f715653af8d33831b86cff97184b46cbdd324ce7893e",
+    "bytes": 98162
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 021 - Parallel Loads in Real Systems.png",
+    "dest": "content/_media/f01aa80e4a58-PSA---CNT-021---Parallel-Loads-in-Real-Systems.png",
+    "sha256": "9fd6769670089de5a05f55aafd5b092fbb7d77d5ea0c0371008faf4b2375236c",
+    "bytes": 112275
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 022 - What is a Series Parallel Circuit.png",
+    "dest": "content/_media/860bf58c0e78-PSA---CNT-022---What-is-a-Series-Parallel-Circuit.png",
+    "sha256": "b3c8e98be90e0299e93a0fa8adb8fc1ab0da473ed3f9df59dc3196aafae2fae7",
+    "bytes": 94334
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 023 - Identifying Series Portions.png",
+    "dest": "content/_media/7f4128d90d75-PSA---CNT-023---Identifying-Series-Portions.png",
+    "sha256": "5352b0ef1980661fe86f9fad2973935faf2b4c4082de3b506c2d7e103de78fb1",
+    "bytes": 103305
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 024 - Identifying Parallel Portions.png",
+    "dest": "content/_media/55027a635f38-PSA---CNT-024---Identifying-Parallel-Portions.png",
+    "sha256": "9c24ed9ace69f194ee444545d2c25fc1039996067a922563e8d2719152590c3a",
+    "bytes": 103474
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 025 - Step by Step Reduction Method.png",
+    "dest": "content/_media/7bfbef3a712c-PSA---CNT-025---Step-by-Step-Reduction-Method.png",
+    "sha256": "b6c6f06cd3fdd8d31643cc7fe778ff625960f0359431e15f1a5226ada483ee32",
+    "bytes": 104414
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 026 - Equivalent Resistance.png",
+    "dest": "content/_media/ad036ff9e776-PSA---CNT-026---Equivalent-Resistance.png",
+    "sha256": "31e8a3d6ece621ea9662cb6a497daf9f734544581e612d298220c3851f8d805e",
+    "bytes": 103259
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 027 - Voltage and Current Calculations.png",
+    "dest": "content/_media/981042b481a4-PSA---CNT-027---Voltage-and-Current-Calculations.png",
+    "sha256": "3c5237bb1e3a979d3c4a4e64772c925a9d460ea7da0e61d3756a55e4351ed682",
+    "bytes": 103569
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 028 - Power in Series Parallel Circuits.png",
+    "dest": "content/_media/3a664b3f8fb9-PSA---CNT-028---Power-in-Series-Parallel-Circuits.png",
+    "sha256": "aca16bbbdae1ef05ca693e66dc3b41c336b0be2c7082257d5fd7369030a73bae",
+    "bytes": 101626
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 029 - Real Examples in Panels and Lighting.png",
+    "dest": "content/_media/d2ebad2a6a7e-PSA---CNT-029---Real-Examples-in-Panels-and-Lighting.png",
+    "sha256": "7a8d544a8e88474a4d86599b67acb8618f2abd317973fec7dae3038fed53b9da",
+    "bytes": 105137
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 030 - Introduction to Kirchhoffs Laws.png",
+    "dest": "content/_media/ccb59b436627-PSA---CNT-030---Introduction-to-Kirchhoffs-Laws.png",
+    "sha256": "69bcf1179693d101d43ea10482b53ae1ca61648e7f3ca025b786c8836eca2579",
+    "bytes": 105308
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 031 - Kirchhoffs Voltage Law KVL.png",
+    "dest": "content/_media/137b2799dff3-PSA---CNT-031---Kirchhoffs-Voltage-Law-KVL.png",
+    "sha256": "60444d2386f907aa23923cacbaa6c4c74dcf182e03178cf4e7eec156747a7ff1",
+    "bytes": 108903
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 032 - KVL Example Circuits.png",
+    "dest": "content/_media/f2104f1e74dd-PSA---CNT-032---KVL-Example-Circuits.png",
+    "sha256": "2ad3b04622c003b8729e104113e686a3c9a83b280de56b772199f605837a348e",
+    "bytes": 106479
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 033 - Kirchhoffs Current Law KCL.png",
+    "dest": "content/_media/6179508b48a1-PSA---CNT-033---Kirchhoffs-Current-Law-KCL.png",
+    "sha256": "07513a623ed031c0008fa5d4b6cac3ab8a4f0dae49fd09adab068f054f668c8c",
+    "bytes": 95710
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 034 - KCL Example Circuits.png",
+    "dest": "content/_media/8773ea34068b-PSA---CNT-034---KCL-Example-Circuits.png",
+    "sha256": "8ad9362bba0bb902546e3265cd9f2ce42a8abf53ac7bc9908735697ead31bfc3",
+    "bytes": 105147
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 035 - Using KVL and KCL Together.png",
+    "dest": "content/_media/b54ac4bffb85-PSA---CNT-035---Using-KVL-and-KCL-Together.png",
+    "sha256": "555fb99c6bc7e128f5d0980c64b80bbe19be7296a4fb2a9bf68f1aa35239bb3c",
+    "bytes": 105426
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 036 - Mesh Analysis Basics.png",
+    "dest": "content/_media/6008079aea7b-PSA---CNT-036---Mesh-Analysis-Basics.png",
+    "sha256": "087e3b963da9a11040355abc7c4c6685827578163e53ee2ff1ad6d4f6a841bb9",
+    "bytes": 107238
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 037 - Node Voltage Method Intro Only.png",
+    "dest": "content/_media/838074612feb-PSA---CNT-037---Node-Voltage-Method-Intro-Only.png",
+    "sha256": "010dd5052ad93f07f41a9d28b01a033bd8bd66b8b36050b2e8731d2de4b3688f",
+    "bytes": 95481
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 038 - Internal Resistance of Sources.png",
+    "dest": "content/_media/092cf1d3c6e1-PSA---CNT-038---Internal-Resistance-of-Sources.png",
+    "sha256": "20ff6fb4e2dc957d0408e7f627c805db890b4a9798df0b30c86124a17ae173aa",
+    "bytes": 116254
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 039 - Voltage Sources in Series and Parallel.png",
+    "dest": "content/_media/0b71f2e8a997-PSA---CNT-039---Voltage-Sources-in-Series-and-Parallel.png",
+    "sha256": "9f9ae67c4581e7f6e92ac740dc85406f5a20a415dccee1bf52d14c23716e36b9",
+    "bytes": 106986
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 040 - Current Sources in Series and Parallel.png",
+    "dest": "content/_media/b2179668537c-PSA---CNT-040---Current-Sources-in-Series-and-Parallel.png",
+    "sha256": "fb3f4fea0a0e92b29f05659ee679917dfa8bb9b5ae78fca4051f1f69943ef43d",
+    "bytes": 114509
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 041 - Dependent Sources Intro Only.png",
+    "dest": "content/_media/27afdd6700fd-PSA---CNT-041---Dependent-Sources-Intro-Only.png",
+    "sha256": "56e878802619636f8fd95b29c24ea52b0754586432fd92713d7845e646289a02",
+    "bytes": 103959
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 042 - Load Line Basics.png",
+    "dest": "content/_media/cffe55ae5b87-PSA---CNT-042---Load-Line-Basics.png",
+    "sha256": "fc3bad5373eb333a3db8d2b9e240ee913bad53423e1b10ac3d11ac95b707a8b1",
+    "bytes": 132512
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 043 - Maximum Power Transfer Theorem.png",
+    "dest": "content/_media/2a3a855f3c05-PSA---CNT-043---Maximum-Power-Transfer-Theorem.png",
+    "sha256": "5a744fd499ee10679b494d0595c107ac9334b79a79505b1644b1fc01be288aa0",
+    "bytes": 114491
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 044 - DC Transients Intro Only.png",
+    "dest": "content/_media/35c3317aced8-PSA---CNT-044---DC-Transients-Intro-Only.png",
+    "sha256": "f897cd354c68cb5255bce5f5cea1f8ae905604611cc016713e303f3e2649ff84",
+    "bytes": 119294
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 045 - Superposition Theorem.png",
+    "dest": "content/_media/505a6fe2122c-PSA---CNT-045---Superposition-Theorem.png",
+    "sha256": "58d7b0514dcf7eba09a914015459c4f59caff4ccb20a3bf3a8aabebd9c95ee00",
+    "bytes": 97721
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 046 - Thevenins Theorem.png",
+    "dest": "content/_media/80ffe79fc306-PSA---CNT-046---Thevenins-Theorem.png",
+    "sha256": "7a91d918c5b5d59841a82f67b13fef28b8cccc1d85bf830a200504e0d9eb8bbb",
+    "bytes": 109538
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 047 - Nortons Theorem.png",
+    "dest": "content/_media/e7a2c8ab7451-PSA---CNT-047---Nortons-Theorem.png",
+    "sha256": "2b1625b09bea49e6ccb493f21fd6a918884557635a763eceac35c21e35b96f13",
+    "bytes": 122759
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 048 - Source Transformation.png",
+    "dest": "content/_media/90f32db04132-PSA---CNT-048---Source-Transformation.png",
+    "sha256": "b3055d626d2131d56279b1b89a80cb18f8b78c7bdc8c9cb551cdbd4227c8961e",
+    "bytes": 118854
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 049 - Thevenin Source Impedance.png",
+    "dest": "content/_media/337150ea75d1-PSA---CNT-049---Thevenin-Source-Impedance.png",
+    "sha256": "9e4f2caf4edca49fbf8e46a270c4cd2deb69be278e24de48e43cda29a624e9ac",
+    "bytes": 111262
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 050 - Norton Equivalent Circuits.png",
+    "dest": "content/_media/0db94c27f1bc-PSA---CNT-050---Norton-Equivalent-Circuits.png",
+    "sha256": "e933e9bd7bd4b2705531907878ba878dc0f85592e158260958b299809799408b",
+    "bytes": 113647
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 051 - Practical Uses in Troubleshooting.png",
+    "dest": "content/_media/64a2c722495c-PSA---CNT-051---Practical-Uses-in-Troubleshooting.png",
+    "sha256": "0cfafa61129479f4bc63427d57600a8f893dbe764d6cffcb01117a677ba965eb",
+    "bytes": 125751
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 052 - Real World Examples in Electronics and Controls.png",
+    "dest": "content/_media/e289f27308fd-PSA---CNT-052---Real-World-Examples-in-Electronics-and-Controls.png",
+    "sha256": "76d02e34be5be74a5392712e442e25f95ae0bcd676a7d0822f713066299b4a7f",
+    "bytes": 104766
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 053 - Power in Resistors.png",
+    "dest": "content/_media/bcc0cb23c8d1-PSA---CNT-053---Power-in-Resistors.png",
+    "sha256": "46cee63c4c8c33479f2bd2ee90b65c8b1e3ffada47b440f05f2b5f412219cb79",
+    "bytes": 106807
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 054 - Power Dissipation.png",
+    "dest": "content/_media/e3337f3a985d-PSA---CNT-054---Power-Dissipation.png",
+    "sha256": "f569ba19f9f899745e224c1b253de2500eb75cb17fdf82977803cfe768014fbc",
+    "bytes": 103454
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 055 - Impact of Load Changes.png",
+    "dest": "content/_media/b7b06c79ba2f-PSA---CNT-055---Impact-of-Load-Changes.png",
+    "sha256": "f3b9ba5779feeebc85e645c42f84b73a74b40e3460fb68fe60a2360ba69c71fc",
+    "bytes": 108863
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 056 - Power Distribution in Multi Load Circuits.png",
+    "dest": "content/_media/0598ff95f968-PSA---CNT-056---Power-Distribution-in-Multi-Load-Circuits.png",
+    "sha256": "89decf6dce0eed5b71562cc672e6b24a351fde9c22c104cd88cedbd744bd3a36",
+    "bytes": 93373
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 057 - Electronic DC Components Intro.png",
+    "dest": "content/_media/29d4b0e16e88-PSA---CNT-057---Electronic-DC-Components-Intro.png",
+    "sha256": "ec258faf6a6b93afa5db9697d40d05ed4a787257252335be23f86f9afb7127db",
+    "bytes": 114805
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 059 - What Makes AC Different from DC.png",
+    "dest": "content/_media/86bdfa1e4e35-PSA---CNT-059---What-Makes-AC-Different-from-DC.png",
+    "sha256": "e90fcc545f2a4e859707c235647b9d02c533e5a7a8135f9b02c988667583d3eb",
+    "bytes": 111110
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 060 - Where AC Appears in the Real World.png",
+    "dest": "content/_media/765fbf498fae-PSA---CNT-060---Where-AC-Appears-in-the-Real-World.png",
+    "sha256": "cd2b0bedf1351bbf8c26a9f55503f1437900c8bfee0a56308c2a1ee05d18e265",
+    "bytes": 102488
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 061 - What Is a Waveform.png",
+    "dest": "content/_media/94132418a18f-PSA---CNT-061---What-Is-a-Waveform.png",
+    "sha256": "2de258c50325131c6761df4a6c66bbf6a295c1a04ca31c71c47062ac99a984cc",
+    "bytes": 125382
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 062 - The Sine Wave Explained No Math Panic.png",
+    "dest": "content/_media/00f4b849ba02-PSA---CNT-062---The-Sine-Wave-Explained-No-Math-Panic.png",
+    "sha256": "f57eacb5e4b734fb5fd089122009a5cc57c94d639372b8bfc4f365a7eb3a6fd2",
+    "bytes": 105804
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 063 - Why RMS Exists.png",
+    "dest": "content/_media/97f3625d32a8-PSA---CNT-063---Why-RMS-Exists.png",
+    "sha256": "9345f8324d1f6cbf84cec248773e51d2b122c0206074b0fc1c1b39d4ee01b19b",
+    "bytes": 110378
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 065 - RMS Current and Power Delivery.png",
+    "dest": "content/_media/89224edbc743-PSA---CNT-065---RMS-Current-and-Power-Delivery.png",
+    "sha256": "9fbac9e7102d7741a0643c3c6d352e6483cd31c33c4d67aa7f1ab84a4e0d7120",
+    "bytes": 114402
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 066 - AC Power vs DC Power.png",
+    "dest": "content/_media/512593d6c066-PSA---CNT-066---AC-Power-vs-DC-Power.png",
+    "sha256": "ff3d4a2e1c39b26a96a52594d7dde282e32631c80318f9a3f02dbf75b0d71a9c",
+    "bytes": 125283
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 067 - True Power Apparent Power and Reactive Power Intro.png",
+    "dest": "content/_media/f36020039cef-PSA---CNT-067---True-Power-Apparent-Power-and-Reactive-Power-Intro.png",
+    "sha256": "b1dfaf86ce590d3fcc7221fbcfad9817ee31c4ffe76e8ba3feed7a0d96e4cacb",
+    "bytes": 99273
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 068 - Power Factor Conceptual Only.png",
+    "dest": "content/_media/ed8c43d769ab-PSA---CNT-068---Power-Factor-Conceptual-Only.png",
+    "sha256": "0610d2424baee561e25facf42abc00d9db3cea7f04c102dcd19838fba8aa4994",
+    "bytes": 101085
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 069 - What an Inductor Really Does.png",
+    "dest": "content/_media/2f0c760cea0c-PSA---CNT-069---What-an-Inductor-Really-Does.png",
+    "sha256": "0190334e21afdf29bd2ced2c42852a8b1e57b273212c8ab7f5bf7f0b5e890a0c",
+    "bytes": 120857
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 070 - Inductive Reactance Conceptual.png",
+    "dest": "content/_media/a6b25c3550d7-PSA---CNT-070---Inductive-Reactance-Conceptual.png",
+    "sha256": "a1fde9494eaef685cfeca9267e01a386195234e61dae48ef549d3538ea1b4043",
+    "bytes": 128999
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 071 - Capacitors Review from DC.png",
+    "dest": "content/_media/9ede2c49138d-PSA---CNT-071---Capacitors-Review-from-DC.png",
+    "sha256": "222eaa2270f020a59d411d0565c80a12e1bea7a31ace1dff6c43b9eb291f8716",
+    "bytes": 125983
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 072 - Capacitive Reactance Conceptual.png",
+    "dest": "content/_media/810e06a837d8-PSA---CNT-072---Capacitive-Reactance-Conceptual.png",
+    "sha256": "9c515bb149caf2444d4fa9c55ad6007e5541ac38a18d95d546a64869ce9c4d04",
+    "bytes": 130058
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 073 - Why Resistance Alone Is Not Enough.png",
+    "dest": "content/_media/a0d24ecaed86-PSA---CNT-073---Why-Resistance-Alone-Is-Not-Enough.png",
+    "sha256": "8514b4f78fa74da702d3d01e4138bbae986303834b732cd255b507a41f0d3857",
+    "bytes": 108277
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 074 - Impedance Explained Simply.png",
+    "dest": "content/_media/f111ed80e421-PSA---CNT-074---Impedance-Explained-Simply.png",
+    "sha256": "bb8fcab45d106391d741425050a6e7a499f8288d073f64e145d9356020ba7e8b",
+    "bytes": 140049
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 075 - Impedance in Real Circuits.png",
+    "dest": "content/_media/29411460d9c3-PSA---CNT-075---Impedance-in-Real-Circuits.png",
+    "sha256": "b63a14160537e424850057cf6fe31fa03d5e0e0241b26b77b5b2b43871558ab7",
+    "bytes": 114966
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 076 - SinglePhase Power Basics.png",
+    "dest": "content/_media/dd118f1ca026-PSA---CNT-076---SinglePhase-Power-Basics.png",
+    "sha256": "0f529405bfa82afbcbc0c209e8ee74ed7c9cd01ac8c8521e40ab51890fcbfd08",
+    "bytes": 96648
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 077 - LinetoNeutral vs LinetoLine Voltage.png",
+    "dest": "content/_media/127b4ec95213-PSA---CNT-077---LinetoNeutral-vs-LinetoLine-Voltage.png",
+    "sha256": "ad3ddd4d3ed7bb0e6de7c656a50592e79899753017cb92dcab1f407f89cf53de",
+    "bytes": 126630
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 078 - Common SinglePhase Loads.png",
+    "dest": "content/_media/216836ad8391-PSA---CNT-078---Common-SinglePhase-Loads.png",
+    "sha256": "24cb0bafa8da67481a67d5f2e490b6a4c59f4ac3d878c2cdb2aa1d4226bb7a22",
+    "bytes": 106654
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 079 - Why ThreePhase Exists.png",
+    "dest": "content/_media/3245c32cf553-PSA---CNT-079---Why-ThreePhase-Exists.png",
+    "sha256": "4147ba4b4ccf68dcc8cda9ecebec7ad6716344ca2a5b4d64ab9fae1087c9786f",
+    "bytes": 136439
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 080 - Phase Relationship Overview.png",
+    "dest": "content/_media/215a48e225ed-PSA---CNT-080---Phase-Relationship-Overview.png",
+    "sha256": "742e8d14f9173a93da10481d8b96e429f34ff135c7d3f0a0df589abc76b9259e",
+    "bytes": 143614
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 081 - Wye and Delta Systems Conceptual.png",
+    "dest": "content/_media/1920becace8f-PSA---CNT-081---Wye-and-Delta-Systems-Conceptual.png",
+    "sha256": "1ab7c891cb47f63cf00cfe16ec59772703c190006e6ec6dcc2e60b7ef6fa4599",
+    "bytes": 129450
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 082 - Why AC Circuit Analysis Is Different from DC.png",
+    "dest": "content/_media/cdd322e15b14-PSA---CNT-082---Why-AC-Circuit-Analysis-Is-Different-from-DC.png",
+    "sha256": "b4940435a6ac9a7627aaaa373194e920e5d4587e920ae28ef621d3afaab7b5c2",
+    "bytes": 111111
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 083 - Review of AC Fundamentals for Analysis.png",
+    "dest": "content/_media/28e5cf4eb8b8-PSA---CNT-083---Review-of-AC-Fundamentals-for-Analysis.png",
+    "sha256": "c1c5705ff0aad371cf79317bb18a6e6d2b9141479d686cc2500293e3f38ffb87",
+    "bytes": 127017
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 084 - When DC Rules Still Apply in AC.png",
+    "dest": "content/_media/96698839fe3c-PSA---CNT-084---When-DC-Rules-Still-Apply-in-AC.png",
+    "sha256": "8c0ff68b8777e8da1c2d4276cb1bbb69d62e3df834eccf46c120bc371b648216",
+    "bytes": 98613
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 085 - Inductive Reactance.png",
+    "dest": "content/_media/6790700286ec-PSA---CNT-085---Inductive-Reactance.png",
+    "sha256": "e5ab18cf88edb2a456e3e158683da6e69f05a3ca8104a62cc38e20bd2c76f14c",
+    "bytes": 123918
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 086 - Capacitive Reactance.png",
+    "dest": "content/_media/a39279e7823f-PSA---CNT-086---Capacitive-Reactance.png",
+    "sha256": "d91a03c3faee12c4491f932b5bd6439f11943ebbe1e34a8e253e92d5a2c57e6d",
+    "bytes": 130605
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 087 - Resistance vs Reactance.png",
+    "dest": "content/_media/5c539b83beab-PSA---CNT-087---Resistance-vs-Reactance.png",
+    "sha256": "b6cc8d6de95d08ff96e0c7cc5bcfd4ef79f97da3b810271e2f58764c17fac2e8",
+    "bytes": 115158
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 088 - Impedance Explained.png",
+    "dest": "content/_media/5ca37f819731-PSA---CNT-088---Impedance-Explained.png",
+    "sha256": "ed39404c96554a3ce3992d828bb2a5dc086e7275cbe8b9b6d17009e80710c07b",
+    "bytes": 99485
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 089 - Pure Resistive AC Series Circuits.png",
+    "dest": "content/_media/88b11407aae8-PSA---CNT-089---Pure-Resistive-AC-Series-Circuits.png",
+    "sha256": "2e6bf21e7843bc184616d887896eddc51858921775651321ac0d96c0e0594b67",
+    "bytes": 132629
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 090 - Pure Resistive Parallel AC Circuits.png",
+    "dest": "content/_media/fb20bdb64e13-PSA---CNT-090---Pure-Resistive-Parallel-AC-Circuits.png",
+    "sha256": "6bcd01b945f8f5148dd7904c314bc681a08bf6bef5a5a99e203fa71afaaf1a6c",
+    "bytes": 92333
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 091 - True Power.png",
+    "dest": "content/_media/1e334bea0946-PSA---CNT-091---True-Power.png",
+    "sha256": "2421ac97707d8785badf473ef7bdf6b6df132f81137fabca7b01c2840ec8180c",
+    "bytes": 120640
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 092 - Reactive Power.png",
+    "dest": "content/_media/8de9894ea80a-PSA---CNT-092---Reactive-Power.png",
+    "sha256": "a81d9ba38f5054a9c12049d5a0a7aff73a1a37029e6ae79168e498f3633686f4",
+    "bytes": 123011
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 093 - Apparent Power.png",
+    "dest": "content/_media/e44aa91d176b-PSA---CNT-093---Apparent-Power.png",
+    "sha256": "9e9079232282e87390d31b683272142daa430aa1307f6d66315e5ecf5f9bcb4f",
+    "bytes": 107612
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 094 - Power Factor Calculations.png",
+    "dest": "content/_media/7710507f9331-PSA---CNT-094---Power-Factor-Calculations.png",
+    "sha256": "9742a5683d16be832f451b15da41740ada15378f386749426c423a5fb7025827",
+    "bytes": 103596
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 095 - Why Phasors Exist.png",
+    "dest": "content/_media/776c485430b1-PSA---CNT-095---Why-Phasors-Exist.png",
+    "sha256": "d796b1051579a1bf246d3986d2d0a429282bab6219b8b52aa8eea61219c280e0",
+    "bytes": 110600
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 096 - Impedance in Complex Form Intro Only.png",
+    "dest": "content/_media/0dd45174e5db-PSA---CNT-096---Impedance-in-Complex-Form-Intro-Only.png",
+    "sha256": "0e4030989bf6a0d4224ac93736d3441bb1123a5e804efc2139e6bc233c527d39",
+    "bytes": 117174
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 098 - Measuring Phase and Power.png",
+    "dest": "content/_media/166a3aba7047-PSA---CNT-098---Measuring-Phase-and-Power.png",
+    "sha256": "94375cc862b43500dae97f7f97ba85338e06eb7777488a36f8db01ee4586b32b",
+    "bytes": 123771
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 099 - Identifying Power Factor Issues.png",
+    "dest": "content/_media/619d9f66dfa3-PSA---CNT-099---Identifying-Power-Factor-Issues.png",
+    "sha256": "23678fee00528a344c3911c0b6baf6b52adb488b1fc8f823100ed894f535b72b",
+    "bytes": 115988
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 100 - Voltage Drop in AC Circuits.png",
+    "dest": "content/_media/7dd9c0fdafb8-PSA---CNT-100---Voltage-Drop-in-AC-Circuits.png",
+    "sha256": "8021a1c4e80c40da43a7045a9f8a6503686a5259d9893f949f6a0cdc74c520b8",
+    "bytes": 110134
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - CNT 101 - Preparing for Power Systems and Controls.png",
+    "dest": "content/_media/0122ab081e0f-PSA---CNT-101---Preparing-for-Power-Systems-and-Controls.png",
+    "sha256": "1639f7ebf655db627660fc15272ac1a73d34285ca172bd15ef84d7ca1250fa54",
+    "bytes": 139716
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DA 01 - From feeder device to control center.png",
+    "dest": "content/_media/1dbe288978f8-PSA---DA-01---From-feeder-device-to-control-center.png",
+    "sha256": "f81a91d66bb35c30545820a0bfd81403a385e17f1ec8ef67542dfcc04980b3d0",
+    "bytes": 81006
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DA 02 - Three views of one feeder event.png",
+    "dest": "content/_media/cecd29468c79-PSA---DA-02---Three-views-of-one-feeder-event.png",
+    "sha256": "528c104b146f335b46bc0dfd9a26c4ec40c5675fdc6cc9d3aea260ace590ec48",
+    "bytes": 89722
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DA 03 - Event order and arrival order.png",
+    "dest": "content/_media/4573b8142a27-PSA---DA-03---Event-order-and-arrival-order.png",
+    "sha256": "674762b02ba0f554306a4195916ccbd2ffe45000d94dcad97dc326cdb31635db",
+    "bytes": 81663
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DA 04 - Three records after one request.png",
+    "dest": "content/_media/280b70875342-PSA---DA-04---Three-records-after-one-request.png",
+    "sha256": "3aa86647fb31be086d04e084c6b8609e27399a9c6811164972c0ea63980d36d9",
+    "bytes": 79995
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DA 05 - Last known position and current quality.png",
+    "dest": "content/_media/79f3a88dd418-PSA---DA-05---Last-known-position-and-current-quality.png",
+    "sha256": "6693441e3d5dd0c6caa0d245e800851e0d87e1844b69c2ab7d34569bbbaed283",
+    "bytes": 93620
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DA 06 - A missing report leaves the boundary unresolved.png",
+    "dest": "content/_media/91e89d582520-PSA---DA-06---A-missing-report-leaves-the-boundary-unresolved.png",
+    "sha256": "10bf439508b85aac9a889e2fa3153ebd2bfea23e9a5089c2bb3e4aa9016414f1",
+    "bytes": 75156
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DA 07 - A tie creates a candidate path.png",
+    "dest": "content/_media/0f9fc71fd140-PSA---DA-07---A-tie-creates-a-candidate-path.png",
+    "sha256": "de62f1597f08b57ae72c9851ab032bf6e36b8bd6b466e54c0d921b9d1c537131",
+    "bytes": 77674
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DA 08 - Build test evidence across the whole path.png",
+    "dest": "content/_media/1ed155c53a4d-PSA---DA-08---Build-test-evidence-across-the-whole-path.png",
+    "sha256": "2af39c976159327d80cb82db4ed3f282a990b09132a7bc9b879cd4a94d4fb73f",
+    "bytes": 90398
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DC 01 - Find the unbranched node.png",
+    "dest": "content/_media/732f843d468e-PSA---DC-01---Find-the-unbranched-node.png",
+    "sha256": "a165b3cab028282d52896d45253635c731f0155d948b91349c2a592d232a4251",
+    "bytes": 72940
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DC 02 - One open branch changes the total.png",
+    "dest": "content/_media/c3c246e3216d-PSA---DC-02---One-open-branch-changes-the-total.png",
+    "sha256": "c5afba7a961f4fcd202198a68cfa6e60faa41ba23f6be4051f5b7718223be5d4",
+    "bytes": 71331
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DC 03 - The location of a fault changes the readings.png",
+    "dest": "content/_media/5062882eb6dc-PSA---DC-03---The-location-of-a-fault-changes-the-readings.png",
+    "sha256": "be6429e9b7354e315396aa75ab5fdfeda9f972edb47adc341fb2f0e0703d2d69",
+    "bytes": 93570
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DC 04 - Work one circuit from source to branch.png",
+    "dest": "content/_media/c26dd07e144d-PSA---DC-04---Work-one-circuit-from-source-to-branch.png",
+    "sha256": "21013732dc875b92f3ff72b5c56040cb25fd00e6b649b4065e33b318ce21dfa6",
+    "bytes": 87246
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DE 01 - Binary place values.png",
+    "dest": "content/_media/213de8ca725a-PSA---DE-01---Binary-place-values.png",
+    "sha256": "cbaa6fb1d9e583561681816056fdc047a3d465677e0f0a52a637699a305a2bf7",
+    "bytes": 94631
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DE 02 - TTL input levels.png",
+    "dest": "content/_media/faed7330eb16-PSA---DE-02---TTL-input-levels.png",
+    "sha256": "273c774627508ff6f243e0c64bfd8f3b57a30a261527d3f7b8d5c9efd9a68f0d",
+    "bytes": 136227
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DE 03 - Active low switch.png",
+    "dest": "content/_media/446c9af06637-PSA---DE-03---Active-low-switch.png",
+    "sha256": "ae3ef3f4d6512db19f491c9fe9c03b872086abe483758ded64ef07ed7a8d58e1",
+    "bytes": 102845
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DE 04 - Input mask.png",
+    "dest": "content/_media/320bfcbde7ad-PSA---DE-04---Input-mask.png",
+    "sha256": "e660548264e2e78277a2fe7b459f8f521b740e8b5c6b76b1f19151ca73000300",
+    "bytes": 118345
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DIV 01 - Signed voltages along a divider.png",
+    "dest": "content/_media/36dd4e4d8bc2-PSA---DIV-01---Signed-voltages-along-a-divider.png",
+    "sha256": "5b4658931645ff8504091adb5a676ffebf3c4b4113e613fc5b221c384b9b1ccf",
+    "bytes": 69988
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DIV 02 - Current shares in three parallel branches.png",
+    "dest": "content/_media/15bc9ced2f52-PSA---DIV-02---Current-shares-in-three-parallel-branches.png",
+    "sha256": "ba151152c1a0e45ef4d5637adb1a45ea09b8bc86604d9e49325901ba0d178fbc",
+    "bytes": 78625
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DIV 03 - A load changes the voltage divider.png",
+    "dest": "content/_media/3e762d359c51-PSA---DIV-03---A-load-changes-the-voltage-divider.png",
+    "sha256": "76b723025a41796a63128fcf837a1f6e6403cab06f61800044cae017371c6f0c",
+    "bytes": 83618
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DIV 04 - Design a loaded two-tap divider.png",
+    "dest": "content/_media/bb5e3407b5fc-PSA---DIV-04---Design-a-loaded-two-tap-divider.png",
+    "sha256": "3d423b720dba4464417e43f1a86097564940a9b7af9a00420640039356e638f1",
+    "bytes": 88558
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DL 01 - Boolean factoring.png",
+    "dest": "content/_media/64e3eb7f7c26-PSA---DL-01---Boolean-factoring.png",
+    "sha256": "04473e7f52b286737b6ab0bc0070bf4e6ce6a3f0661261b83ede1e1f7843fff7",
+    "bytes": 111824
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DL 02 - Gate symbols.png",
+    "dest": "content/_media/4ba04a0bf3f7-PSA---DL-02---Gate-symbols.png",
+    "sha256": "f0ca4577fe67e69f630965da4ff6b5914d5f67de990aa853866afc2654ad004c",
+    "bytes": 121852
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DL 03 - Truth table comparison.png",
+    "dest": "content/_media/4c26b538fc1c-PSA---DL-03---Truth-table-comparison.png",
+    "sha256": "8e00aa0b9fb13735113e336fdebeec894b58793ed568cd4aab2ae5ba574342e3",
+    "bytes": 110883
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DL 04 - Data selector.png",
+    "dest": "content/_media/c44a11d949a9-PSA---DL-04---Data-selector.png",
+    "sha256": "dcf9a2dfb78b6782dc5dcd13d78f75aac0d96bb050b4505e541abcc9bc98cec8",
+    "bytes": 98091
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 01 - Match the meter to the question.png",
+    "dest": "content/_media/ec7967cd80a9-PSA---DM-01---Match-the-meter-to-the-question.png",
+    "sha256": "37c75c72bc488db6dbd343d4e9fe42ee6f688ac342064b9e1d775c57d05737c9",
+    "bytes": 68349
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 02 - The load voltage is the difference.png",
+    "dest": "content/_media/dcc73fa24b8d-PSA---DM-02---The-load-voltage-is-the-difference.png",
+    "sha256": "4f85d9b56cf346fbfbdf0cb4b087e1f36d4086eb3e19684e254b9e2c79378ff3",
+    "bytes": 74800
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 03 - Measure the current in the chosen path.png",
+    "dest": "content/_media/6b66d7150075-PSA---DM-03---Measure-the-current-in-the-chosen-path.png",
+    "sha256": "990075846c9ff4ab53bc03dd220adb506d2061919bf59fc6be220a280f3d068e",
+    "bytes": 70951
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 04 - The ohmmeter sees every connected path.png",
+    "dest": "content/_media/a1f3544fa3b2-PSA---DM-04---The-ohmmeter-sees-every-connected-path.png",
+    "sha256": "3a7b0fe0a7c2a841ac3c87577c0c5799a202bc724c137c068b7f384012bd5848",
+    "bytes": 66573
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 05 - Find where the three volts appear.png",
+    "dest": "content/_media/697401d32bb9-PSA---DM-05---Find-where-the-three-volts-appear.png",
+    "sha256": "3cb5ffb5003e8f1a6c53e3729c289349041998287b7e3d2b2c1058ef7f21983b",
+    "bytes": 71233
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 06 - Same circuit different reference.png",
+    "dest": "content/_media/244c8a30238f-PSA---DM-06---Same-circuit-different-reference.png",
+    "sha256": "db11af0704690df138331b3591a9f6744df6c525cf16f6795cd9f717d7d0a7a1",
+    "bytes": 68955
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 07 - The meter becomes part of the circuit.png",
+    "dest": "content/_media/fc02652a6299-PSA---DM-07---The-meter-becomes-part-of-the-circuit.png",
+    "sha256": "fb62c6c52c6321f8c540ee182492f332ac6cfd59bf637de7a095ae087593d0dc",
+    "bytes": 89043
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 08 - Plan the reading before touching the circuit.png",
+    "dest": "content/_media/1196081b9f15-PSA---DM-08---Plan-the-reading-before-touching-the-circuit.png",
+    "sha256": "a769b19ca6d003eb7e15e661ccb979593c6c7cf281773b4d453f1f42f2c3e9d8",
+    "bytes": 89840
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 09 - Three readings need three checks.png",
+    "dest": "content/_media/e89f0287ccb6-PSA---DM-09---Three-readings-need-three-checks.png",
+    "sha256": "95c4fc3faaf33ce5b8067bf84ff64831f61ab5c33dd3ebbc456bec285fdc1a9c",
+    "bytes": 82351
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 10 - Read the fraction of full scale.png",
+    "dest": "content/_media/d8b7209dc876-PSA---DM-10---Read-the-fraction-of-full-scale.png",
+    "sha256": "d9cfe9bf5161f0405d27c628423300786faa6799ee8433012fccf1ed91d51ecb",
+    "bytes": 81190
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 11 - Shunt current or limit coil current.png",
+    "dest": "content/_media/003fe1a53b56-PSA---DM-11---Shunt-current-or-limit-coil-current.png",
+    "sha256": "400ed996f80f693eff7aa6647f146affa322e464833233da6b7aeb87d28e68e4",
+    "bytes": 72223
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DM 12 - The ohms scale runs backward.png",
+    "dest": "content/_media/ba8649a83435-PSA---DM-12---The-ohms-scale-runs-backward.png",
+    "sha256": "80d8400f5dbd9feda59498e4e8d5a51129a2cb20985884ae33911a044679b0ec",
+    "bytes": 85807
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DT 01 - Signal path.png",
+    "dest": "content/_media/dd5baa015a78-PSA---DT-01---Signal-path.png",
+    "sha256": "bbd5825d85492942c094008fbb230132c0ac5aab999b0ae73e074696f93db0dd",
+    "bytes": 133378
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DT 02 - Activity.png",
+    "dest": "content/_media/536cfe9a8f5f-PSA---DT-02---Activity.png",
+    "sha256": "d4ddbcf72d45e038c8a27edbf0c9e453ccac4931d42482f5b82fd5ca813fe4d1",
+    "bytes": 114562
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DT 03 - Scope cursors.png",
+    "dest": "content/_media/cc17e876d0f4-PSA---DT-03---Scope-cursors.png",
+    "sha256": "c9d74d0c3402be9ca8a23b22051392742db5638636309ca9cd93ac267310ff38",
+    "bytes": 103660
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DT 04 - Logic samples.png",
+    "dest": "content/_media/808dc78e01da-PSA---DT-04---Logic-samples.png",
+    "sha256": "de652cd38184591c43919423342d2586217fc0f6f58a35f87ee6585adba6eb83",
+    "bytes": 117360
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - DT 05 - Timing window.png",
+    "dest": "content/_media/459a3032f891-PSA---DT-05---Timing-window.png",
+    "sha256": "9ec8d9fc2d05425f5881d2312468c9094a24248882008720e849a9bc6de109f3",
+    "bytes": 108886
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EC 01 - Location.png",
+    "dest": "content/_media/28c1edeee33a-PSA---EC-01---Location.png",
+    "sha256": "b5ab9d04952f357ba5cda030578ed461a4a61aa60ad2dbe0075242cb3a815c3b",
+    "bytes": 155120
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EC 02 - Deadband.png",
+    "dest": "content/_media/3962262169e4-PSA---EC-02---Deadband.png",
+    "sha256": "8eac931473d5ce8d2774709d1a78d9e5f63f2bdb53a5f1aa16e69b67dfd0e0a4",
+    "bytes": 133122
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 00 - Resistor ratings.png",
+    "dest": "content/_media/fd55f5e384db-PSA---ED-00---Resistor-ratings.png",
+    "sha256": "83732e0a48845704762924a3bf38e47cbba666142afca9fce02264ed96914fc6",
+    "bytes": 119914
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 01 - DC power supplies.png",
+    "dest": "content/_media/35fc89073295-PSA---ED-01---DC-power-supplies.png",
+    "sha256": "f97e6c00cf0b326ab15a81281fe514c531fedda499ac4c2d9ef7183bb95614c9",
+    "bytes": 110305
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 02 - Practical inductors.png",
+    "dest": "content/_media/faf5d25e175c-PSA---ED-02---Practical-inductors.png",
+    "sha256": "1a2b8eb9920c53940e54ee0a6025eebd20b592cefeedf6247454f6379b3a8e55",
+    "bytes": 106254
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 03 - Capacitor timing.png",
+    "dest": "content/_media/2de09f27a68f-PSA---ED-03---Capacitor-timing.png",
+    "sha256": "d1829d6576e3176f6188ebf7f9126a81816823027b9cd58be527310e89a10324",
+    "bytes": 121517
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 04 - Cable capacitance.png",
+    "dest": "content/_media/96bec9cb7810-PSA---ED-04---Cable-capacitance.png",
+    "sha256": "3d5c270d8efef4ad6adcf096e8dede792eade18661f28d50b2ef15c9144bd216",
+    "bytes": 130472
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 05 - Series RL.png",
+    "dest": "content/_media/50fc6bb54419-PSA---ED-05---Series-RL.png",
+    "sha256": "addc7d0441d0ff9ce24c5efcd2b044d9ce62bf16439fa2b1c1f6bdb3bd44a0bc",
+    "bytes": 109563
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 06 - Series RC.png",
+    "dest": "content/_media/b383a9d9c0ae-PSA---ED-06---Series-RC.png",
+    "sha256": "59c9e0dce2cd019cbd875dc7984b11adba673f1a5161ad68af16949489812618",
+    "bytes": 82969
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 07 - Series RLC.png",
+    "dest": "content/_media/570dce4bbbfa-PSA---ED-07---Series-RLC.png",
+    "sha256": "8306d18025a74e8f95c9c40401b2b103332dfff5c376c9eaed03ed3ad4a3efca",
+    "bytes": 113772
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 08 - Parallel RL.png",
+    "dest": "content/_media/2cc3bfbfd913-PSA---ED-08---Parallel-RL.png",
+    "sha256": "6067fe4130d32dedda46c5621b17ef8874c6e6713a20d631bc51012f56b5c3e2",
+    "bytes": 109076
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 09 - Parallel RC.png",
+    "dest": "content/_media/dfcda82c4318-PSA---ED-09---Parallel-RC.png",
+    "sha256": "dd9a028b016eac2f0164a2c9b355cf2602a2cf3d456b141dca8d3abcfbb3ca3b",
+    "bytes": 111625
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 10 - Parallel RLC.png",
+    "dest": "content/_media/442ab162b4f8-PSA---ED-10---Parallel-RLC.png",
+    "sha256": "66d0662a3b9e1794627de06f27d4470197447835019086ebaccd163168a69b68",
+    "bytes": 110735
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 11 - Series resonance.png",
+    "dest": "content/_media/58b8701bf30e-PSA---ED-11---Series-resonance.png",
+    "sha256": "f4038c957943dd21cfe917b94e95560cef65291b85fafeb23f3c380b08eb1fdb",
+    "bytes": 128021
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 12 - Parallel resonance.png",
+    "dest": "content/_media/1b947977c483-PSA---ED-12---Parallel-resonance.png",
+    "sha256": "a3bbcf9f3e5930ce5c785779e7d3c087e905eac1b0cfb7629946d1f56c14d095",
+    "bytes": 115811
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ED 13 - Shock hazards.png",
+    "dest": "content/_media/05869b92c6ef-PSA---ED-13---Shock-hazards.png",
+    "sha256": "f35c5c6a2339b1b6efd31bc7e71c94f930eedbf37505234b339d97500e107b1d",
+    "bytes": 123637
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EF 01 - Carbon with one electron missing.png",
+    "dest": "content/_media/3391783cbea0-PSA---EF-01---Carbon-with-one-electron-missing.png",
+    "sha256": "05710143be1f56973a00a8b7869314883de9e5a9c8e7e79974e3f62c63362b04",
+    "bytes": 76364
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EF 02 - A voltmeter compares two points.png",
+    "dest": "content/_media/cee42c8d536f-PSA---EF-02---A-voltmeter-compares-two-points.png",
+    "sha256": "7f53ae56d8ec58396728e997d3b3501a3c2c06fc06b7eff5c3abc5470982408e",
+    "bytes": 74646
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EF 03 - One resistor at two operating points.png",
+    "dest": "content/_media/749f7ae9ba94-PSA---EF-03---One-resistor-at-two-operating-points.png",
+    "sha256": "9a8d6cfc715702253f82bf46d4857902783179f21b5a86edf202ab91a577c00a",
+    "bytes": 84026
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EM 00 - Electricity and its pioneers.png",
+    "dest": "content/_media/1755d1376607-PSA---EM-00---Electricity-and-its-pioneers.png",
+    "sha256": "0d6bc4db2b0c1d9dfad4b15d9af81453f3d064dfa1af9b744f43e28e549457f9",
+    "bytes": 127671
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EM 01 - Charge transfer.png",
+    "dest": "content/_media/c68ba04882b6-PSA---EM-01---Charge-transfer.png",
+    "sha256": "cfb7fbf100b9c1f189e37e0ee4d0cabb6220596f735303ff16aae8cc1cf0a775",
+    "bytes": 115367
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EM 02 - Forces and polarization.png",
+    "dest": "content/_media/887f032678c4-PSA---EM-02---Forces-and-polarization.png",
+    "sha256": "ec9a3af64eb2d3f2c3a10e9776227cb8aa2948c339eb23799f323908fba697c0",
+    "bytes": 123654
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EM 03 - Field and force.png",
+    "dest": "content/_media/8ac63692ace4-PSA---EM-03---Field-and-force.png",
+    "sha256": "abcbc5eaa679c7358814c743757fb8791ce5fd1e68371f44fa975b325b3a8e80",
+    "bytes": 114666
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EM 04 - Energy bands.png",
+    "dest": "content/_media/13b75968f62b-PSA---EM-04---Energy-bands.png",
+    "sha256": "7c10c0e4e17fbc50ad6bd7988fd5228e0c8d322cb9dcc725dea47cd61b3bb6f2",
+    "bytes": 113658
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EM 05 - Effects of current.png",
+    "dest": "content/_media/4a5a7c3f21df-PSA---EM-05---Effects-of-current.png",
+    "sha256": "e400bf61c51a8b75cc4bc412726a454d792895a923e108db7c42fd8dd95dedff",
+    "bytes": 112602
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EM 06 - Magnetic induction.png",
+    "dest": "content/_media/e16444cdbe38-PSA---EM-06---Magnetic-induction.png",
+    "sha256": "ac23fa327d38e70ec01f82933cf61aac6ed9455ba2719b6f219d31a938ee522a",
+    "bytes": 90862
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EM 08 - Field around a wire.png",
+    "dest": "content/_media/02bcf9a49ea5-PSA---EM-08---Field-around-a-wire.png",
+    "sha256": "4eabdfe353af913fd84232a394059746e69ae38f4901137d97f12b849ac08523",
+    "bytes": 126947
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EM 09 - Sustaining a gas discharge.png",
+    "dest": "content/_media/8dc5d47f8a6d-PSA---EM-09---Sustaining-a-gas-discharge.png",
+    "sha256": "3ec6901427dc3746683cf5eb512e8dfdee4fe602f6f97b1743a26971dc3e9f92",
+    "bytes": 130102
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EM 10 - Avalanches and streamers.png",
+    "dest": "content/_media/35c8de211cf0-PSA---EM-10---Avalanches-and-streamers.png",
+    "sha256": "2da845ef8803f13ff4ac2deb8aa1abbca28086daded696fc6b3bd1c4acdc4670",
+    "bytes": 128351
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - EM 11 - Paschen’s law.png",
+    "dest": "content/_media/fdcb096b616a-PSA---EM-11---Paschen-s-law.png",
+    "sha256": "97aced39f3fc6c85d7a55be18de617961608434bafe893cf97b89b912bbef335",
+    "bytes": 124614
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ES 01 - Compare and branch.png",
+    "dest": "content/_media/d8996f2e593a-PSA---ES-01---Compare-and-branch.png",
+    "sha256": "5a7f611e4125a489a1cd20b673070575d611ed6db449d0af75b7585dd92019e9",
+    "bytes": 132460
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ES 02 - MCU resources.png",
+    "dest": "content/_media/b62e4c75cfa7-PSA---ES-02---MCU-resources.png",
+    "sha256": "c8a6ae09cc57a260ad4b4f62ef9969837b61819e4edb468bd3499f03ea15e9bd",
+    "bytes": 124286
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ES 03 - State sequence.png",
+    "dest": "content/_media/4ae8fedcdb32-PSA---ES-03---State-sequence.png",
+    "sha256": "422c8ca087ee854855b2dc16e5393ef9f000f9a85da0addf9eb88056c1ece7c0",
+    "bytes": 121379
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ES 04 - Board boundary.png",
+    "dest": "content/_media/407490c96d1a-PSA---ES-04---Board-boundary.png",
+    "sha256": "27ba53e5c319cfd1fce44b655d34ea72090e72d9b3345a5d83f9ea172eee837a",
+    "bytes": 159434
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ES 05 - Response time.png",
+    "dest": "content/_media/3a4a38b51e1f-PSA---ES-05---Response-time.png",
+    "sha256": "ad629b07d0f0603158917efcc53451085279a15da6fadb310e661adde80aaeac",
+    "bytes": 115934
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ETC 01 - Evidence scope.png",
+    "dest": "content/_media/f0f849151da5-PSA---ETC-01---Evidence-scope.png",
+    "sha256": "ae27935927b8daecb4c7af4831e1ac365eebe01d128e8640ab409ad668d03165",
+    "bytes": 130031
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ETC 02 - Test matrix.png",
+    "dest": "content/_media/3de11de077d0-PSA---ETC-02---Test-matrix.png",
+    "sha256": "17a6915f309e3b4644647e2c2791fc6792f1a62247d42d8b0769efcd7e3b4429",
+    "bytes": 138670
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ETC 03 - Factory and site.png",
+    "dest": "content/_media/bc009ae29d85-PSA---ETC-03---Factory-and-site.png",
+    "sha256": "6735869ce4f4d029fa2ca4c6d1d2a73f7d631baab43c4b3bab66db40b065405c",
+    "bytes": 135358
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ETC 04 - Instrument record.png",
+    "dest": "content/_media/c8be5661573c-PSA---ETC-04---Instrument-record.png",
+    "sha256": "f44c561d9e0a25e9869284bb156774b0af4a1bc45031ebc487eefbf765c8e77b",
+    "bytes": 135283
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ETC 05 - Insulation paths.png",
+    "dest": "content/_media/ce422aff78fe-PSA---ETC-05---Insulation-paths.png",
+    "sha256": "6f802ca1697cc6742233ae33dd41446b7eb667bab35d1f37043b29586874e030",
+    "bytes": 128848
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ETC 06 - Four-wire measurement.png",
+    "dest": "content/_media/3d99c7dd4e1e-PSA---ETC-06---Four-wire-measurement.png",
+    "sha256": "7c11ce8ff7f1da32c51324ce258a1e5cc5bb3c25b734b2fb5a98c1704f36416c",
+    "bytes": 106334
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ETC 07 - Injection points.png",
+    "dest": "content/_media/eae6f3bbc662-PSA---ETC-07---Injection-points.png",
+    "sha256": "ea393afe264f4967e76ff92b5b0309f17490a479e2fd55543c48cc699a524e95",
+    "bytes": 139143
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ETC 08 - Integrated response.png",
+    "dest": "content/_media/7fe47ced4d0a-PSA---ETC-08---Integrated-response.png",
+    "sha256": "49eb8af0595802129b1c892ee02424fcbde91ccc6a5f2d83051be1c8689afa15",
+    "bytes": 146147
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ETC 09 - Energization record.png",
+    "dest": "content/_media/04ab31d9883f-PSA---ETC-09---Energization-record.png",
+    "sha256": "5790ef7450621082f351c33741a1fce9ed65c692262817887e0e32d4cfc788b7",
+    "bytes": 145314
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ETC 10 - Turnover record.png",
+    "dest": "content/_media/ee98dc738169-PSA---ETC-10---Turnover-record.png",
+    "sha256": "ba31b4af94584edecce570e3f2489476540d55780e0f7449ab58162a5beec17c",
+    "bytes": 140277
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 01 - Angles across parallel lines.png",
+    "dest": "content/_media/6bae29397f3e-PSA---FM-01---Angles-across-parallel-lines.png",
+    "sha256": "abe7c9e5f894b117aad1b19f9c01c94c85d2f0267cabdfc2775ff71a6f8a9e7b",
+    "bytes": 70401
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 02 - Triangulating a hexagon.png",
+    "dest": "content/_media/4d75469b24e4-PSA---FM-02---Triangulating-a-hexagon.png",
+    "sha256": "ff2532fffbbbe861ca335b8f5d8b44afa239b614eace9a10f3cc643c25b7e6b5",
+    "bytes": 71614
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 03 - Same shape different sizes.png",
+    "dest": "content/_media/185040694776-PSA---FM-03---Same-shape-different-sizes.png",
+    "sha256": "61ba52bee198556fd68d0c085c51d6e797d3013dec603022a1017a56c1fcab66",
+    "bytes": 59530
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 04 - Boundary length and area.png",
+    "dest": "content/_media/e4d3febeccd0-PSA---FM-04---Boundary-length-and-area.png",
+    "sha256": "c886e2d618c48c240bad25a732cc116af937d55375aa65b30878ead8afdeb7eb",
+    "bytes": 65268
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 05 - Parallel bases and height.png",
+    "dest": "content/_media/1cfbfcb89b3f-PSA---FM-05---Parallel-bases-and-height.png",
+    "sha256": "3e8198a3b3dccc8e7be5a947849c6d0d1fc80b4336143891df4d754516020851",
+    "bytes": 60976
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 06 - Coordinates and straight line distance.png",
+    "dest": "content/_media/f61395749c4c-PSA---FM-06---Coordinates-and-straight-line-distance.png",
+    "sha256": "d869dfd68790f117fefff02ff4d12458446cfef8668bcdac376eb708373e42aa",
+    "bytes": 64693
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 07 - Translations and reflections.png",
+    "dest": "content/_media/e7f2daadf233-PSA---FM-07---Translations-and-reflections.png",
+    "sha256": "81722097a23a1be3feaf914a1db5135eb120a277000131077419a6cb111bdb51",
+    "bytes": 61406
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 08 - Constructing a perpendicular bisector.png",
+    "dest": "content/_media/15c6c62fdbd1-PSA---FM-08---Constructing-a-perpendicular-bisector.png",
+    "sha256": "94cd77bdc712dacfbd5cd5059cd1c936c2b8ee40da0bab175a55e145c471b637",
+    "bytes": 69556
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 09 - Units cancel through a conversion.png",
+    "dest": "content/_media/eed0c9b7a504-PSA---FM-09---Units-cancel-through-a-conversion.png",
+    "sha256": "c96cc46b1835f67cf6f5617d791c06032821e8391bc6588b611def46866cca70",
+    "bytes": 66463
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 10 - Scale factor and proportional values.png",
+    "dest": "content/_media/d69f81ffcee6-PSA---FM-10---Scale-factor-and-proportional-values.png",
+    "sha256": "88c9cbe2c251379c35edc2042578b37ef88004935e1c31bbd6b3aa6afed8ccd4",
+    "bytes": 69199
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 11 - Isolating the requested quantity.png",
+    "dest": "content/_media/9fbe7f68a325-PSA---FM-11---Isolating-the-requested-quantity.png",
+    "sha256": "69199e46742b5885de334ad9edb8d79a96ee635d1b7ab56d703fba7e1f8c3d83",
+    "bytes": 67261
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 12 - Read slope from two points.png",
+    "dest": "content/_media/8aacde4bb8b1-PSA---FM-12---Read-slope-from-two-points.png",
+    "sha256": "9a40a4f5514ace46d1589e3b5bc4d32525527e1bceb6865b2a9895d98aadbc90",
+    "bytes": 74138
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - FM 13 - Run rise and a reference angle.png",
+    "dest": "content/_media/e65cb64e7b98-PSA---FM-13---Run-rise-and-a-reference-angle.png",
+    "sha256": "542d3a37109b11a7b4339239f8dc0f5fe02e4d06d276ad52956da27e89be9e4d",
+    "bytes": 74193
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - GB 01 - Grounding functions.png",
+    "dest": "content/_media/1cd6cf1c7abc-PSA---GB-01---Grounding-functions.png",
+    "sha256": "6042fbcec6a17bd8f33b12bed9d600a12340967dee90543f261f7374d042d4ae",
+    "bytes": 147202
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - GB 02 - Conductor functions.png",
+    "dest": "content/_media/85eb002f666e-PSA---GB-02---Conductor-functions.png",
+    "sha256": "469ff0af78fc886e0cab16b9b6e8f9428f04a138a29289425e4da4b61e244668",
+    "bytes": 153079
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - GB 03 - Electrode system.png",
+    "dest": "content/_media/9aa7abb2de77-PSA---GB-03---Electrode-system.png",
+    "sha256": "0504af41ee8cd43aab9f0af8e9116672fbc6a1d60786f285650f7fa5715dfd48",
+    "bytes": 125787
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - GB 04 - Neutral grounding.png",
+    "dest": "content/_media/0e2068b9ffd4-PSA---GB-04---Neutral-grounding.png",
+    "sha256": "82ff0b5ce5bd80024b5254758dfcdbee2fbcaf95c1985d2a240ec8af0d28dec5",
+    "bytes": 160530
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - GB 05 - Transfer neutrals.png",
+    "dest": "content/_media/198e43e1aff9-PSA---GB-05---Transfer-neutrals.png",
+    "sha256": "c1ecee4fc326095e5225a28b2213390088dca62a4dddf811d89266b9c7a45334",
+    "bytes": 172392
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - GB 06 - Step touch and GPR.png",
+    "dest": "content/_media/bd2025363528-PSA---GB-06---Step-touch-and-GPR.png",
+    "sha256": "49b803ff0f5082a505cc5aa921f2b46daef646b11f4511665c1ece649c817cb2",
+    "bytes": 137687
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - GB 07 - Soil resistivity.png",
+    "dest": "content/_media/dffa19183da1-PSA---GB-07---Soil-resistivity.png",
+    "sha256": "aac1cfbdaf973790ddfe2a2bbf861683a8da1a444f7bc71003c6cd74bbafd3ee",
+    "bytes": 120530
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - GB 08 - Ground test methods.png",
+    "dest": "content/_media/e292f437bd92-PSA---GB-08---Ground-test-methods.png",
+    "sha256": "301fd8b0ff83ed7bb88c2d7cbc62ce93436ab84d08a5b86cfa67fed0233cb217",
+    "bytes": 144908
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - GB 09 - Grounding verification.png",
+    "dest": "content/_media/7bdc5a4c038a-PSA---GB-09---Grounding-verification.png",
+    "sha256": "98a76a5d47979f6a0c2f861893cd88f50127dae41165ab8de0723eed9b4f47e5",
+    "bytes": 147071
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - HS 01 - Waveform and harmonic spectrum.png",
+    "dest": "content/_media/31a9abfd41b9-PSA---HS-01---Waveform-and-harmonic-spectrum.png",
+    "sha256": "7243edd80fcf2fe783c5870d7742d955ff891e3b12ab7c97f2854562e8f763b0",
+    "bytes": 84746
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - HS 02 - Two distortion denominators.png",
+    "dest": "content/_media/451d5447160f-PSA---HS-02---Two-distortion-denominators.png",
+    "sha256": "e51ce23cddbd9b8d044e1b6b759e1ae8a80c00a85353735d575891bbd43a82e2",
+    "bytes": 76584
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - HS 03 - Harmonic current and bus voltage.png",
+    "dest": "content/_media/f285f4b77ee3-PSA---HS-03---Harmonic-current-and-bus-voltage.png",
+    "sha256": "b54de06c197465d7ccabfb9818fcaa44ba04eea10eae44ca3a131f14414ff109",
+    "bytes": 77009
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - HS 04 - Triplen currents in the neutral.png",
+    "dest": "content/_media/8577c52b5452-PSA---HS-04---Triplen-currents-in-the-neutral.png",
+    "sha256": "fb41c88cf392c3634140d8f84c3837af79d22876b0a964ecdbe866686f4f832f",
+    "bytes": 75315
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - HS 05 - Frequency scan with and without a bank.png",
+    "dest": "content/_media/9da2b8e38749-PSA---HS-05---Frequency-scan-with-and-without-a-bank.png",
+    "sha256": "0fa9e2e173252958a45558019e5ac90c1dac5757b0867fb54ecb63167f3ab32b",
+    "bytes": 80076
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - HS 06 - From measurement window to assessment.png",
+    "dest": "content/_media/8f41e992129c-PSA---HS-06---From-measurement-window-to-assessment.png",
+    "sha256": "738d94327c89e63d308baeaf87ced18ecc74f92d08b3fbb07ab6d9d32743ab94",
+    "bytes": 94189
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - HS 07 - Comparing cases and checking mitigation.png",
+    "dest": "content/_media/0c783121a3d9-PSA---HS-07---Comparing-cases-and-checking-mitigation.png",
+    "sha256": "a9233a34c828fffeac80b3f4def4c5a8342637fcbd8e9bd3936eda508fbe6d59",
+    "bytes": 98688
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IF 01 - One byte.png",
+    "dest": "content/_media/8258e5b36885-PSA---IF-01---One-byte.png",
+    "sha256": "de1220a16000c6d6d6a00e7ee0dea2fd38156c6d3f012c3786d6b4713fdaa442",
+    "bytes": 109120
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IF 02 - Peripheral choices.png",
+    "dest": "content/_media/f5c837334e87-PSA---IF-02---Peripheral-choices.png",
+    "sha256": "7579b3e8d31daa3756f42fbcadb8967527d220e1505ca114af897b67badc7dd3",
+    "bytes": 109064
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IF 03 - UART frame.png",
+    "dest": "content/_media/0550b8a44d4c-PSA---IF-03---UART-frame.png",
+    "sha256": "18c117ff4862a263c6c35105e8b9d962754725f74b1dc504411a487d33aeb814",
+    "bytes": 99952
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IF 04 - SPI exchange.png",
+    "dest": "content/_media/41220d98f775-PSA---IF-04---SPI-exchange.png",
+    "sha256": "d25eeea56cd0a6abfaa75e4abc26ff5933e169b4b2ad9a9932d629b6925a5cce",
+    "bytes": 102814
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IF 05 - Address phase.png",
+    "dest": "content/_media/56490b74035c-PSA---IF-05---Address-phase.png",
+    "sha256": "d8432cc38a978861d227c75fabe02ebdbdccf03730442d7b159ca8bd8251833c",
+    "bytes": 131199
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IF 06 - USB topology.png",
+    "dest": "content/_media/8bb6897495fc-PSA---IF-06---USB-topology.png",
+    "sha256": "777232bd068b4b87d6218e91036f522f6382d0ca46f7e20d18fe0ed7fb933028",
+    "bytes": 109780
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IT 01 - CT ratio.png",
+    "dest": "content/_media/0159b1fd5caa-PSA---IT-01---CT-ratio.png",
+    "sha256": "643a64db82a802823d375315aa046429378b0637b767c2c80fb4532fc6636867",
+    "bytes": 133912
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IT 02 - CT burden.png",
+    "dest": "content/_media/bba08beb8bee-PSA---IT-02---CT-burden.png",
+    "sha256": "64680a2fc8d952f97d73c61df390d3e6f68f16c8b7d1c9060d68c6419ca53bef",
+    "bytes": 129579
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IT 03 - CT saturation.png",
+    "dest": "content/_media/b4f48aee24f2-PSA---IT-03---CT-saturation.png",
+    "sha256": "55e205cf1f9c135f81d95c923b49846ac7f76a0c2548a3afff07b53d1a0a5727",
+    "bytes": 115552
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IT 04 - CT polarity.png",
+    "dest": "content/_media/2c958b915d51-PSA---IT-04---CT-polarity.png",
+    "sha256": "11c660d5c92acf2887a5747922ad922601e36501d5b980c6badfd4e9fc3e6c0b",
+    "bytes": 110851
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IT 05 - VT spans.png",
+    "dest": "content/_media/bc1a7877c0a1-PSA---IT-05---VT-spans.png",
+    "sha256": "56638c7ec66b728591748cc829d4652f992820183a41835653f0111f009fa898",
+    "bytes": 153039
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IT 06 - VT burden.png",
+    "dest": "content/_media/972b3ad52495-PSA---IT-06---VT-burden.png",
+    "sha256": "92a4eccabb5478ca5c648ae143da39da67a251d8701e195fa46c23e3077290d7",
+    "bytes": 145270
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IT 07 - CVT signal.png",
+    "dest": "content/_media/1ce810977609-PSA---IT-07---CVT-signal.png",
+    "sha256": "1ec14df9e728bd2a5f704721b8e4e3cfb9069cac56ac075200dad47a19ff6bdf",
+    "bytes": 159209
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IT 08 - Secondary hazards.png",
+    "dest": "content/_media/83281e080f3e-PSA---IT-08---Secondary-hazards.png",
+    "sha256": "bc57f7ab7d825bceb801be9b6f7859e6b0eea927bd83ebd4b72cb4d6f6eb5943",
+    "bytes": 154367
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - IT 09 - CT and VT test evidence.png",
+    "dest": "content/_media/6298e1d20029-PSA---IT-09---CT-and-VT-test-evidence.png",
+    "sha256": "abea770722f9594216f80c3b5f9fe1aa631c0025a0071c4047add2841ca10e2a",
+    "bytes": 142896
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - KL 01 - A negative current reverses the arrow.png",
+    "dest": "content/_media/d3d8590c52af-PSA---KL-01---A-negative-current-reverses-the-arrow.png",
+    "sha256": "77e27db3619d1e2c45e182b0e39fba43bd369563b0c3b233e1935bd3428cb58d",
+    "bytes": 78744
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - KL 02 - Locate a DC voltage drop.png",
+    "dest": "content/_media/6732667e6dd7-PSA---KL-02---Locate-a-DC-voltage-drop.png",
+    "sha256": "8ee6b8e33751bb9307eaf86126fb90648aa5b7118927a6f96679cf94be7ae406",
+    "bytes": 83177
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - KL 03 - Account for extra branch current.png",
+    "dest": "content/_media/04c3b3dad085-PSA---KL-03---Account-for-extra-branch-current.png",
+    "sha256": "706b9b69518f01c374509d55ce24cb90e173a87992d9a387ca08778ce2bc336f",
+    "bytes": 70915
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - KL 04 - Two sources and three branch currents.png",
+    "dest": "content/_media/47a7750ab958-PSA---KL-04---Two-sources-and-three-branch-currents.png",
+    "sha256": "73c02e91f8aad09fb35e16b34c1a90a7ee38570e44d77241bea7285984cc7f5f",
+    "bytes": 67587
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - KL 05 - Clockwise meshes and a shared branch.png",
+    "dest": "content/_media/f64854ec5699-PSA---KL-05---Clockwise-meshes-and-a-shared-branch.png",
+    "sha256": "eeeb9de686269b729bd64fdbf88bed3f94be0384d86a3055236602eed92be95e",
+    "bytes": 76737
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MA 001 - Choose the root that fits the model.png",
+    "dest": "content/_media/6d0de9811d8c-PSA---MA-001---Choose-the-root-that-fits-the-model.png",
+    "sha256": "f2d3bd2897a8914c062ae5bc242f86b7eaca786ff0fb9bba8420d29a17b23f2c",
+    "bytes": 90046
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MA 002 - Two equations identify one pair.png",
+    "dest": "content/_media/658de1eef688-PSA---MA-002---Two-equations-identify-one-pair.png",
+    "sha256": "1389f9c32f1cef64cb9c4a3624f61d0132e6e877b1b78573b9dc85376af5a039",
+    "bytes": 91656
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MA 003 - Use the real and imaginary parts.png",
+    "dest": "content/_media/e1d8237d054f-PSA---MA-003---Use-the-real-and-imaginary-parts.png",
+    "sha256": "cf08a47406f1a68924a52375bb7b04dc52ba24b84a5d202e90df6a90a4ffb98a",
+    "bytes": 64776
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MA 004 - Keep the angle in the correct quadrant.png",
+    "dest": "content/_media/554c886bab4a-PSA---MA-004---Keep-the-angle-in-the-correct-quadrant.png",
+    "sha256": "e464c59d69336daaa1c92ede2f3067e1ddeb78ea75f1a443fa9fb9c9badd0ac9",
+    "bytes": 76127
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MA 005 - A logarithm finds the exponent.png",
+    "dest": "content/_media/55a7e9935225-PSA---MA-005---A-logarithm-finds-the-exponent.png",
+    "sha256": "efc15360cb0b8066fc30d7c869aa995548642a7284ab1b75869b5e9e8c4bf547",
+    "bytes": 90184
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MA 006 - Eliminate the same variable twice.png",
+    "dest": "content/_media/e7ad3ff1c3a8-PSA---MA-006---Eliminate-the-same-variable-twice.png",
+    "sha256": "4fa78e7ce7ebb33be5893ec4aa33725681ef43f24c7435dfa230f739999e332c",
+    "bytes": 85978
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MA 007 - Expand a determinant along a sparse row.png",
+    "dest": "content/_media/9762f80e96c0-PSA---MA-007---Expand-a-determinant-along-a-sparse-row.png",
+    "sha256": "e428e440b28ac490518bb8ad869c6591b8a294462e4f798b851220eb8b1a39c8",
+    "bytes": 88783
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MA 008 - Replace one coefficient column at a time.png",
+    "dest": "content/_media/1804e2b29dbb-PSA---MA-008---Replace-one-coefficient-column-at-a-time.png",
+    "sha256": "4d93e22fb32b5d15e2ba62637c4a0b7e799e25731a3fe956aa592f381f42cb02",
+    "bytes": 74199
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MP 01 - Memory words.png",
+    "dest": "content/_media/8e84a7888d0c-PSA---MP-01---Memory-words.png",
+    "sha256": "5f6215ce02a0d521d85bcb4787e1288d7cb198fc7d512adc8bf8306be6ce659b",
+    "bytes": 113431
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MP 02 - Product terms.png",
+    "dest": "content/_media/8fdc3c04d298-PSA---MP-02---Product-terms.png",
+    "sha256": "2f3f3320a590b0660f5a5555c1badeb8aecbc57dbb293abe4d7fab904f5f4873",
+    "bytes": 110953
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MP 03 - Feedback.png",
+    "dest": "content/_media/84341999c16a-PSA---MP-03---Feedback.png",
+    "sha256": "9867ebafb8bd96b0e4b29031803020b61d61aca51cb87f35e6569a8261ba1296",
+    "bytes": 122275
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MP 04 - Lookup table.png",
+    "dest": "content/_media/2b0888c55aa6-PSA---MP-04---Lookup-table.png",
+    "sha256": "c3432a6fbcadceea01024e39dfeefc7a094c03578793c24fea16f4f34f14592a",
+    "bytes": 117306
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MS 01 - Three views of a motor start.png",
+    "dest": "content/_media/4e3212f764ac-PSA---MS-01---Three-views-of-a-motor-start.png",
+    "sha256": "60369d9007b85bc81429f2b18536da269dd1dde9488ef3d49f6d7df144118ecd",
+    "bytes": 77586
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MS 02 - Locked rotor current and kVA basis.png",
+    "dest": "content/_media/dae04950195e-PSA---MS-02---Locked-rotor-current-and-kVA-basis.png",
+    "sha256": "22b10e1c711cf5d6fe618078ff2c8925ce7b1c38f7a51d1ac2a62d13523a423b",
+    "bytes": 78785
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MS 03 - Initial motor starting voltage dip.png",
+    "dest": "content/_media/6a2aa672ebd2-PSA---MS-03---Initial-motor-starting-voltage-dip.png",
+    "sha256": "aef3f260110feddda30f8ced21c97752df2342bb58f623ba7a1cd46140e1cee2",
+    "bytes": 87163
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MS 04 - Motor torque minus load torque.png",
+    "dest": "content/_media/c68e3f936413-PSA---MS-04---Motor-torque-minus-load-torque.png",
+    "sha256": "792acab43f91211a1bd20025bfa2d67fe2b3abfebf20afceb754042372dc9922",
+    "bytes": 78163
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MS 05 - Acceleration time by speed interval.png",
+    "dest": "content/_media/16046acc726b-PSA---MS-05---Acceleration-time-by-speed-interval.png",
+    "sha256": "d7542c26fec85459dc02b7cf806ca5ed5d5809fdc88cb9b7eca6087da0afe94a",
+    "bytes": 84570
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MS 06 - Starting method changes the study model.png",
+    "dest": "content/_media/a27037e95568-PSA---MS-06---Starting-method-changes-the-study-model.png",
+    "sha256": "1954d503455169485b17eceba6cd74afbd872d989d71507650560520556bbb88",
+    "bytes": 86176
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MS 07 - Compare initial voltage by source case.png",
+    "dest": "content/_media/a3151202a909-PSA---MS-07---Compare-initial-voltage-by-source-case.png",
+    "sha256": "7ea01cb33f4f0a0cb7d3202841b67b9d81c513dd287d50a6def75ee38bdfda6e",
+    "bytes": 79974
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - MS 08 - Autotransformer line and motor current.png",
+    "dest": "content/_media/d35602340cbe-PSA---MS-08---Autotransformer-line-and-motor-current.png",
+    "sha256": "67d4227de5e413b79ba544dc49dfae7914f4fbecb68df780bf382395bfc1ade4",
+    "bytes": 77668
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - NS 01 - Decimal digits.png",
+    "dest": "content/_media/a0d02704dcff-PSA---NS-01---Decimal-digits.png",
+    "sha256": "b31790683a8fa0f7c78cc0dfe7fe5a0f916f103f00031b07acdac652f913c6e1",
+    "bytes": 109226
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - NS 02 - Hex change.png",
+    "dest": "content/_media/e7d737fbf3c5-PSA---NS-02---Hex-change.png",
+    "sha256": "211061133ac16871491354c1c8bfbd3cb0cedbdbe8e282f3c739d8db31d21eee",
+    "bytes": 104889
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - NS 03 - Octal groups.png",
+    "dest": "content/_media/88eec5d2dc9e-PSA---NS-03---Octal-groups.png",
+    "sha256": "50791d1e844c45a259a7a36cc4318ccfd4e04df2a4c8120c4b1b6ee709b7da2f",
+    "bytes": 110405
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - NS 04 - Remainders.png",
+    "dest": "content/_media/98cc9e198eca-PSA---NS-04---Remainders.png",
+    "sha256": "be6b290755f88ee46ac276ad378a9883bbbb52585f30ac6462954c91de2a1308",
+    "bytes": 118167
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - NS 05 - Signed weights.png",
+    "dest": "content/_media/dee2dd04382f-PSA---NS-05---Signed-weights.png",
+    "sha256": "8636419310c9bea0eb63de1aed7740167f1953e9ff227e08758c9b1bd2e6004f",
+    "bytes": 109427
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OL 01 - System roles.png",
+    "dest": "content/_media/9e248a74729f-PSA---OL-01---System-roles.png",
+    "sha256": "01e0fc040d776cf10cb4699189533aa1c49b76b87a1bd207ea78d781f2444474",
+    "bytes": 137540
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OL 02 - Structures and hardware.png",
+    "dest": "content/_media/b10f4046b6c8-PSA---OL-02---Structures-and-hardware.png",
+    "sha256": "d322efb0fcded471b3af51f4fe1fdd58ecebad57c1f589344f041d275b0a106a",
+    "bytes": 160194
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OL 03 - Strands and phase bundles.png",
+    "dest": "content/_media/085b07bc7aec-PSA---OL-03---Strands-and-phase-bundles.png",
+    "sha256": "d8a4aa330154ab0a38da715d1509eb3283802956ab79cfb3caddfe7c1211c561",
+    "bytes": 146984
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OL 04 - Sag and span.png",
+    "dest": "content/_media/f38c6bed646b-PSA---OL-04---Sag-and-span.png",
+    "sha256": "7967a40b68736a233d079d6a10dea89514bcdff85be2c79689c7ff7682d93a6b",
+    "bytes": 112228
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OL 05 - Thermal rating.png",
+    "dest": "content/_media/01d1a8ac1980-PSA---OL-05---Thermal-rating.png",
+    "sha256": "c51dffadfc1d3266c2c709498cc9352c9cc354d6ee0b0d5e4639e0c233489fec",
+    "bytes": 149818
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OL 06 - Series and shunt parameters.png",
+    "dest": "content/_media/2f3573016a05-PSA---OL-06---Series-and-shunt-parameters.png",
+    "sha256": "ff1819a37863f09f38eec25e1f48560ec5e052853c8d070281832f6f7c053b29",
+    "bytes": 120803
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OL 07 - Feeder and service topology.png",
+    "dest": "content/_media/37d265f735f5-PSA---OL-07---Feeder-and-service-topology.png",
+    "sha256": "ee3fd26a51ff7b4317e6a924b5f6cbbfae95f6a7698e2f0cd5ff0a8d94ef668e",
+    "bytes": 110823
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OL 08 - Feeder device roles.png",
+    "dest": "content/_media/7df5621945e0-PSA---OL-08---Feeder-device-roles.png",
+    "sha256": "7e3e08389cebf60e9ddb0801f4f4e29fcd103162bdb76510b59e2207057c66b8",
+    "bytes": 152194
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OL 09 - Lightning and insulation.png",
+    "dest": "content/_media/6291665a2d02-PSA---OL-09---Lightning-and-insulation.png",
+    "sha256": "7ecd5492b713f528cd616bc9bca8389c2ee9fca9e31fac3b2c0d22f31e2535ba",
+    "bytes": 147506
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OL 10 - Line fault evidence.png",
+    "dest": "content/_media/bdf8e6999dad-PSA---OL-10---Line-fault-evidence.png",
+    "sha256": "0df73a8f859a3cba5f353db880c88c1391c438b68f6db0d9e1c9ac9979242b58",
+    "bytes": 161270
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OS 01 - Shared services.png",
+    "dest": "content/_media/6518fdff464c-PSA---OS-01---Shared-services.png",
+    "sha256": "4cc959bb4ac3b24985f7f727ccf26fb30bae96fc6192c66d509693d2f11efd9b",
+    "bytes": 147058
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OS 02 - Startup trace.png",
+    "dest": "content/_media/09e51b04c580-PSA---OS-02---Startup-trace.png",
+    "sha256": "856eab7d934f586cee410ece61920aa9e5b538f161e39d7de6463a1abe77b384",
+    "bytes": 129550
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OS 03 - Scheduling order.png",
+    "dest": "content/_media/176b5525a475-PSA---OS-03---Scheduling-order.png",
+    "sha256": "19eb6965269fe1d682528383acc63c384dd062fe17862cfb510bcd1771d5c265",
+    "bytes": 117058
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - OS 04 - DMA read.png",
+    "dest": "content/_media/fd4c2ca6c168-PSA---OS-04---DMA-read.png",
+    "sha256": "42a8911fdaa2edd368924e8d561e4db33e3655e4050608340b15cee3c38b6e65",
+    "bytes": 145858
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PC 01 - Conductor construction.png",
+    "dest": "content/_media/e76cc95315ba-PSA---PC-01---Conductor-construction.png",
+    "sha256": "fb8898d65b222186708f80434b3b73d8f1b40d12aa273254a1a623a9b7a81139",
+    "bytes": 146187
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PC 02 - Shielded cable layers.png",
+    "dest": "content/_media/acc56c0c0da0-PSA---PC-02---Shielded-cable-layers.png",
+    "sha256": "37321b431b282248e4748b3145b2b2f1a3586304a4d84a96cb53ae47f9eb2cc2",
+    "bytes": 174541
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PC 03 - Cable identification.png",
+    "dest": "content/_media/74632b813789-PSA---PC-03---Cable-identification.png",
+    "sha256": "2196001f6661dd73a06b32029fc1e937093128ee4452c58e7a2ea16d9d4b675c",
+    "bytes": 146344
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PC 04 - Cable heat flow.png",
+    "dest": "content/_media/4b1671948814-PSA---PC-04---Cable-heat-flow.png",
+    "sha256": "c87dd1696ebad14973b4ba4f325cb6a9701c66b0c4b30c0b17addef49b0d9a92",
+    "bytes": 147628
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PC 05 - Three sizing checks.png",
+    "dest": "content/_media/71c30d9d5b58-PSA---PC-05---Three-sizing-checks.png",
+    "sha256": "eace038fc39e5002ca556acd8d9dd1474f068e41d307a47330bdae19eb17e5ca",
+    "bytes": 151504
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PC 06 - Shield bonding.png",
+    "dest": "content/_media/95bf4010ba83-PSA---PC-06---Shield-bonding.png",
+    "sha256": "fb0feea480661376bba01cd2e18a90284726630323b9fdc3470c57cec7886595",
+    "bytes": 131066
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PC 07 - Splices and terminations.png",
+    "dest": "content/_media/c117ee74a940-PSA---PC-07---Splices-and-terminations.png",
+    "sha256": "b185e007cd14c770041b074c3473331745590faa458c810b0cc1526ce39bd532",
+    "bytes": 138607
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PC 08 - Installation evidence.png",
+    "dest": "content/_media/42e9b23abcab-PSA---PC-08---Installation-evidence.png",
+    "sha256": "40eb3ec7bfb835fb34020b867879136615bfd78dc7661a05a0f4028ba16e34a6",
+    "bytes": 149119
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PC 09 - Withstand and diagnostics.png",
+    "dest": "content/_media/f345068a7612-PSA---PC-09---Withstand-and-diagnostics.png",
+    "sha256": "7a65b258dab6813e2d9e01b2531fbf5a4d1f0fd0c07dd427a64ffb9a650425d4",
+    "bytes": 143857
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PC 10 - Tan delta and partial discharge.png",
+    "dest": "content/_media/46e290793576-PSA---PC-10---Tan-delta-and-partial-discharge.png",
+    "sha256": "67b4060b66166adb0a40ba3b4d6dcf931e84bc34a951ece445ec4371e674a7cb",
+    "bytes": 144482
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 01 - Distance and displacement.png",
+    "dest": "content/_media/36a821c266b1-PSA---PH-01---Distance-and-displacement.png",
+    "sha256": "1032f122d0f426e41633424a1d64321b80d39a722a9438448bb66f96d2807baf",
+    "bytes": 77142
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 02 - Reading a velocity graph.png",
+    "dest": "content/_media/d67c1749448f-PSA---PH-02---Reading-a-velocity-graph.png",
+    "sha256": "74d39c16d349b581d11848a104773a124bb12633d8c8508d6d9c63b2584b4bff",
+    "bytes": 75660
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 03 - Constant acceleration from rest.png",
+    "dest": "content/_media/5f367f780d46-PSA---PH-03---Constant-acceleration-from-rest.png",
+    "sha256": "b7bde1518dea887ecb09a0f27fecdab041ee5f5a15884d5088f82ab85e0b7f43",
+    "bytes": 61742
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 04 - Net force and acceleration.png",
+    "dest": "content/_media/84f9cc043a4e-PSA---PH-04---Net-force-and-acceleration.png",
+    "sha256": "db6c3121a02b580a6dae8e54baed873786128946e1963bff34dd4de427493a42",
+    "bytes": 73578
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 05 - Four forces on a sliding block.png",
+    "dest": "content/_media/85fa3658306e-PSA---PH-05---Four-forces-on-a-sliding-block.png",
+    "sha256": "027ddcfa00dcd41e86069a4683049d0bc615d94cc72e594dc1bdc10e7da381c4",
+    "bytes": 78351
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 06 - Work by each force.png",
+    "dest": "content/_media/deda37de203e-PSA---PH-06---Work-by-each-force.png",
+    "sha256": "aec3101fd5f0647d8ac58edffbfb36cf6bfccb2ec81ed1592dd6360eceddd5fc",
+    "bytes": 75939
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 07 - Energy conversion on an ideal descent.png",
+    "dest": "content/_media/d36b4d63f24c-PSA---PH-07---Energy-conversion-on-an-ideal-descent.png",
+    "sha256": "452bfaaa81d2ec69fcddbce4abcb78b9c44b56097234ee7646ddbe97391889e6",
+    "bytes": 70246
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 08 - Same energy different average power.png",
+    "dest": "content/_media/959de44506d3-PSA---PH-08---Same-energy-different-average-power.png",
+    "sha256": "ebbc42d56f030b610218de59b2dcb8af3d055ca12c5be1e7b973c2e2b1fd9273",
+    "bytes": 68936
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 09 - Momentum has direction.png",
+    "dest": "content/_media/28fee2ed4a23-PSA---PH-09---Momentum-has-direction.png",
+    "sha256": "a3f2dfcdf13276927bd7f245e467286f12f4b391780f74d551d9a263cc4c7b22",
+    "bytes": 80089
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 10 - Same impulse over different times.png",
+    "dest": "content/_media/3a3cb426b005-PSA---PH-10---Same-impulse-over-different-times.png",
+    "sha256": "bf17c8df82dc18c67f319b1f2869a6e0395ee28d4c916a50238d0564547e958b",
+    "bytes": 61907
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 100 - Faster flow has lower static pressure here.png",
+    "dest": "content/_media/f88e84bf5ca4-PSA---PH-100---Faster-flow-has-lower-static-pressure-here.png",
+    "sha256": "fc172a7ffeda16504ae0b5c25c788cf95ac772fd7c34b89f029886115d2d6682",
+    "bytes": 89642
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 101 - Viscosity links shear stress to the speed gradient.png",
+    "dest": "content/_media/9f8ea776c424-PSA---PH-101---Viscosity-links-shear-stress-to-the-speed-gradient.png",
+    "sha256": "3fb7e83a59163fd8ce733fa42c5c23d3259150ee85d3973e2719d7d3515dbd3b",
+    "bytes": 90222
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 102 - Use Reynolds number to estimate the flow regime.png",
+    "dest": "content/_media/69351416fe89-PSA---PH-102---Use-Reynolds-number-to-estimate-the-flow-regime.png",
+    "sha256": "c4d118909b4c1a14cdc0617b71e8615b038735ad21bcb6af0ac3c5f4c8802051",
+    "bytes": 88165
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 103 - Both profiles reach zero speed at the wall.png",
+    "dest": "content/_media/e958e3592075-PSA---PH-103---Both-profiles-reach-zero-speed-at-the-wall.png",
+    "sha256": "b54255a877127a21ed9bd007bffa7bbc7ace6f7573881e987de6076f0e160298",
+    "bytes": 71356
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 104 - Straight pipe reduces total head.png",
+    "dest": "content/_media/d611e75e87c4-PSA---PH-104---Straight-pipe-reduces-total-head.png",
+    "sha256": "6d92eb3595832939e18032576329d0d7564a30f78d7ce4b6b99db5b1938a5469",
+    "bytes": 85517
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 105 - Select the Darcy friction factor.png",
+    "dest": "content/_media/fbed488a03ed-PSA---PH-105---Select-the-Darcy-friction-factor.png",
+    "sha256": "47d3888ad294b288f0bcb49e356eccfc85b047d5a1cf514e47776e65bd04c3f1",
+    "bytes": 93834
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 106 - Add the losses from fittings and valves.png",
+    "dest": "content/_media/d02ecb090c08-PSA---PH-106---Add-the-losses-from-fittings-and-valves.png",
+    "sha256": "831280935fb8df229fb6cdeda2970c4ff8ae61e91a10ae2043a8f149db4d2e57",
+    "bytes": 86160
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 107 - Read head at a specified flow.png",
+    "dest": "content/_media/47db7be8984f-PSA---PH-107---Read-head-at-a-specified-flow.png",
+    "sha256": "445e8001f677d5404e2f10b746a2ca6ba5f41481b699780d32bb2738b3ce5e1c",
+    "bytes": 81438
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 108 - Add static head and pipe losses.png",
+    "dest": "content/_media/b31fff11003a-PSA---PH-108---Add-static-head-and-pipe-losses.png",
+    "sha256": "1a34f3743510a228923c95040ac4639ccd09601bed37189a356102f828770aa0",
+    "bytes": 82927
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 109 - The curves meet at the operating point.png",
+    "dest": "content/_media/34f2f386d508-PSA---PH-109---The-curves-meet-at-the-operating-point.png",
+    "sha256": "56f5210f5968641d667ff49f376fa8a44f96e1332594120860c81ac14f7044ef",
+    "bytes": 90884
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 11 - Two carts stick together.png",
+    "dest": "content/_media/de434f03a065-PSA---PH-11---Two-carts-stick-together.png",
+    "sha256": "eb9da7e08075a761ee3e4eca01b4e630f32a6981358249afd3c507b8078a4e87",
+    "bytes": 77412
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 110 - Vapor forms near the impeller eye.png",
+    "dest": "content/_media/bf68b337bcee-PSA---PH-110---Vapor-forms-near-the-impeller-eye.png",
+    "sha256": "389e5f4280bd776fb2ce25a9a8ed40a223ea87d3f21c9d443c8fb3e159d0390b",
+    "bytes": 91340
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 111 - Calculate the head available at suction.png",
+    "dest": "content/_media/9072379b885b-PSA---PH-111---Calculate-the-head-available-at-suction.png",
+    "sha256": "0750bf485fb7d0334ab2b8b8f6d0be751b3bf2f97ef08a4e69b972f37acfe6be",
+    "bytes": 98553
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 112 - Check suction margin at the operating flow.png",
+    "dest": "content/_media/a6dbc1c26897-PSA---PH-112---Check-suction-margin-at-the-operating-flow.png",
+    "sha256": "0c8a43c497b67c64699e16ab081e9594897631a0944f75389b21bc65165f768d",
+    "bytes": 97362
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 113 - Changing speed moves the pump curve.png",
+    "dest": "content/_media/8fe9c83afdcc-PSA---PH-113---Changing-speed-moves-the-pump-curve.png",
+    "sha256": "5ddabf10aefc1d0b51fb73931d1501bd6a96e35b8a8183712fd389a240cf3d36",
+    "bytes": 100450
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 114 - Series pumps add head at the same flow.png",
+    "dest": "content/_media/ca9349877635-PSA---PH-114---Series-pumps-add-head-at-the-same-flow.png",
+    "sha256": "39ccda5a1084497efa5e9847d2b7ac36f1e7dd4e1165dc6a8963fa1acefd25c9",
+    "bytes": 90289
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 115 - Parallel pumps add flow at the same head.png",
+    "dest": "content/_media/f5457c8a2d73-PSA---PH-115---Parallel-pumps-add-flow-at-the-same-head.png",
+    "sha256": "bfd7325385dd5369144d1f2eb283d5b616d3584843803e54d4629c7db064af2c",
+    "bytes": 91456
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 12 - Torque depends on the lever arm.png",
+    "dest": "content/_media/5620a1c554f4-PSA---PH-12---Torque-depends-on-the-lever-arm.png",
+    "sha256": "29cb304649a56d343780a4fe8f467fce79494433be3e29f0d8b48c928a523301",
+    "bytes": 71578
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 13 - Angular speed and rim speed.png",
+    "dest": "content/_media/435f600cd517-PSA---PH-13---Angular-speed-and-rim-speed.png",
+    "sha256": "e1c222e7dae48ad5dbcc3ec245334b1fb2d8115fd00f1b70f05df97ac489fa7a",
+    "bytes": 77534
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 14 - Mass position changes rotational inertia.png",
+    "dest": "content/_media/c2e4ffd46627-PSA---PH-14---Mass-position-changes-rotational-inertia.png",
+    "sha256": "f36d860b70d6eaf53c5ab01b2584a456768508b415bb94cea4bdf77449d4edff",
+    "bytes": 89431
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 15 - Torque through an angle transfers energy.png",
+    "dest": "content/_media/a6cbd0c38415-PSA---PH-15---Torque-through-an-angle-transfers-energy.png",
+    "sha256": "d36f1289da1a68d4e80b8b4a6cf5630b35892aa5c7f6b1428876356a42ce8a6c",
+    "bytes": 80373
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 16 - Angular momentum with moving masses.png",
+    "dest": "content/_media/44476a62a3ed-PSA---PH-16---Angular-momentum-with-moving-masses.png",
+    "sha256": "0a834954d70b1b415c82d1456eb61c6f9ac2f35a765d972ceae8347fef7cd105",
+    "bytes": 91617
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 17 - Same length opposite directions.png",
+    "dest": "content/_media/b5f7cc911466-PSA---PH-17---Same-length-opposite-directions.png",
+    "sha256": "121c2b3d77d9d5a6d73de3a875eee0de7d2d9ed193a460d141bf74695b3277b5",
+    "bytes": 70365
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 18 - Two signed components of one force.png",
+    "dest": "content/_media/f6c226ede7e7-PSA---PH-18---Two-signed-components-of-one-force.png",
+    "sha256": "d73f9ec9347957d6a5b3369439d8f4504a1ae3e7a2164ddb7441455a0695581a",
+    "bytes": 77990
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 19 - Two ways to draw a resultant.png",
+    "dest": "content/_media/c96928c9dcf5-PSA---PH-19---Two-ways-to-draw-a-resultant.png",
+    "sha256": "bf7784e96657b7f0e92aa72e7f641454be6b9054632643f6dfca2ca6a94d104a",
+    "bytes": 74617
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 20 - Find the quadrant from both signs.png",
+    "dest": "content/_media/9e44337c0f36-PSA---PH-20---Find-the-quadrant-from-both-signs.png",
+    "sha256": "211e42b974a7a3bf45393fc1eca8b500efdac95a48e8fb4965fdac58a56b2b68",
+    "bytes": 69487
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 21 - Included angle in a vector triangle.png",
+    "dest": "content/_media/f7e9ffc95dfe-PSA---PH-21---Included-angle-in-a-vector-triangle.png",
+    "sha256": "8193ac93ddd2a910a618c0259bbac1ae4ea7ce95a1338a074662939874879663",
+    "bytes": 65703
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 22 - Free fall with a signed vertical axis.png",
+    "dest": "content/_media/a5da1797815e-PSA---PH-22---Free-fall-with-a-signed-vertical-axis.png",
+    "sha256": "3eb997f690cb557fe6164199622293e9ec9d96114236bf7a2505b4e05e4b7477",
+    "bytes": 79651
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 23 - Two component equations share a clock.png",
+    "dest": "content/_media/7c1680d52f7c-PSA---PH-23---Two-component-equations-share-a-clock.png",
+    "sha256": "a44ddec82114ee6f67cf7d3585ad7a84eb5e3d6c3133d8dada72fca1f7113841",
+    "bytes": 75632
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 24 - Same height at each shared instant.png",
+    "dest": "content/_media/58e5436e8ee7-PSA---PH-24---Same-height-at-each-shared-instant.png",
+    "sha256": "bd8a2c6fdd9db5b7ed5c1dbd395e21ba88d86b65ee12e421b8a95b1d1a13bef4",
+    "bytes": 78456
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 25 - One height reached twice.png",
+    "dest": "content/_media/d904aef0a5d5-PSA---PH-25---One-height-reached-twice.png",
+    "sha256": "be8b59b7927a2e4407fde5e4d951014783da85cb8b7c7cd5bbf5cec7682f2c9d",
+    "bytes": 82270
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 26 - Add velocities in different reference frames.png",
+    "dest": "content/_media/6509752eb3a6-PSA---PH-26---Add-velocities-in-different-reference-frames.png",
+    "sha256": "1c4be8905c44015a61c67fad261cdec5ae194e679565296c7a433e1d52c8ed30",
+    "bytes": 80845
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 27 - Balance the two force components.png",
+    "dest": "content/_media/71e27d39b9d5-PSA---PH-27---Balance-the-two-force-components.png",
+    "sha256": "a7ce87edd52bf24a44a7182ef1c8e200dfed96e4ecb21c29bb6a5a48882f5fde",
+    "bytes": 73493
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 28 - Tension on one cart and both carts.png",
+    "dest": "content/_media/970926376c9c-PSA---PH-28---Tension-on-one-cart-and-both-carts.png",
+    "sha256": "953a23b38c2c9130edb8b2769f80e9a631ca0a658212c6c1d1e11fd1877df652",
+    "bytes": 77180
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 29 - Acceleration changes the scale reading.png",
+    "dest": "content/_media/17e5c7470062-PSA---PH-29---Acceleration-changes-the-scale-reading.png",
+    "sha256": "2c7f78cf256afca61acb1a9e72c03b761dbac9a632dcd585459f2e396e231bd7",
+    "bytes": 74893
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 30 - Tangential velocity and inward acceleration.png",
+    "dest": "content/_media/ac626ec2e321-PSA---PH-30---Tangential-velocity-and-inward-acceleration.png",
+    "sha256": "fd38a4dae05962a65c4a61f8dc98201666e40cd180c96eb9cc82a49f21f118cf",
+    "bytes": 79143
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 31 - The cord supplies the inward force.png",
+    "dest": "content/_media/4fe5a10c0bca-PSA---PH-31---The-cord-supplies-the-inward-force.png",
+    "sha256": "204e17a7100b25da7328a70b57a7ed9fbc7e5e16513300247269bd1fdc64eb16",
+    "bytes": 89474
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 32 - Axial force over cross section.png",
+    "dest": "content/_media/20d8d1b92caa-PSA---PH-32---Axial-force-over-cross-section.png",
+    "sha256": "2799c3a437ef5aba0f08fac7d8e43400017dd6efd4a884dffdf93fadfd2a9c70",
+    "bytes": 76519
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 33 - Strain uses the original length.png",
+    "dest": "content/_media/2857ffcd7975-PSA---PH-33---Strain-uses-the-original-length.png",
+    "sha256": "9c5f435c5f13db4e3289316eeee7f058141b2d00a8b38a329d66b69e7783c0ac",
+    "bytes": 77324
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 34 - Youngs modulus is the slope.png",
+    "dest": "content/_media/57a3933ae4b3-PSA---PH-34---Youngs-modulus-is-the-slope.png",
+    "sha256": "e0a17c599145f12729d0ad9479e4561e1d58054b82647dee6265b7e3d16b865a",
+    "bytes": 79294
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 35 - Shear force and lateral displacement.png",
+    "dest": "content/_media/fdcce227b19d-PSA---PH-35---Shear-force-and-lateral-displacement.png",
+    "sha256": "52198b26cc48eda4b4c5b704efec074f32a34a37bed099a93a7cb41db790c400",
+    "bytes": 74382
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 36 - Shear modulus from the linear slope.png",
+    "dest": "content/_media/cfc89d709f43-PSA---PH-36---Shear-modulus-from-the-linear-slope.png",
+    "sha256": "ae4bef65332c2ec919dea5521450870cfb23f4e9cbe2d868222f9a19a2aad1dd",
+    "bytes": 78775
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 37 - Bulk modulus and uniform compression.png",
+    "dest": "content/_media/9732261419f9-PSA---PH-37---Bulk-modulus-and-uniform-compression.png",
+    "sha256": "1161aa8894c75ee0c0b17be92de0f3783ed247862c7249f63e7057d71425d134",
+    "bytes": 84155
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 38 - Hookes law and the restoring force.png",
+    "dest": "content/_media/bc89dd238adc-PSA---PH-38---Hookes-law-and-the-restoring-force.png",
+    "sha256": "7f12298225eec6d41661986d637d1003b1fe2ea0e697ef669f35d633506974e2",
+    "bytes": 91514
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 39 - Spring period on a position-time graph.png",
+    "dest": "content/_media/2efdb2de3567-PSA---PH-39---Spring-period-on-a-position-time-graph.png",
+    "sha256": "680fce680465b7a3e3718e4de8127741600e84c6f6ab7c3898ef4463130cdc6b",
+    "bytes": 82543
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 40 - Pendulum tangent force and period.png",
+    "dest": "content/_media/6eda0af159ad-PSA---PH-40---Pendulum-tangent-force-and-period.png",
+    "sha256": "66e8385def9e6ed49e59e0107a6721bd844c695eb3e770da596c6069bd7e3cc0",
+    "bytes": 82772
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 41 - Energy exchange through a spring cycle.png",
+    "dest": "content/_media/f7f32d9c0e53-PSA---PH-41---Energy-exchange-through-a-spring-cycle.png",
+    "sha256": "8a280ae54579f79280cf3fc6566a78d984a698d0cd9227e16e8926b8f2604087",
+    "bytes": 84549
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 42 - Free response with three damping levels.png",
+    "dest": "content/_media/350231d7215d-PSA---PH-42---Free-response-with-three-damping-levels.png",
+    "sha256": "bfce25050a75103bc6a7ec3a75bce16aced42e0fff75c76635898354ef4b5e52",
+    "bytes": 85141
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 43 - Driven displacement response near resonance.png",
+    "dest": "content/_media/99089eda4bb6-PSA---PH-43---Driven-displacement-response-near-resonance.png",
+    "sha256": "32b0b5466686613dc979710de608f754a27b16f59fe1622f29225e91ed300eb2",
+    "bytes": 89444
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 44 - Follow a pulse and a point on the rope.png",
+    "dest": "content/_media/a99cf8da43e9-PSA---PH-44---Follow-a-pulse-and-a-point-on-the-rope.png",
+    "sha256": "0f2c76446c7df5b8e783e4b1b57c1e2d1b9b588aa400142b80ab813affaa8832",
+    "bytes": 81391
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 45 - Wavelength in space and period in time.png",
+    "dest": "content/_media/1688e5583691-PSA---PH-45---Wavelength-in-space-and-period-in-time.png",
+    "sha256": "e19b9a383a8c74528b036b195de2502ed4b0aec01e21b3695355b8368afffb54",
+    "bytes": 76894
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 46 - One crest moving a quarter wavelength.png",
+    "dest": "content/_media/e8cdeb9835d3-PSA---PH-46---One-crest-moving-a-quarter-wavelength.png",
+    "sha256": "c39741637caa4f1512f4535961bdc9d6bdf4fe7d980fd9469a7068eb4d19bd0e",
+    "bytes": 87198
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 47 - Wave travel and local displacement.png",
+    "dest": "content/_media/db477daf9284-PSA---PH-47---Wave-travel-and-local-displacement.png",
+    "sha256": "d88d6231e0eaf391bf8fb1e796a8b51ef98b27ba78dad321e09d0634848b6ccb",
+    "bytes": 88054
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 48 - String tension changes pulse speed.png",
+    "dest": "content/_media/fa035054c3f3-PSA---PH-48---String-tension-changes-pulse-speed.png",
+    "sha256": "b2730179bfa191cc27f6bbb8f8c2b0ed2f741982c273500624ac2954a0f001f9",
+    "bytes": 84395
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 49 - Air pressure as a compression passes.png",
+    "dest": "content/_media/fbb79fd2cf99-PSA---PH-49---Air-pressure-as-a-compression-passes.png",
+    "sha256": "adf8708644de9b473106ba0fa525c274b94c0106abb1ccd2ebcfecae71351e31",
+    "bytes": 103861
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 50 - Wave direction from a fixed phase.png",
+    "dest": "content/_media/376ec6191a5e-PSA---PH-50---Wave-direction-from-a-fixed-phase.png",
+    "sha256": "b34c2a208872a407327447953926271e9aad66e950191a55e7cc161463415345",
+    "bytes": 77363
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 51 - Sound power spreads over a larger sphere.png",
+    "dest": "content/_media/b8a0cb73ec50-PSA---PH-51---Sound-power-spreads-over-a-larger-sphere.png",
+    "sha256": "fc7e331d921cd996ee204341a62132d19f06b9d3a193a3bb19d90973c675dcbb",
+    "bytes": 90771
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 52 - Intensity ratios on the decibel scale.png",
+    "dest": "content/_media/eafe61eec1ab-PSA---PH-52---Intensity-ratios-on-the-decibel-scale.png",
+    "sha256": "e9d7e61ace87e8545a3684165d3cbcfeb127b8629b15093afd8f6ac219e73af3",
+    "bytes": 88978
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 53 - Sound travels different distances in different media.png",
+    "dest": "content/_media/0c0485817e91-PSA---PH-53---Sound-travels-different-distances-in-different-media.png",
+    "sha256": "f1680491c7dbba76645b702992d42a9fa024d5271882af78c4af710657986d2d",
+    "bytes": 85129
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 54 - Sound travels faster in warmer air.png",
+    "dest": "content/_media/8bb105f4c7a9-PSA---PH-54---Sound-travels-faster-in-warmer-air.png",
+    "sha256": "fec4ba12072581fddc01721dfa90f3b2892cc19fd63efc04ab0400cfb8079530",
+    "bytes": 87585
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 55 - Echo timing measures the out and back path.png",
+    "dest": "content/_media/79d85e199f11-PSA---PH-55---Echo-timing-measures-the-out-and-back-path.png",
+    "sha256": "aa25d9b18c33399d79ee279c6a890cb9f2f098ae0e9238662603434ee420a941",
+    "bytes": 94732
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 56 - Balance the torques around a fulcrum.png",
+    "dest": "content/_media/8feb2cc8f766-PSA---PH-56---Balance-the-torques-around-a-fulcrum.png",
+    "sha256": "082d9cc1e95e42352de4a2b67436d03a5ba5931aa8e34eb5f53de2dca8fcc21f",
+    "bytes": 82200
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 57 - Count the rope segments that carry the load.png",
+    "dest": "content/_media/68a8a5904580-PSA---PH-57---Count-the-rope-segments-that-carry-the-load.png",
+    "sha256": "2c649c8a457ae7b0e199934edd705470452009af61cb9a0d8877c85461fc02d4",
+    "bytes": 72913
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 58 - Measure force gain and useful work.png",
+    "dest": "content/_media/e9fdf5bd72ae-PSA---PH-58---Measure-force-gain-and-useful-work.png",
+    "sha256": "3440e1b03414dcb44e4f4506f637d4b8d52d152d2715df8d9d534c73ca0bfda7",
+    "bytes": 85191
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 59 - Wheel and drum share one rotation.png",
+    "dest": "content/_media/a08e1d9a7d1a-PSA---PH-59---Wheel-and-drum-share-one-rotation.png",
+    "sha256": "a351f7ebe4368093593c07bc0b944af2081ef0c347e844c24bcfaaf877021c5a",
+    "bytes": 85338
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 60 - Ramp length and vertical rise.png",
+    "dest": "content/_media/4f3a503d1aa3-PSA---PH-60---Ramp-length-and-vertical-rise.png",
+    "sha256": "47c151a1ad9c3131a3a677b55ca4b5bcec56ec0bf5f2f8033d681d649c3a4e5d",
+    "bytes": 81636
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 61 - External gears trade speed for torque.png",
+    "dest": "content/_media/d99e9a08ecbe-PSA---PH-61---External-gears-trade-speed-for-torque.png",
+    "sha256": "2ddc77145901bf0ccdf68ca8fae2ba03fe337e9bcbf89d3830734b0303acbaff",
+    "bytes": 93943
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 62 - An open belt turns both pulleys the same way.png",
+    "dest": "content/_media/cde77ad393ca-PSA---PH-62---An-open-belt-turns-both-pulleys-the-same-way.png",
+    "sha256": "b0040d51bef777d9eaef96811956ea8427789ab2185fd3dc0c979c2670f04175",
+    "bytes": 86855
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 63 - A wedge turns travel into sideways opening.png",
+    "dest": "content/_media/9623e68630e6-PSA---PH-63---A-wedge-turns-travel-into-sideways-opening.png",
+    "sha256": "a20f5f35683be63e6992b3c2d50d346ba7a89bbe795ef0d58748a4520fef822e",
+    "bytes": 83564
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 64 - Count the thread starts to find the lead.png",
+    "dest": "content/_media/823792bdba2c-PSA---PH-64---Count-the-thread-starts-to-find-the-lead.png",
+    "sha256": "061060440beef6e22065f7e571a973f74e8842adf409148b694d2293954432e9",
+    "bytes": 80236
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 65 - One turn moves the handle and raises the load.png",
+    "dest": "content/_media/e97c1416cb2a-PSA---PH-65---One-turn-moves-the-handle-and-raises-the-load.png",
+    "sha256": "f13d008f14d6716a833a5659be146bab2debd089742d9a4356bf6d812f3cdb64",
+    "bytes": 93005
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 66 - Same temperature in two water samples.png",
+    "dest": "content/_media/823ca5e4c814-PSA---PH-66---Same-temperature-in-two-water-samples.png",
+    "sha256": "149e99739044614b789751b3cc8371f7af8d9b57a77df37a03c1d287e8ec00bb",
+    "bytes": 76018
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 67 - Heat enters water from a warmer source.png",
+    "dest": "content/_media/bf54758134bc-PSA---PH-67---Heat-enters-water-from-a-warmer-source.png",
+    "sha256": "a90a5a4789999ed2b6de80460ee667cc362877a28dda35e0f7ab3449ab9fd640",
+    "bytes": 82500
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 68 - Heat and stirring change internal energy.png",
+    "dest": "content/_media/ab3992a9a8bd-PSA---PH-68---Heat-and-stirring-change-internal-energy.png",
+    "sha256": "7827ffaed3fa8fef186d5a11fe9b235ca520759689f54b12f5dbcb59bf985e37",
+    "bytes": 84700
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 69 - Measure the change in bar length.png",
+    "dest": "content/_media/f69ae52874b5-PSA---PH-69---Measure-the-change-in-bar-length.png",
+    "sha256": "22f54ccd923dcbc0ac3f62d266a5268cc8f41e007d144e7a2ade87c614ae184b",
+    "bytes": 86593
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 70 - A small size change affects all three dimensions.png",
+    "dest": "content/_media/c397c6b02c52-PSA---PH-70---A-small-size-change-affects-all-three-dimensions.png",
+    "sha256": "0fdcb1c4c888e9562ff0199d15cfb299fd101ea628d3bcd6a9184e6a89f057ef",
+    "bytes": 88291
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 71 - Read a water heating curve stage by stage.png",
+    "dest": "content/_media/560c3cceec1c-PSA---PH-71---Read-a-water-heating-curve-stage-by-stage.png",
+    "sha256": "c3737a66cd5b24a02e4d6b8913c92a7613649071b33939bdaa8068ab36830618",
+    "bytes": 74935
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 72 - Add the melting and warming energy.png",
+    "dest": "content/_media/f1eb3ee8243d-PSA---PH-72---Add-the-melting-and-warming-energy.png",
+    "sha256": "8377a958c4819c1e30802af839fb5b9649bde3e04e2541ac2b7ddb97de28432f",
+    "bytes": 89972
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 73 - Heat conducts through a wall.png",
+    "dest": "content/_media/bbf8ef0b4f27-PSA---PH-73---Heat-conducts-through-a-wall.png",
+    "sha256": "5707be1c93058034a88a0f736a5b89e54b3948acf7e9f7f1cd12428dc0ecb8c2",
+    "bytes": 85094
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 74 - Moving fluid carries heat away.png",
+    "dest": "content/_media/b686ae12e3ce-PSA---PH-74---Moving-fluid-carries-heat-away.png",
+    "sha256": "a306329dc0ecabb696b66cd9774b287642538e8972d1b35ca87cebb9b6d76787",
+    "bytes": 79431
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 75 - Radiation travels both ways.png",
+    "dest": "content/_media/1b64879d9837-PSA---PH-75---Radiation-travels-both-ways.png",
+    "sha256": "bac852e8403e942f512d9cc3836cac018db091099591ca0cddf865783909b8f1",
+    "bytes": 94440
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 76 - Use the absolute gas pressure.png",
+    "dest": "content/_media/08399e445db4-PSA---PH-76---Use-the-absolute-gas-pressure.png",
+    "sha256": "0056fd61fca71ed2df6ca985f5eecf4db9200d19214625fdd15245184ec61b47",
+    "bytes": 92412
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 77 - Track what stays fixed.png",
+    "dest": "content/_media/2edd402037ea-PSA---PH-77---Track-what-stays-fixed.png",
+    "sha256": "febca5275f3d0103e89e4df53e4b69cd8e1af23abf22c8ae3138fc681c3da2d7",
+    "bytes": 93057
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 78 - Same temperature different molecular speeds.png",
+    "dest": "content/_media/74af11897949-PSA---PH-78---Same-temperature-different-molecular-speeds.png",
+    "sha256": "744d1d4022d92704b57267e0770112bdaa0aa451efdb0cf7d3e9c8a199477c38",
+    "bytes": 91035
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 79 - Moving a piston transfers work.png",
+    "dest": "content/_media/0c5a36ed4ad9-PSA---PH-79---Moving-a-piston-transfers-work.png",
+    "sha256": "baea3b38e6d1dd62469fd0f255141fe6231525591264ef7c64a42eaef2b59746",
+    "bytes": 84117
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 80 - Same end states different boundary work.png",
+    "dest": "content/_media/a013c3415411-PSA---PH-80---Same-end-states-different-boundary-work.png",
+    "sha256": "cc799c7d4c13cb5e8f9f5c0f2bfb74a56db4dccb625155ccbe9a994fc5724cfb",
+    "bytes": 90750
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 81 - Heat equals stored energy increase plus work out.png",
+    "dest": "content/_media/d5f0972c418c-PSA---PH-81---Heat-equals-stored-energy-increase-plus-work-out.png",
+    "sha256": "e9fff9789000cab0d0bb529936b6d7a4f3694335ee2f1b17849ddba4426f255a",
+    "bytes": 95809
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 82 - Pressure pushes fluid across the inlet.png",
+    "dest": "content/_media/e1aa4247bf8b-PSA---PH-82---Pressure-pushes-fluid-across-the-inlet.png",
+    "sha256": "30b8c9a48b085622db1106268ef0f74d8212ffcd1e482046c82c688eae0a8331",
+    "bytes": 89613
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 83 - Group internal energy and flow work.png",
+    "dest": "content/_media/f51d745bd099-PSA---PH-83---Group-internal-energy-and-flow-work.png",
+    "sha256": "583bac091cd8f4a500df8b7c8f66dc02d6d54dfce6d41ec91d36420b549778b0",
+    "bytes": 93365
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 84 - Balance power across the turbine.png",
+    "dest": "content/_media/e9579c39e0b4-PSA---PH-84---Balance-power-across-the-turbine.png",
+    "sha256": "d5fd57523a529daf28169ea81407ba5a99008bef955e452c36b65777c2295991",
+    "bytes": 88026
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 85 - A turbine delivers shaft power.png",
+    "dest": "content/_media/a24165558613-PSA---PH-85---A-turbine-delivers-shaft-power.png",
+    "sha256": "cc50360bbad82570a8b27096870e566e81a8420351f0e8ef758367cca75011c8",
+    "bytes": 85314
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 86 - A compressor takes shaft power in.png",
+    "dest": "content/_media/4d7b87e53935-PSA---PH-86---A-compressor-takes-shaft-power-in.png",
+    "sha256": "f2818657ddda35d22267237a2db46d4d27b1511e37e0fa66ecedbf3660bbc77d",
+    "bytes": 89600
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 87 - A pump raises liquid head.png",
+    "dest": "content/_media/8cbc14ebf70a-PSA---PH-87---A-pump-raises-liquid-head.png",
+    "sha256": "eeb57012918ba1291184e9932292557c4cbf92f79f29defd06bb30afe2e2fa1e",
+    "bytes": 87334
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 88 - A nozzle converts enthalpy into speed.png",
+    "dest": "content/_media/0b02fab8cb86-PSA---PH-88---A-nozzle-converts-enthalpy-into-speed.png",
+    "sha256": "e7d227a462e1b105a4da2c4ec04c53cce72c97d0b4d6c4c0d9e992ef8f3eea5f",
+    "bytes": 82263
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 89 - Three ways to route heat exchanger streams.png",
+    "dest": "content/_media/5c45026d09d4-PSA---PH-89---Three-ways-to-route-heat-exchanger-streams.png",
+    "sha256": "f0a85028dc3f0a7439e61a1bf3971f0198d8c902cfaf368372a86f2976e7a603",
+    "bytes": 77449
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 90 - Balance heat duty on both streams.png",
+    "dest": "content/_media/e7d08da2fcbb-PSA---PH-90---Balance-heat-duty-on-both-streams.png",
+    "sha256": "0ff3fed9868201a96023540c4820dfdb06e412c6d8a4254d3922dcc2c0db8df1",
+    "bytes": 92840
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 91 - Read the temperature gap at each end.png",
+    "dest": "content/_media/cf768eb89e12-PSA---PH-91---Read-the-temperature-gap-at-each-end.png",
+    "sha256": "97c28dac31a90daad41300c0232f71675d91aa54c3dfd788f59f384191d623a3",
+    "bytes": 91513
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 92 - Same volume different fluid mass.png",
+    "dest": "content/_media/625cb0340130-PSA---PH-92---Same-volume-different-fluid-mass.png",
+    "sha256": "53af1b4a98c9f6d47e9650ce40b051c5a3356e4d74dc8fbdcbe25e99fd6af28a",
+    "bytes": 80271
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 93 - Pressure rises with vertical depth.png",
+    "dest": "content/_media/c19e4bddace6-PSA---PH-93---Pressure-rises-with-vertical-depth.png",
+    "sha256": "f57100b805e1fd52cea9b2eae48a1cc0b9c3703a33b985b0b6988af6e5c55e06",
+    "bytes": 87641
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 94 - Read vertical level differences in a manometer.png",
+    "dest": "content/_media/012e04752a5d-PSA---PH-94---Read-vertical-level-differences-in-a-manometer.png",
+    "sha256": "68d930ed3d628d24aa66489088a90ff34258b34049a3d74fb8444a0a69c35333",
+    "bytes": 86920
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 95 - The same pressure increase reaches both taps.png",
+    "dest": "content/_media/3f903455eaf5-PSA---PH-95---The-same-pressure-increase-reaches-both-taps.png",
+    "sha256": "08f4cecd9f605319970dd444d98e33bccfa920cd41dbe673d25a6d3d5554ed8c",
+    "bytes": 81836
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 96 - A larger piston gives more force and less travel.png",
+    "dest": "content/_media/9e93a524554a-PSA---PH-96---A-larger-piston-gives-more-force-and-less-travel.png",
+    "sha256": "25e64df833dcf31ee636633c5961a0dae56977ac05a6b05787b01ff1951359ce",
+    "bytes": 81741
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 97 - A floating block displaces its own weight.png",
+    "dest": "content/_media/20a941b4a78e-PSA---PH-97---A-floating-block-displaces-its-own-weight.png",
+    "sha256": "e718261e20b3ed0ac7e59b1d9c927e8cb27219bf0ebf689f16872c8932383f93",
+    "bytes": 84418
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 98 - Compute flow from area and average speed.png",
+    "dest": "content/_media/545ab57e80db-PSA---PH-98---Compute-flow-from-area-and-average-speed.png",
+    "sha256": "8531713a17ee65e6c3ab168fb7e7940030eb8ecbb353233d61089d7600525af5",
+    "bytes": 90746
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PH 99 - The same flow passes through both sections.png",
+    "dest": "content/_media/c36ad627f239-PSA---PH-99---The-same-flow-passes-through-both-sections.png",
+    "sha256": "85418b3c9871ea50b4d3b6a31d678fe6ba7212c273f580df6c9e37394f380456",
+    "bytes": 85530
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PR 01 - Signal path.png",
+    "dest": "content/_media/d1065a3b16e6-PSA---PR-01---Signal-path.png",
+    "sha256": "77fc031a06112fd9a2868263357c9bc9e27d08a0458f08c65435999f0bd04a8f",
+    "bytes": 143020
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PR 02 - Relay technologies.png",
+    "dest": "content/_media/24714bc8c235-PSA---PR-02---Relay-technologies.png",
+    "sha256": "38beda48fb220f918ad75480c6d0e006fd6d473619c9bcc224ff17b67f2e9e44",
+    "bytes": 158573
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PR 03 - Directional supervision.png",
+    "dest": "content/_media/19a0152823b6-PSA---PR-03---Directional-supervision.png",
+    "sha256": "961dcab2140cdad512a53db20b7a017ef57805634020a9c482aa3bead10e7778",
+    "bytes": 151974
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PR 04 - Bus differential.png",
+    "dest": "content/_media/bce50450c0c4-PSA---PR-04---Bus-differential.png",
+    "sha256": "50b08a7069ace3e57a0c53dbd9e8dab2a8823bbf644b5de2eec60021135f13f9",
+    "bytes": 129300
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PR 05 - Apparent impedance.png",
+    "dest": "content/_media/ae772696e90f-PSA---PR-05---Apparent-impedance.png",
+    "sha256": "d8ccdd30379193b0e66affeeb4c5c5e46ac601e714c839807d780e474cd577a0",
+    "bytes": 112715
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PR 06 - Voltage and frequency functions.png",
+    "dest": "content/_media/5b2191e4bcf1-PSA---PR-06---Voltage-and-frequency-functions.png",
+    "sha256": "c542dee5c5f6c968cb141640b47818c6cf30c843d533cfc33b3978e525f988ff",
+    "bytes": 133983
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PR 07 - Test boundary.png",
+    "dest": "content/_media/321a4baf00d5-PSA---PR-07---Test-boundary.png",
+    "sha256": "d3aae4be4cd9a212a1b0793717ee2d0b72db385cfab0f6534ea7c5909b96bf18",
+    "bytes": 142478
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PR 08 - Event records.png",
+    "dest": "content/_media/c1234ba2496e-PSA---PR-08---Event-records.png",
+    "sha256": "997847752e070900862918e41c2960a9d7df5d464a4909740cef33cdaaf1204b",
+    "bytes": 123852
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 01 - System one-line.png",
+    "dest": "content/_media/c1a9d526df70-PSA---PSP-01---System-one-line.png",
+    "sha256": "3f25e9b5b83888d1ec1353a6b68b89ed707f2b3af2d503b6474c21aa8aae22ca",
+    "bytes": 130474
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 02 - Feeder tie.png",
+    "dest": "content/_media/f92e665c1478-PSA---PSP-02---Feeder-tie.png",
+    "sha256": "d4ef27cd1be0037859838d47f785ec2680e35e2de5b4fe6c002f4afb93600b6b",
+    "bytes": 133711
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 03 - Per-Unit bases.png",
+    "dest": "content/_media/a4495c2df2bf-PSA---PSP-03---Per-Unit-bases.png",
+    "sha256": "0b64ec4ac9c5d0de7f09074ff13f29a89ac913094411649a527a1e163a77ce4b",
+    "bytes": 130122
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 04 - Fault paths.png",
+    "dest": "content/_media/9a45bd52b604-PSA---PSP-04---Fault-paths.png",
+    "sha256": "9d8bcfce66e4d7430ffa4b8b71114c1b58c5cd349f63a1d827fcff7e2cdbb215",
+    "bytes": 102301
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 05 - Transformer fault estimate.png",
+    "dest": "content/_media/a1ad24f96002-PSA---PSP-05---Transformer-fault-estimate.png",
+    "sha256": "881692914dfdf137a5953c5e1d14eda17446b9950b033400f28eaed6e2201695",
+    "bytes": 143595
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 06 - Ground return path.png",
+    "dest": "content/_media/4a56eb4353ae-PSA---PSP-06---Ground-return-path.png",
+    "sha256": "a0bdd4869ac4c832b38e13a831e21c38252da4df48bbb567080e24eda5715f61",
+    "bytes": 116855
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 07 - CT and VT ratios.png",
+    "dest": "content/_media/2b850b5bb18e-PSA---PSP-07---CT-and-VT-ratios.png",
+    "sha256": "0443dd652be5066444f5bbc5b29149f71cc96a128655a0b72fab24d583add4f5",
+    "bytes": 124730
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 08 - Zone overlap.png",
+    "dest": "content/_media/c1bf4faf604d-PSA---PSP-08---Zone-overlap.png",
+    "sha256": "763ecd1fad7779b8708661df9226deb564e32bb4a1cdd93eaf5e4c417c0e2aff",
+    "bytes": 113616
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 09 - Coordination interval.png",
+    "dest": "content/_media/f3dfe144d432-PSA---PSP-09---Coordination-interval.png",
+    "sha256": "cfc82c2e3ebcf90b757e7c58218736040be2e31e0b9e4341ca4fae07b5117845",
+    "bytes": 148554
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 10 - Breaker failure.png",
+    "dest": "content/_media/81bd6991eab1-PSA---PSP-10---Breaker-failure.png",
+    "sha256": "6fb2a08d8e848b45e638584af047e296f69ae8ccf717f2bbc6eb02def0313b52",
+    "bytes": 140868
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 11 - Reading a relay curve.png",
+    "dest": "content/_media/f0631b48ed06-PSA---PSP-11---Reading-a-relay-curve.png",
+    "sha256": "1f32cbf5f125d76722ffacc86a83389641300633e722a27b2307fb3acc0a50a2",
+    "bytes": 207415
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 12 - IEC inverse family.png",
+    "dest": "content/_media/e17c281927de-PSA---PSP-12---IEC-inverse-family.png",
+    "sha256": "3009e8b721179917736f1f2955a8d0236ff9fe6c1329c1d3ab36cc88d365b3fe",
+    "bytes": 236617
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 13 - IEEE inverse family.png",
+    "dest": "content/_media/da954157d4af-PSA---PSP-13---IEEE-inverse-family.png",
+    "sha256": "d2b107e97b0db7f828fd46c6fd9acea4b87b0f540e54f589c3197960985f5d10",
+    "bytes": 227446
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 14 - Near pickup.png",
+    "dest": "content/_media/877a3008db7a-PSA---PSP-14---Near-pickup.png",
+    "sha256": "48c7210225404aff0e18b57fa14955356b0d9f916a0e219bf096d6d6e399e61a",
+    "bytes": 201633
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 15 - SEL U3 timing.png",
+    "dest": "content/_media/005d7110ffe0-PSA---PSP-15---SEL-U3-timing.png",
+    "sha256": "6e8cba7ef79aa3dd6811bfbed2e54d7aab49f9ca81dd20d8f673807f4873b0ed",
+    "bytes": 239458
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 16 - SEL C2 high set.png",
+    "dest": "content/_media/29741534189a-PSA---PSP-16---SEL-C2-high-set.png",
+    "sha256": "0841091ae727ba2c358966b1b6d7db5307314b5def382c18857809e7c11f58fc",
+    "bytes": 217498
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 17 - SEL stage boundary.png",
+    "dest": "content/_media/d58c5ad84224-PSA---PSP-17---SEL-stage-boundary.png",
+    "sha256": "aacd7a0950f3d4a5aa489b56df5f40e83f783107662ef9dac4b782ca045e0ffe",
+    "bytes": 245864
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - PSP 18 - Trip path timing.png",
+    "dest": "content/_media/2e621cf2cb1e-PSA---PSP-18---Trip-path-timing.png",
+    "sha256": "4a990174a59afa931cd5166025e34c66acfceea504a879d21cb0df5fcdc739a9",
+    "bytes": 192963
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - RMS and peak.png",
+    "dest": "content/_media/1c2ce1c871f5-PSA---RMS-and-peak.png",
+    "sha256": "153b02d1f18c2c4ccd0227eb36deb16a60130cdb29d32ce956b9dac462c83c4e",
+    "bytes": 106181
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SQ 01 - State feedback.png",
+    "dest": "content/_media/1d417636ef77-PSA---SQ-01---State-feedback.png",
+    "sha256": "433e1e3638875f779583756846842f5da3963fc544c1686625067f243d9f8ffc",
+    "bytes": 127253
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SQ 02 - Transparent latch.png",
+    "dest": "content/_media/9e496d2c8dca-PSA---SQ-02---Transparent-latch.png",
+    "sha256": "2120d2ad3181d142c013f5137b24890e5839ae5d672f9289f22c3c4761679bee",
+    "bytes": 107283
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SQ 03 - Rising edge capture.png",
+    "dest": "content/_media/370fdcddc4d4-PSA---SQ-03---Rising-edge-capture.png",
+    "sha256": "661020c880f3a0c0b83d51c58b56f387c21a2057ea92ff9801da37ac52985def",
+    "bytes": 115025
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SQ 04 - Setup and hold.png",
+    "dest": "content/_media/8a7da1eb8dd0-PSA---SQ-04---Setup-and-hold.png",
+    "sha256": "ea49237b45969393757e055fed52b8acc49106444b5b70095edccd70e39abb86",
+    "bytes": 102410
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SQ 05 - Modulo eight.png",
+    "dest": "content/_media/3ca8ec98333d-PSA---SQ-05---Modulo-eight.png",
+    "sha256": "6dfcffc0f4ace951611e776e2c21609200f7e8c1f3df72c6835ecaf773c635e7",
+    "bytes": 99846
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SQ 06 - Serial input.png",
+    "dest": "content/_media/f1bce6c5edcb-PSA---SQ-06---Serial-input.png",
+    "sha256": "5626021f05ef00825bbdc06bbcc12e6b99bbbca19c51dfc5f796b83d25dfd80f",
+    "bytes": 113436
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SS 01 - Station functions.png",
+    "dest": "content/_media/42c555815c0d-PSA---SS-01---Station-functions.png",
+    "sha256": "1404022c05fed890f76c0982327cd56b9a87b3f3df26ee2ed8fe66166a988c44",
+    "bytes": 152532
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SS 02 - Drawing views.png",
+    "dest": "content/_media/af903771c401-PSA---SS-02---Drawing-views.png",
+    "sha256": "122ee41bb4d4b13950e0f35b9faa5ba9cae24c52974c23f7233e9c9127640346",
+    "bytes": 127796
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SS 03 - AIS and GIS.png",
+    "dest": "content/_media/41386af0801f-PSA---SS-03---AIS-and-GIS.png",
+    "sha256": "c1bc373d6cad3df938ac6b5152d51c7cfcddf3a9d17c04113295c6018a12acb9",
+    "bytes": 143935
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SS 04 - Single and sectionalized bus.png",
+    "dest": "content/_media/dc0decec2154-PSA---SS-04---Single-and-sectionalized-bus.png",
+    "sha256": "e9489af43ed24492a735133e681718a5b1c17aa3e5d38fabdd42d501493626c0",
+    "bytes": 131789
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SS 05 - Transfer and selector buses.png",
+    "dest": "content/_media/fb4040ca7c14-PSA---SS-05---Transfer-and-selector-buses.png",
+    "sha256": "d89e47d70ea3935669527892bf358ff7494b300b38840444cf19db8c54c78855",
+    "bytes": 142110
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SS 06 - Ring bus.png",
+    "dest": "content/_media/4ba4e2372855-PSA---SS-06---Ring-bus.png",
+    "sha256": "3af811638d5c09dfc6049aa62036c1a846e9e727306659fe3c2f49a889c3ccc1",
+    "bytes": 109788
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SS 07 - Breaker and a half.png",
+    "dest": "content/_media/7e9fd74fa5b4-PSA---SS-07---Breaker-and-a-half.png",
+    "sha256": "0eaa7cc61bdb41dcfb3f7d6d7892e9df26554f44a63e2e73bbeaadb26b21a9d8",
+    "bytes": 117559
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SS 08 - Switching device roles.png",
+    "dest": "content/_media/40278211a8cc-PSA---SS-08---Switching-device-roles.png",
+    "sha256": "c3376b879ed393ef958fe45a435cf230e103e642cb1fae0aef4ec390e793b607",
+    "bytes": 165070
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SS 09 - Station service and DC.png",
+    "dest": "content/_media/753e728652b3-PSA---SS-09---Station-service-and-DC.png",
+    "sha256": "2d9a7c686c873e9b721a7473f0fdd002a41530a22a90ea2c1aa9607f4b2a784d",
+    "bytes": 160768
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SS 10 - Drawing and evidence.png",
+    "dest": "content/_media/0f9082090f26-PSA---SS-10---Drawing-and-evidence.png",
+    "sha256": "9a79582b0269cdbae6a0ff5d4694c915d3f6f900e53303e98c14f7f90366770c",
+    "bytes": 154417
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 01 - Load flow inputs and bus types.png",
+    "dest": "content/_media/b7a48110bf3b-PSA---ST-01---Load-flow-inputs-and-bus-types.png",
+    "sha256": "194bda6b60f8d864d835e39a7a092e60171a21cbf7914b6dddffe663407f4ae5",
+    "bytes": 84234
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 01 - Power loss.png",
+    "dest": "content/_media/5036a8a7d014-PSA---ST-01---Power-loss.png",
+    "sha256": "b2efc8f08ef0d3f235628640a24abffcbb1233078bb0341abb1dad75431951c5",
+    "bytes": 154763
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 02 - Disk sector.png",
+    "dest": "content/_media/4a79ff6d4d48-PSA---ST-02---Disk-sector.png",
+    "sha256": "63f6ce297626b6fed72c1e9cbc0de09dc0c809a62e9f6dabb257642a63c0cf18",
+    "bytes": 179880
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 02 - Two bus load flow results.png",
+    "dest": "content/_media/1e55de487dd2-PSA---ST-02---Two-bus-load-flow-results.png",
+    "sha256": "1c7e3247352554a110ce9801713a9265a3319932696c79bbc7055dcec45bcca8",
+    "bytes": 94273
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 03 - Comparing load flow cases.png",
+    "dest": "content/_media/d6a05956f78b-PSA---ST-03---Comparing-load-flow-cases.png",
+    "sha256": "637ad4f600b2325cd594ac82c3288cd04939c0c34d30816651fe8599da5a0e9b",
+    "bytes": 86042
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 03 - Erase scope.png",
+    "dest": "content/_media/7121c65b062d-PSA---ST-03---Erase-scope.png",
+    "sha256": "d0e8197627ba3c3f972018128991735e32113d2094b680e37afef90b2ee2408a",
+    "bytes": 141066
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 04 - Fault current depends on the bus.png",
+    "dest": "content/_media/9db538e92510-PSA---ST-04---Fault-current-depends-on-the-bus.png",
+    "sha256": "e8b05776f63d3ef06fd10fd3755374e9bb312c1c331ce96bdb182f86615fae6f",
+    "bytes": 78946
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 04 - Wear leveling.png",
+    "dest": "content/_media/9cd63f386d1b-PSA---ST-04---Wear-leveling.png",
+    "sha256": "357fe85db27ed43da50e4798db1b1d68ed3c08742d69b141c3ed5f589530693f",
+    "bytes": 129523
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 05 - Strong and weak source fault cases.png",
+    "dest": "content/_media/5162825090d5-PSA---ST-05---Strong-and-weak-source-fault-cases.png",
+    "sha256": "7665114e5c0291beae9054a95736b733fe67a408048c5064b94a37f27d6042eb",
+    "bytes": 88313
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 06 - Fault current quantities and duty basis.png",
+    "dest": "content/_media/09a883edbd7f-PSA---ST-06---Fault-current-quantities-and-duty-basis.png",
+    "sha256": "28ffc7d5ded2ecf9dffe7f563f0ed5f936962617770300c7b6aa0e5beb3c6090",
+    "bytes": 94747
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 07 - Read the time boundary on a TCC.png",
+    "dest": "content/_media/f5d833f9e66a-PSA---ST-07---Read-the-time-boundary-on-a-TCC.png",
+    "sha256": "26cc3669dd5e49eddd6ede6aca4a0d1e9018bc841dfe2db3434248760dc83c3c",
+    "bytes": 78453
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 08 - Compare timing at each fault level.png",
+    "dest": "content/_media/6f1188a7ae20-PSA---ST-08---Compare-timing-at-each-fault-level.png",
+    "sha256": "fb7c41af98fac9785f292c39e3696149da7510527ca54145992e2f7a562cc59b",
+    "bytes": 81892
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - ST 09 - Trace a coordination finding to its evidence.png",
+    "dest": "content/_media/23bd7dbdb5a0-PSA---ST-09---Trace-a-coordination-finding-to-its-evidence.png",
+    "sha256": "565aeaed5453aa9bc961a25d67476c5729345fd9e6618d6d3f2e764e962227dc",
+    "bytes": 93450
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SY 01 - Three classical stability questions.png",
+    "dest": "content/_media/e3433dcc459c-PSA---SY-01---Three-classical-stability-questions.png",
+    "sha256": "17a172bb20e9f78a2cdf2500e4931e88ed0c0c689e07c204a62ec3cae52a0cd3",
+    "bytes": 80864
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SY 02 - Rotor angle and electrical power.png",
+    "dest": "content/_media/69bd0856856e-PSA---SY-02---Rotor-angle-and-electrical-power.png",
+    "sha256": "f2ea5ea725a0c1d9b8894744d6f1e0ea97846ae96b7d44bfa76905ac177cb7eb",
+    "bytes": 85331
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SY 03 - Two clearing times two rotor swings.png",
+    "dest": "content/_media/efec666d46e9-PSA---SY-03---Two-clearing-times-two-rotor-swings.png",
+    "sha256": "a76dc19c5bd7b4e73103b373ff1b3fe3bba62fbdd0e743c460f2a2193db530b3",
+    "bytes": 87442
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SY 04 - Read damping from an oscillation.png",
+    "dest": "content/_media/ed799d95c23e-PSA---SY-04---Read-damping-from-an-oscillation.png",
+    "sha256": "790af0183600e599af207123d64385e5a182301cdc9631062ec2bbc19832d3a8",
+    "bytes": 82859
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SY 05 - Voltage response as loading rises.png",
+    "dest": "content/_media/1cd977449269-PSA---SY-05---Voltage-response-as-loading-rises.png",
+    "sha256": "02051c8752dbc630bb53bd2de57d0120de7ee8cd3a5cee09cc35d918cec1bf15",
+    "bytes": 92787
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SY 06 - Initial slope nadir and recovery.png",
+    "dest": "content/_media/caecf6e848ab-PSA---SY-06---Initial-slope-nadir-and-recovery.png",
+    "sha256": "0850d2f1bbb626a62d39fd881da3aab13b038e19f5b9fa101eaf5aa121d69edf",
+    "bytes": 93229
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - SY 07 - Trace a stability result to the case.png",
+    "dest": "content/_media/99f3556a4e6d-PSA---SY-07---Trace-a-stability-result-to-the-case.png",
+    "sha256": "f1b4cca8ea7447f5577ad5687b4de6059f4f169f186291c85e1139464c95f6ce",
+    "bytes": 84276
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TX 01 - Shared flux.png",
+    "dest": "content/_media/503d41235dc6-PSA---TX-01---Shared-flux.png",
+    "sha256": "ed5bf9d2b4a8c73c5a6b517906c1489b843a6ed1fe449685412fbe20058922b8",
+    "bytes": 146374
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TX 02 - Core and coils.png",
+    "dest": "content/_media/787fa188f44f-PSA---TX-02---Core-and-coils.png",
+    "sha256": "790b80e57942a6ccab3196bb8ed9039ba25db9f1025532a696930b39116de16f",
+    "bytes": 186010
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TX 03 - Turns ratio.png",
+    "dest": "content/_media/b5a98ecfee65-PSA---TX-03---Turns-ratio.png",
+    "sha256": "d2d10ba72c9f640ebe4c68379a443c236477f68514bdf9d3c0c9066b3537e295",
+    "bytes": 133322
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TX 04 - Nameplate.png",
+    "dest": "content/_media/534acb5963f4-PSA---TX-04---Nameplate.png",
+    "sha256": "dba0b562fedaa8992d1c62a3c1a0e4521da3f93f5df6a3169c56cd75896b60ac",
+    "bytes": 146368
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TX 05 - Delta and wye.png",
+    "dest": "content/_media/497ab85708c2-PSA---TX-05---Delta-and-wye.png",
+    "sha256": "a7289c7ae7de8c5069b0c76c87f29b3bb0e9a5c670c6a70e257c992d48dc88c5",
+    "bytes": 126853
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TX 06 - Percent impedance.png",
+    "dest": "content/_media/3e38b5bf6ab1-PSA---TX-06---Percent-impedance.png",
+    "sha256": "50bd064eb417841640edd2a18cc7a37ee65226808784da24b5b8db439fcc2f6b",
+    "bytes": 106575
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TX 07 - Tap positions.png",
+    "dest": "content/_media/8e3cf4f32574-PSA---TX-07---Tap-positions.png",
+    "sha256": "1dd97d176170ad625a73225b0b6f7e254dd1c8ab914943babdda5a7672a3a335",
+    "bytes": 132495
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TX 08 - Reflected load.png",
+    "dest": "content/_media/f31f6a528833-PSA---TX-08---Reflected-load.png",
+    "sha256": "376cc3f5c884b862734a299eb87f1eeba7befc1abcaaac3ba26c142995f0c340",
+    "bytes": 119085
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXC 01 - Bushing.png",
+    "dest": "content/_media/31967ad145f8-PSA---TXC-01---Bushing.png",
+    "sha256": "c8b27ead02c2cedeeff1758629bc5286eab1442765b649fa3538073b5473fd56",
+    "bytes": 133722
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXC 02 - Conservator.png",
+    "dest": "content/_media/f42753d30ee6-PSA---TXC-02---Conservator.png",
+    "sha256": "5c018e62341a6812a0f115bffed93bc8ebc7f0bee57f568dbace75f95b88e520",
+    "bytes": 92147
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXC 03 - Breather.png",
+    "dest": "content/_media/780b55bdb24c-PSA---TXC-03---Breather.png",
+    "sha256": "0534a1fea2c6fbc4a1f6255510c86074bbd5f88a5d4b0f288e4b42a5b717fffc",
+    "bytes": 116599
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXC 04 - Cooling paths.png",
+    "dest": "content/_media/13e7d487d0a3-PSA---TXC-04---Cooling-paths.png",
+    "sha256": "e09a2b31cd0cae4f9d362fdeba2c7ac5b1f909df245484266be008e3c05c044e",
+    "bytes": 119809
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXC 05 - Tap changer duty.png",
+    "dest": "content/_media/08c3aa2af104-PSA---TXC-05---Tap-changer-duty.png",
+    "sha256": "f432a75ef7dbd75b8f6ccd720253e9fffed753fc4743e248a9b775d64c63cc24",
+    "bytes": 143793
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXC 06 - Indicators.png",
+    "dest": "content/_media/b5307907450b-PSA---TXC-06---Indicators.png",
+    "sha256": "39b04762c77d12fa6037445450eb121a88ceb7ef5b9d8b40ed1bc5e93019e4fa",
+    "bytes": 128259
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXC 07 - Pressure devices.png",
+    "dest": "content/_media/fe86182b15f1-PSA---TXC-07---Pressure-devices.png",
+    "sha256": "f5f09029207f5da2dcffe9bcd726e94f2f0d4fbd9dc9cf3892213b837e9313e5",
+    "bytes": 142035
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXC 08 - Buchholz.png",
+    "dest": "content/_media/73f25e1cb53a-PSA---TXC-08---Buchholz.png",
+    "sha256": "6f6fb06a99cc778c196193a12a4c399258932d9b10f81a3f34a54f49214e891a",
+    "bytes": 122247
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXM 01 - Maintenance record.png",
+    "dest": "content/_media/021d01a6a369-PSA---TXM-01---Maintenance-record.png",
+    "sha256": "d307dbeb1df4394503061e785484038c7fbba44e8c7ad110940bd413ec621b50",
+    "bytes": 143444
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXM 02 - Radiator comparison.png",
+    "dest": "content/_media/a060824fd387-PSA---TXM-02---Radiator-comparison.png",
+    "sha256": "7a7cda692c795437bb740898741e25815a1a8b27d1d595057f930d8cac1eb364",
+    "bytes": 125758
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXM 03 - Bushing C1 trend.png",
+    "dest": "content/_media/8d65f363552f-PSA---TXM-03---Bushing-C1-trend.png",
+    "sha256": "a7d7d25ce411943f1b0fbda567f0b1cf16548137dcf7b901ee93b5e572af8954",
+    "bytes": 113621
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXM 04 - Tap changer evidence.png",
+    "dest": "content/_media/51fc409a9788-PSA---TXM-04---Tap-changer-evidence.png",
+    "sha256": "17ec02ce62e6470f640aebb91fddf2b25f62f98783120996f119542779fda5c8",
+    "bytes": 145079
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXM 05 - Oil and paper.png",
+    "dest": "content/_media/fc6a093edc10-PSA---TXM-05---Oil-and-paper.png",
+    "sha256": "bf95f3d5c9c014197f44e2bea0f4a3897b3a258fb359fa504e6fc25a5a3d6ddf",
+    "bytes": 140578
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXM 06 - DGA sequence.png",
+    "dest": "content/_media/8450e57dd95c-PSA---TXM-06---DGA-sequence.png",
+    "sha256": "640927dd78c33c81d5dcbcc0de1c8815a0c21c8cb87935fa25f2637c310259da",
+    "bytes": 118842
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXM 07 - Core ground paths.png",
+    "dest": "content/_media/23a11200af4f-PSA---TXM-07---Core-ground-paths.png",
+    "sha256": "93b4411fdfe4a0c73fe6ea5957418c6fbbe0f920fc80047e45ff14f3f2483b95",
+    "bytes": 110550
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXM 08 - Through fault record.png",
+    "dest": "content/_media/3ae5fdbfb1ba-PSA---TXM-08---Through-fault-record.png",
+    "sha256": "52f3c8ee2ac7dc46b657d46dc0596d84960f21fe813eb99780a0ac66b88497d4",
+    "bytes": 155518
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXP 01 - Protection zone.png",
+    "dest": "content/_media/df1fe5ca6640-PSA---TXP-01---Protection-zone.png",
+    "sha256": "4c04d61bd3066ef771b0aabcf6d8eddd7da1da6c2d9aa6945542cb65e018e3b4",
+    "bytes": 121585
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXP 02 - Differential comparison.png",
+    "dest": "content/_media/89c8a441f729-PSA---TXP-02---Differential-comparison.png",
+    "sha256": "de13efcbe0ef51d0c3cf65c7892a84c18c49ac3d0c0e12a0a34e140dad474713",
+    "bytes": 134461
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXP 03 - CT compensation.png",
+    "dest": "content/_media/0189c832c597-PSA---TXP-03---CT-compensation.png",
+    "sha256": "c2da22d8c3a8be72ae88924495aaa98c778d0368052aee69a46c67d911526dc2",
+    "bytes": 165879
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXP 04 - REF measurement.png",
+    "dest": "content/_media/5c857a8a84fa-PSA---TXP-04---REF-measurement.png",
+    "sha256": "f0535d322a43eb000da2421a440e636e72704b30856c6d61fe60963d01f44a52",
+    "bytes": 119045
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXP 05 - Inrush.png",
+    "dest": "content/_media/996f968988a8-PSA---TXP-05---Inrush.png",
+    "sha256": "8ff2b37afcb54cf9cdaa6107e7d7fc79d09ff8dba02e13527be7e1689d3cd6fe",
+    "bytes": 139104
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXP 06 - Through fault.png",
+    "dest": "content/_media/663c2075ac69-PSA---TXP-06---Through-fault.png",
+    "sha256": "2af40b63e6da1a84cb24e2b6380f3abcbd777a213041f1f62f96850c8424d1a1",
+    "bytes": 162718
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXP 07 - VHz and thermal.png",
+    "dest": "content/_media/364f8ee6f298-PSA---TXP-07---VHz-and-thermal.png",
+    "sha256": "92329107a3e8ee64125a75479c5f9d9ccf50c6457354d4d8bbc711cc9396e6e8",
+    "bytes": 138929
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXP 08 - Trip path.png",
+    "dest": "content/_media/8b6c489ef13b-PSA---TXP-08---Trip-path.png",
+    "sha256": "9926f879c1d181332a66cf6babbf86a04da28f78f02a3f43b51a28a9747fcbe6",
+    "bytes": 135450
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXQ 01 - Commissioning sequence.png",
+    "dest": "content/_media/263d5cf1f7af-PSA---TXQ-01---Commissioning-sequence.png",
+    "sha256": "71e3ab41bc00d1dabef3243d8b358c4bd47cef79a0f3d3c6eea6137834a5f0eb",
+    "bytes": 132335
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXQ 02 - Ratio basis.png",
+    "dest": "content/_media/acdd214739dc-PSA---TXQ-02---Ratio-basis.png",
+    "sha256": "efe09f2aea7e5c4cac983391034b60007df9d62d5493b4862fc6c0499e036053",
+    "bytes": 149284
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXQ 03 - Resistance correction.png",
+    "dest": "content/_media/f3dd4225d740-PSA---TXQ-03---Resistance-correction.png",
+    "sha256": "3573fd8eca845ea8be449a232134f8c5bba0e42083beefe8a1a11da85c2476cb",
+    "bytes": 140617
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXQ 04 - Polarization index.png",
+    "dest": "content/_media/6b7ff42e00d0-PSA---TXQ-04---Polarization-index.png",
+    "sha256": "e1a89eacf3612c5f892e7799648db23e5d3704a2929ca53fbd8b41a2b195fd3f",
+    "bytes": 114502
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXQ 05 - Insulation loss.png",
+    "dest": "content/_media/bb32ddb4fbca-PSA---TXQ-05---Insulation-loss.png",
+    "sha256": "634adb43861b62c21042526f882491b430873067bb61402fac462673fcd29786",
+    "bytes": 125905
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXQ 06 - Excitation pattern.png",
+    "dest": "content/_media/d9266305b648-PSA---TXQ-06---Excitation-pattern.png",
+    "sha256": "4feca8d12712615a558db4efb82ed0886d9e3a4323ac3fba254a542e6a2eb047",
+    "bytes": 79374
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXQ 07 - SFRA overlay.png",
+    "dest": "content/_media/499ccd59cd05-PSA---TXQ-07---SFRA-overlay.png",
+    "sha256": "db1e0aba6cc26c9a9fc6bd5201381b792aa7126166b730d1502b209ad3a920e0",
+    "bytes": 148372
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXQ 08 - Oil gas trend.png",
+    "dest": "content/_media/3ec343c655d3-PSA---TXQ-08---Oil-gas-trend.png",
+    "sha256": "5a9b71b7b2c9c23dcc6efcfa37a47f8b7fab5cc44246d87c98bfe98294e3cdb8",
+    "bytes": 130641
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXQ 09 - Functional chain.png",
+    "dest": "content/_media/681ff0dde895-PSA---TXQ-09---Functional-chain.png",
+    "sha256": "563d923a162ce2e6321dc1a2a34c205b50976065e6c0056796b02ce29bbda151",
+    "bytes": 147489
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXT 01 - Power system.png",
+    "dest": "content/_media/37932cd7c586-PSA---TXT-01---Power-system.png",
+    "sha256": "d5bf0fc9a6442cbe2bc8964a860f6b499d9f06507c0ae03deee4f8c33a7a11bd",
+    "bytes": 127837
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXT 02 - Service.png",
+    "dest": "content/_media/ad603fc81c13-PSA---TXT-02---Service.png",
+    "sha256": "5430b04fd1fc637e03a05d2aa03a791a68df640f4c0eeaa614238bc73768a5ed",
+    "bytes": 140523
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXT 03 - Cast resin.png",
+    "dest": "content/_media/79d4873ea832-PSA---TXT-03---Cast-resin.png",
+    "sha256": "84d78ea3bf84ed1f27036c20005f9a80c27dffffaae3cc65ae0ceafcccd6d53e",
+    "bytes": 141915
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXT 04 - Cooling.png",
+    "dest": "content/_media/e6b0711a39e4-PSA---TXT-04---Cooling.png",
+    "sha256": "cc60ef48ce931f9127b324e2e165fae58069f415689aee1a3b6add73080739cd",
+    "bytes": 117267
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXT 05 - Separate windings.png",
+    "dest": "content/_media/978ea0575bbd-PSA---TXT-05---Separate-windings.png",
+    "sha256": "6fd2cc9a118ae36d82ad5e02ef150938aecaf91fdcc1632c52785f1a4d4b6d28",
+    "bytes": 106684
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXT 06 - Shared winding.png",
+    "dest": "content/_media/7efe15e5955e-PSA---TXT-06---Shared-winding.png",
+    "sha256": "fd09c51e12897f83ce43041411809df6d28a07216d679cc0a0ad52ed178998d3",
+    "bytes": 120782
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXT 07 - Control supply.png",
+    "dest": "content/_media/aaa29314267d-PSA---TXT-07---Control-supply.png",
+    "sha256": "b53eaeb343761c6c4f7cdf498ba913cebe69a00da049df5f00b1cf04f1c2999b",
+    "bytes": 126030
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXV 01 - Polarity.png",
+    "dest": "content/_media/f61e44db5201-PSA---TXV-01---Polarity.png",
+    "sha256": "7522fc96f4e9a57d403a06b80cdb1359a6c79c58f5bf33f51e14079bee5038fc",
+    "bytes": 114761
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXV 02 - Series and parallel.png",
+    "dest": "content/_media/a76b1f156639-PSA---TXV-02---Series-and-parallel.png",
+    "sha256": "9cfc85331e5e954411971f137810b86470fa163769b4f63e6f8904ed56e67f0c",
+    "bytes": 104994
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXV 03 - Delta closure.png",
+    "dest": "content/_media/b104f5cf5f2e-PSA---TXV-03---Delta-closure.png",
+    "sha256": "dab6a0d9ee39d0147c9acca7c40a3f56248c4c91d1e1b138eca3843fbb70b900",
+    "bytes": 136985
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXV 04 - Vector clock.png",
+    "dest": "content/_media/0ed8b64dca15-PSA---TXV-04---Vector-clock.png",
+    "sha256": "c419eb2301a5c2c0e8ff06083e3f0da0104eabad90454aba8c1a2a18e2bd13ab",
+    "bytes": 121031
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXV 05 - Dyn11 derivation.png",
+    "dest": "content/_media/73592d5ea96a-PSA---TXV-05---Dyn11-derivation.png",
+    "sha256": "a5571770b169b25ae58678416486874bebf488d8f15df86e50b485e6d26465a4",
+    "bytes": 126622
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXV 06 - Zigzag.png",
+    "dest": "content/_media/8761baf6a8d6-PSA---TXV-06---Zigzag.png",
+    "sha256": "6a051e0b246a593ce02b83159a15037fa2dd6fcc77fc24712227dab81cb6f895",
+    "bytes": 138684
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - TXV 07 - Parallel operation.png",
+    "dest": "content/_media/63e793c22df0-PSA---TXV-07---Parallel-operation.png",
+    "sha256": "54a9d04837cffe0664737e7e3f70b8efb2f2935ef60a7a50791903bd3a858172",
+    "bytes": 115388
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - UG 01 - Underground system roles.png",
+    "dest": "content/_media/0511857412e1-PSA---UG-01---Underground-system-roles.png",
+    "sha256": "dfe249dcb172495f06218d60ebab234eaaeb8eb9abea8fbc69729d711aaf4aaa",
+    "bytes": 147672
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - UG 02 - Transmission cable route.png",
+    "dest": "content/_media/206781a022f5-PSA---UG-02---Transmission-cable-route.png",
+    "sha256": "1232b9cbaed61e3f936c03e08d336418f5c73b3de0223a3bc819dbe99df5760b",
+    "bytes": 162197
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - UG 03 - Radial and open loop.png",
+    "dest": "content/_media/63194b555a1e-PSA---UG-03---Radial-and-open-loop.png",
+    "sha256": "907dc497c9112defe3969caf53183ef5c5589ea21f674affdad3d78dae1f3481",
+    "bytes": 131037
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - UG 04 - Secondary network protector.png",
+    "dest": "content/_media/276d85ff9b1e-PSA---UG-04---Secondary-network-protector.png",
+    "sha256": "546ea39dfa3632c1d776981d73b059ae8688e52dacf5d7fe2e1e83a646e7c4c8",
+    "bytes": 155476
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - UG 05 - Direct burial and ducts.png",
+    "dest": "content/_media/3fcbbe7d87fb-PSA---UG-05---Direct-burial-and-ducts.png",
+    "sha256": "9a036265f5f743330f3e28647f237ba1e05be807f14983f1bc6a74a5b477988d",
+    "bytes": 130925
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - UG 06 - Access and equipment.png",
+    "dest": "content/_media/77619a099f5b-PSA---UG-06---Access-and-equipment.png",
+    "sha256": "8eb68debebd574128ab26d7c6ad26d4652e0007344382b77d55d2bf736b557fc",
+    "bytes": 152284
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - UG 07 - Thermal and charging.png",
+    "dest": "content/_media/bf32cffbaf43-PSA---UG-07---Thermal-and-charging.png",
+    "sha256": "3884224684708ac98f13916787e24d534ae66c1eba08afe0884fd62ccfdd0c33",
+    "bytes": 139430
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - UG 08 - Route and test records.png",
+    "dest": "content/_media/e36c4e9998ae-PSA---UG-08---Route-and-test-records.png",
+    "sha256": "a8a489ee5a7f639f0e39cce5e98c97d4507ed0f12b994c0b536520c29bef8171",
+    "bytes": 162822
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - UG 09 - TDR round trip.png",
+    "dest": "content/_media/d4cece44017f-PSA---UG-09---TDR-round-trip.png",
+    "sha256": "50908aaf0bddca08dbfc9f5f088ba0723fec70560922c4460290ffcb81968bf8",
+    "bytes": 141324
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - UG 10 - Restoration evidence.png",
+    "dest": "content/_media/e593ca07a76a-PSA---UG-10---Restoration-evidence.png",
+    "sha256": "c5e26c29b6bf08e678c080a40ac253f4fcced615b3f67388c6f9d65fe649ee14",
+    "bytes": 160093
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - VR 01 - Feeder voltage profile.png",
+    "dest": "content/_media/412c83587ecd-PSA---VR-01---Feeder-voltage-profile.png",
+    "sha256": "eb937e30a7ff1acec289eab19f993db188235d2d02d3f4f989974da37fdceb9e",
+    "bytes": 87810
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - VR 02 - Station versus feeder regulation.png",
+    "dest": "content/_media/babf62f3f94f-PSA---VR-02---Station-versus-feeder-regulation.png",
+    "sha256": "4941390a44cdddc0e3840f46569e1dbc87906cfa643fe9c5c3b36b70f20c9a23",
+    "bytes": 83221
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - VR 03 - Regulator control band.png",
+    "dest": "content/_media/8dffdb1cbbff-PSA---VR-03---Regulator-control-band.png",
+    "sha256": "e7a2a68ada4b11b0a9edb6adeba72684948927e0495ed060fd82f4b34418b49a",
+    "bytes": 68281
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - VR 04 - Local and estimated remote voltage.png",
+    "dest": "content/_media/eb2f90df4498-PSA---VR-04---Local-and-estimated-remote-voltage.png",
+    "sha256": "8023bd8f3c363c0bdc9e740b228b7c4188bc64e0f62ea0d10b7483f5d0cd094f",
+    "bytes": 74288
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - VR 05 - Capacitor bank and feeder current.png",
+    "dest": "content/_media/635a4b419514-PSA---VR-05---Capacitor-bank-and-feeder-current.png",
+    "sha256": "916f4d95085660dc0fe1202888c95e5243b92ecb6eee4a81e0621d7eb879b251",
+    "bytes": 96890
+  },
+  {
+    "source": "Electrical Theory/Illustrations/PSA - VR 06 - Tap and bank event evidence.png",
+    "dest": "content/_media/8819a873c256-PSA---VR-06---Tap-and-bank-event-evidence.png",
+    "sha256": "2aa1d58fb0987c6191ce6524b4ade623e0688c9193237afcf2d688865e10ffc4",
+    "bytes": 79568
+  },
+  {
+    "source": "Equipment and Apparatus/F. Station Batteries and DC Systems/Illustrations/PSA - Station DC - 01 Supply and backup.png",
+    "dest": "content/_media/a9756c4f4f5f-PSA---Station-DC---01-Supply-and-backup.png",
+    "sha256": "14929f87f783f2c3c6c9d0769e8cc021d5b9ad54ec3098dfcaeecb87da4d5193",
+    "bytes": 169672
+  },
+  {
+    "source": "Equipment and Apparatus/F. Station Batteries and DC Systems/Illustrations/PSA - Station DC - 02 Cell voltage and drop.png",
+    "dest": "content/_media/4ca32841f78d-PSA---Station-DC---02-Cell-voltage-and-drop.png",
+    "sha256": "84a524e2389c46f0480e6c3dbf785519231a2f6d454b23f3293c5ea02dc74408",
+    "bytes": 90434
+  },
+  {
+    "source": "Equipment and Apparatus/F. Station Batteries and DC Systems/Illustrations/PSA - Station DC - 03 Charging current.png",
+    "dest": "content/_media/86f54c787fb4-PSA---Station-DC---03-Charging-current.png",
+    "sha256": "0d5f4a4846a8123c60dddb7d6dc85326d85f3355cba6840b0ec529f7c7932655",
+    "bytes": 113968
+  },
+  {
+    "source": "Equipment and Apparatus/F. Station Batteries and DC Systems/Illustrations/PSA - Station DC - 04 Discharge intervals.png",
+    "dest": "content/_media/e8cb283c6643-PSA---Station-DC---04-Discharge-intervals.png",
+    "sha256": "2737d84f02244576c5d4cec7978d158d6044b142a7a6aebf1b222604d6242589",
+    "bytes": 149645
+  },
+  {
+    "source": "Equipment and Apparatus/F. Station Batteries and DC Systems/Illustrations/PSA - Station DC - 05 Bank discharge.png",
+    "dest": "content/_media/aed0f717f30f-PSA---Station-DC---05-Bank-discharge.png",
+    "sha256": "0347aa2a0e28ed3445867a4e395b0fe9d118bf4a1bbe89aac3093f95e079bb07",
+    "bytes": 139330
+  },
+  {
+    "source": "Equipment and Apparatus/F. Station Batteries and DC Systems/Illustrations/PSA - Station DC - 06 Battery work order.png",
+    "dest": "content/_media/5fb2210d4a4c-PSA---Station-DC---06-Battery-work-order.png",
+    "sha256": "a70527feb7aafd199d781ced63bd6252779b02730d418ad5191a6fb16f80181e",
+    "bytes": 137258
+  },
+  {
+    "source": "Equipment and Apparatus/G. Standby Power/Illustrations/PSA - Standby - 01 Standby supply.png",
+    "dest": "content/_media/2cdeb0e63229-PSA---Standby---01-Standby-supply.png",
+    "sha256": "d2964be233b7fd40a57473be95c6daed2b2ce6bda9a5b9173c407fbef33899ca",
+    "bytes": 130875
+  },
+  {
+    "source": "Equipment and Apparatus/G. Standby Power/Illustrations/PSA - Standby - 02 Transfer timeline.png",
+    "dest": "content/_media/04a96fd06263-PSA---Standby---02-Transfer-timeline.png",
+    "sha256": "d422a4d6b5f8a92daea4cb1c1a69b080c21123b654ad253322eb2d0c58cdd584",
+    "bytes": 136117
+  },
+  {
+    "source": "Equipment and Apparatus/G. Standby Power/Illustrations/PSA - Standby - 03 ATS timing.png",
+    "dest": "content/_media/9a701d701a32-PSA---Standby---03-ATS-timing.png",
+    "sha256": "e6dcccf42188827a86789b034ebf3698302114bd061ab3ca8d77fe45b1ca7d17",
+    "bytes": 94113
+  },
+  {
+    "source": "Equipment and Apparatus/G. Standby Power/Illustrations/PSA - Standby - 04 Load bank currents.png",
+    "dest": "content/_media/3e54600d4511-PSA---Standby---04-Load-bank-currents.png",
+    "sha256": "bc5110a9e3a53bcc462504d909379944d7a5d243ac1b37217150f1df8a3d3b0f",
+    "bytes": 103354
+  },
+  {
+    "source": "Equipment and Apparatus/G. Standby Power/Illustrations/PSA - Standby - 05 UPS efficiencies.png",
+    "dest": "content/_media/b707ff2e88fe-PSA---Standby---05-UPS-efficiencies.png",
+    "sha256": "4d745f35fc291ad0fcf512ff7fbc63a66280697795f4d158618e4c80cc65b089",
+    "bytes": 137382
+  },
+  {
+    "source": "Equipment and Apparatus/G. Standby Power/Illustrations/PSA - Standby - 06 UPS power balance.png",
+    "dest": "content/_media/6cab7c09876b-PSA---Standby---06-UPS-power-balance.png",
+    "sha256": "2875216b16d35968a77c2a088cb2c5d1c74f848d784e37ae349f4e793493adbe",
+    "bytes": 126094
+  },
+  {
+    "source": "Equipment and Apparatus/G. Standby Power/Illustrations/PSA - Standby - 07 Transfer trials.png",
+    "dest": "content/_media/8bf19f190cf3-PSA---Standby---07-Transfer-trials.png",
+    "sha256": "e9a2763eaafd595fcba101ee8c45b32258b65f7907f647ce20dcd7a140ef061b",
+    "bytes": 135611
+  },
+  {
+    "source": "Equipment and Apparatus/G. Standby Power/Illustrations/PSA - Standby - 08 UPS ticket.png",
+    "dest": "content/_media/e34bcc4b8cfd-PSA---Standby---08-UPS-ticket.png",
+    "sha256": "9904079a6b105ab218ec1613d26e0ca5e23ca3b8bb27bdc0539a43cb64aa33cd",
+    "bytes": 119786
+  },
+  {
+    "source": "Equipment and Apparatus/H. Generator Operation and Paralleling/Illustrations/PSA - Generators - 00 Island bus.png",
+    "dest": "content/_media/87c0e923a55c-PSA---Generators---00-Island-bus.png",
+    "sha256": "11d204ba8abf0484f2bffcf87b5baa5d1000bcaa3ce97099e198c649d3cf215c",
+    "bytes": 91840
+  },
+  {
+    "source": "Equipment and Apparatus/H. Generator Operation and Paralleling/Illustrations/PSA - Generators - 01 Governor feedback.png",
+    "dest": "content/_media/8c90db9fdb03-PSA---Generators---01-Governor-feedback.png",
+    "sha256": "43d73d1db5a0f29c47124de986280f8b7d64a5e45734e926d4f179f9e5cefc1a",
+    "bytes": 128784
+  },
+  {
+    "source": "Equipment and Apparatus/H. Generator Operation and Paralleling/Illustrations/PSA - Generators - 02 Speed droop curves.png",
+    "dest": "content/_media/def33b486b05-PSA---Generators---02-Speed-droop-curves.png",
+    "sha256": "c427e6e85a4343526335068e20d68786bba5b19ffa431a56b623a52c26e85359",
+    "bytes": 151754
+  },
+  {
+    "source": "Equipment and Apparatus/H. Generator Operation and Paralleling/Illustrations/PSA - Generators - 03 ISO and droop.png",
+    "dest": "content/_media/c261a6da72d7-PSA---Generators---03-ISO-and-droop.png",
+    "sha256": "b0d971cd480f1bfef9b1bbb8e01f977517faf861685cfdea22a8c07a4b105cc9",
+    "bytes": 122694
+  },
+  {
+    "source": "Equipment and Apparatus/H. Generator Operation and Paralleling/Illustrations/PSA - Generators - 04 Synchronizing window.png",
+    "dest": "content/_media/dc828d542062-PSA---Generators---04-Synchronizing-window.png",
+    "sha256": "8180cfb5779fb75fa4e91506ab6a5d2ab23afb958a2ad176d19680c560681517",
+    "bytes": 156446
+  },
+  {
+    "source": "Equipment and Apparatus/H. Generator Operation and Paralleling/Illustrations/PSA - Generators - 05 Unequal droop.png",
+    "dest": "content/_media/78ae5ae33e69-PSA---Generators---05-Unequal-droop.png",
+    "sha256": "fec134fe673848a98c66d1ba5fe72c2dbab2ef5912e0f4a7ddbe8d68099ad811",
+    "bytes": 138072
+  },
+  {
+    "source": "Equipment and Apparatus/H. Generator Operation and Paralleling/Illustrations/PSA - Generators - 06 Reactive transfer.png",
+    "dest": "content/_media/f8a4795f2edd-PSA---Generators---06-Reactive-transfer.png",
+    "sha256": "511bb548b393144a39f6406ee612149d43482ea4267f359d612bfaa51f56322f",
+    "bytes": 120094
+  },
+  {
+    "source": "Equipment and Apparatus/H. Generator Operation and Paralleling/Illustrations/PSA - Generators - 07 Swing generator.png",
+    "dest": "content/_media/db61b212ccc5-PSA---Generators---07-Swing-generator.png",
+    "sha256": "ec3f0b490d8d899eb1bd983a3b049b578f96d02d02da199016d4f04a24df5aff",
+    "bytes": 133726
+  },
+  {
+    "source": "Equipment and Apparatus/H. Generator Operation and Paralleling/Illustrations/PSA - Generators - 08 Unload sequence.png",
+    "dest": "content/_media/2702b7520476-PSA---Generators---08-Unload-sequence.png",
+    "sha256": "4472fb2e34a8f5fcf9dd6521e1ca5d101012d86a07685f3bb65fe657c9194403",
+    "bytes": 111031
+  }
+]

@@ -24,4 +24,5 @@ else
 fi
 if [[ -f migration/legacy-urls.json ]]; then
   python3 tools/verify-migration.py
+  node --import tsx tools/retired-pages.mjs
 fi

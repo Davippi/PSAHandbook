@@ -30,7 +30,12 @@ redirects={};canonical_by_legacy={};all_canonicals={}
 for path,slug in byfile.items():
     disk=DIST/(slug+'.html')
     if not disk.is_file():raise SystemExit('Missing emitted page '+str(disk))
-    page=Page();page.feed(disk.read_text())
+    source=disk.read_text()
+    if 'class="katex-error"' in source:
+        if os.environ.get('PSA_REQUIRE_ALL_LEGACY','1')=='1':
+            raise SystemExit('Unrendered math in ' + path)
+        print('Warning: unrendered math in ' + path)
+    page=Page();page.feed(source)
     assert len(page.canonicals)==1,(path,page.canonicals)
     url=page.canonicals[0]
     assert urlsplit(url).scheme=='https' and urlsplit(url).netloc==host,(path,url)

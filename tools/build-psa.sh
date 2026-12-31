@@ -13,6 +13,7 @@ cp -R content/. "$TMP_CONTENT/"
 if [[ -f "$TMP_CONTENT/Welcome.md" ]]; then
   mv -f "$TMP_CONTENT/Welcome.md" "$TMP_CONTENT/index.md"
 fi
+python3 tools/normalize-published-math.py "$TMP_CONTENT"
 node quartz/bootstrap-cli.mjs build -d "$TMP_CONTENT" -o dist
 if [[ "$MODE" == production ]]; then
   rm -f dist/_headers

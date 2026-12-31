@@ -20,9 +20,11 @@ class Page(HTMLParser):
 if os.environ.get('PSA_REQUIRE_ALL_LEGACY','1')=='1':
     assets=json.loads((ROOT/'migration/bootstrap-assets.json').read_text())
     for entry in assets:
-        asset=ROOT/entry['dest']
+        # Syncer now publishes each attachment at its vault path. The original
+        # migration manifest still provides the size and SHA-256 to verify.
+        asset=ROOT/'content'/entry['source']
         if not asset.is_file() or asset.stat().st_size!=entry['bytes'] or hashlib.sha256(asset.read_bytes()).hexdigest()!=entry['sha256']:
-            raise SystemExit('Missing or altered original migration media: '+entry['dest'])
+            raise SystemExit('Missing or altered original migration media: '+entry['source'])
     print(f'Verified {len(assets)} original media attachments')
 missing=[v for v in legacy.values() if v not in byfile]
 if missing and os.environ.get('PSA_REQUIRE_ALL_LEGACY','1')=='1':raise SystemExit(f'{len(missing)} published notes missing from build: {missing[:15]}')

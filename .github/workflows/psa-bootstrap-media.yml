@@ -3,7 +3,7 @@ on:
   push:
     branches: [psa-quartz-migration]
     paths:
-      - migration/bootstrap-assets.json
+      - 'migration/media-packages/**'
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,13 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Restore and hash-verify only the public media snapshot
-        run: python3 tools/restore-published-assets.py
+      - name: Restore and hash-verify the imported public media snapshot
+        run: python3 tools/import-verified-media.py
       - name: Commit the migration assets to the staging branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/_media
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Import verified public PSA library media"
+          git rm migration/media-packages/*.zip
+          git commit -m "Import 600 verified public PSA media files and remove temporary packages"
           git push origin HEAD:psa-quartz-migration

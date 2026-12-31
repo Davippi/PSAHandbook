@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.parse import urlsplit,unquote,unquote_plus,quote
 from html.parser import HTMLParser
 import xml.etree.ElementTree as ET
-import json,os
+import json,os,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 DIST=ROOT/'dist'
 legacy=json.loads((ROOT/'migration/legacy-urls.json').read_text())
@@ -17,6 +17,13 @@ class Page(HTMLParser):
         a=dict(attrs)
         if tag=='link' and a.get('rel')=='canonical':self.canonicals.append(a.get('href'))
         if tag=='meta' and a.get('name')=='robots':self.robots=a.get('content','')
+if os.environ.get('PSA_REQUIRE_ALL_LEGACY','1')=='1':
+    assets=json.loads((ROOT/'migration/bootstrap-assets.json').read_text())
+    for entry in assets:
+        asset=ROOT/entry['dest']
+        if not asset.is_file() or asset.stat().st_size!=entry['bytes'] or hashlib.sha256(asset.read_bytes()).hexdigest()!=entry['sha256']:
+            raise SystemExit('Missing or altered original migration media: '+entry['dest'])
+    print(f'Verified {len(assets)} original media attachments')
 missing=[v for v in legacy.values() if v not in byfile]
 if missing and os.environ.get('PSA_REQUIRE_ALL_LEGACY','1')=='1':raise SystemExit(f'{len(missing)} published notes missing from build: {missing[:15]}')
 redirects={};canonical_by_legacy={};all_canonicals={}

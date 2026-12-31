@@ -3,7 +3,7 @@ on:
   push:
     branches: [psa-quartz-migration]
     paths:
-      - 'migration/media-packages/**'
+      - 'migration/media-packages/psa-media-19.zip'
   workflow_dispatch:
 permissions:
   contents: write

@@ -1,1 +1,1 @@
-Temporary one-time upload location for six SHA-256-verified archives containing only the currently published PSA library attachments. The migration workflow extracts and removes the archives after verification.
+Temporary one-time upload location for nineteen SHA-256-verified archives containing only the already public PSA library attachments. The migration workflow extracts and removes these packages after the final archive is committed.

@@ -4,7 +4,7 @@ import json, hashlib, zipfile
 ROOT=Path(__file__).resolve().parents[1]
 expected={e['dest']:(e['bytes'],e['sha256']) for e in json.loads((ROOT/'migration/bootstrap-assets.json').read_text())}
 archives=sorted((ROOT/'migration/media-packages').glob('psa-media-*.zip'))
-assert len(archives)==6, f'Expected six verified media packages; received {len(archives)}'
+assert len(archives)==19, f'Expected nineteen verified media packages; received {len(archives)}'
 seen=set()
 for archive in archives:
     with zipfile.ZipFile(archive) as z:

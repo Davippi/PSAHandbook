@@ -63,15 +63,32 @@ function routes(paths) {
   }
 }
 
-if (retired.size) {
-  const include = routes(retired)
+// Only the staging site ever served the bootstrap images. Its shared Pages
+// hostname may still return a cache hit for a deleted file. Route the old
+// names to the corresponding live Syncer assets, leaving reused paths alone.
+const movedMedia = new Map()
+if (process.env.PSA_BUILD_MODE === "staging") {
+  const assets = JSON.parse(readFileSync("migration/bootstrap-assets.json", "utf8"))
+  for (const { dest, source } of assets) {
+    const old = "/" + slugifyFilePath(dest.slice("content/".length))
+    const target = "/" + slugifyFilePath(source)
+    if (!old.startsWith("/_media/") || existsSync("dist" + old)) continue
+    if (existsSync("dist" + target)) {
+      movedMedia.set(old, target.split("/").map(encodeURIComponent).join("/"))
+    }
+  }
+}
+
+if (retired.size || movedMedia.size) {
+  const include = routes(new Set([...retired, ...movedMedia.keys()]))
   const template = readFileSync("tools/retired-handler.mjs", "utf8")
   const page = readFileSync("dist/404.html","utf8").replace('src="./static/', 'src="/static/').replace('href="."', 'href="/"')
   const script = "const paths = new Set(" + JSON.stringify([...retired].sort()) +
+    ");\nconst media = new Map(" + JSON.stringify([...movedMedia]) +
     ");\nconst page = " + JSON.stringify(page) + ";\n" + template
   writeFileSync("dist/_worker.js", script)
   writeFileSync("dist/_routes.json", JSON.stringify({ version: 1, include, exclude: [] }))
-  console.log("Protected", retired.size, "removed note URLs using", include.length, "invocation rules.")
+  console.log("Protected", retired.size, "removed notes and", movedMedia.size, "old media URLs using", include.length, "rules.")
 } else {
   console.log("No retired note routes needed.")
 }

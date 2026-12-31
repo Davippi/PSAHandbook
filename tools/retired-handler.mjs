@@ -7,6 +7,13 @@ export default {
     } catch {
       return new Response("Invalid URL", {status: 400, headers: {"Cache-Control":"no-store"}})
     }
+    const target = media.get(path)
+    if (target) {
+      return new Response(null, {
+        status: 302,
+        headers: { "Location": target, "Cache-Control": "no-store", "X-Robots-Tag": "noindex" },
+      })
+    }
     const clean = path.replace(/\/+$/, "")
     if (paths.has(clean) || (clean.endsWith(".html") && paths.has(clean.slice(0,-5)))) {
       return new Response(request.method === "HEAD" ? null : page, {

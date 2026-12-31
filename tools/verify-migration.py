@@ -1,6 +1,6 @@
 """Fail builds missing any currently published note. Generate exact canonical sitemap and legacy 301s."""
 from pathlib import Path
-from urllib.parse import urlsplit,unquote,unquote_plus,quote
+from urllib.parse import urlsplit,unquote,unquote_plus,quote,quote_plus
 from html.parser import HTMLParser
 import xml.etree.ElementTree as ET
 import json,os,hashlib
@@ -44,17 +44,28 @@ for path,slug in byfile.items():
     assert url not in all_canonicals.values(),('duplicate canonical',path,url)
     assert ('noindex' not in page.robots if mode=='production' else 'noindex' in page.robots),(path,page.robots)
     all_canonicals[path]=url
-for old,path in legacy.items():
-    if path not in all_canonicals:continue # intentionally unpublished after cutover
-    new=all_canonicals[path]
-    old_path=urlsplit(old).path
+canonical_paths={unquote(urlsplit(url).path) for url in all_canonicals.values()}
+def add_redirect(old_path,new):
     new_path=urlsplit(new).path
-    canonical_by_legacy[old]=new
     decoded=unquote_plus(old_path)
     for variant in {old_path,quote(decoded,safe="/-._~")}:
         if unquote(variant)==unquote(new_path):continue
+        if unquote(variant) in canonical_paths:raise SystemExit('Redirect would hide a published page '+variant)
+        if len(f'{variant} {new_path} 301')>1000:raise SystemExit('Redirect too long '+variant)
         if variant in redirects and redirects[variant]!=new_path:raise SystemExit('Ambiguous redirect '+variant)
         redirects[variant]=new_path
+for old,path in legacy.items():
+    if path not in all_canonicals:continue # intentionally unpublished after cutover
+    new=all_canonicals[path]
+    canonical_by_legacy[old]=new
+    add_redirect(urlsplit(old).path,new)
+# Preserve pre-migration names even when Syncer rewrites note frontmatter.
+# New vault aliases are not automatically public redirects.
+aliases=json.loads((ROOT/'migration/legacy-aliases.json').read_text())
+for name,path in aliases.items():
+    if path not in legacy.values():raise SystemExit('Unknown historical note '+path)
+    if path not in all_canonicals:continue
+    add_redirect('/'+quote_plus(name,safe="/-._~!'()"),all_canonicals[path])
 # Include old Welcome and all exact historic plus-space URL paths. No chain or loop.
 assert len(redirects)<=2000, f'{len(redirects)} redirects exceeds Cloudflare Pages static limit'
 assert not any(dst in redirects for dst in redirects.values()),'Redirect chain detected'

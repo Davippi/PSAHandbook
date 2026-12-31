@@ -16,7 +16,8 @@ fi
 python3 tools/normalize-published-math.py "$TMP_CONTENT"
 node quartz/bootstrap-cli.mjs build -d "$TMP_CONTENT" -o dist
 if [[ "$MODE" == production ]]; then
-  rm -f dist/_headers
+  # Keep the Pages hostname out of search results after the custom domain goes live.
+  printf 'https://psa-quartz-library.pages.dev/*\n  X-Robots-Tag: noindex\n' > dist/_headers
   printf 'User-agent: *\nAllow: /\nSitemap: https://docs.primesystemsacademy.com/sitemap.xml\n' > dist/robots.txt
 else
   printf 'User-agent: *\nDisallow: /\n' > dist/robots.txt

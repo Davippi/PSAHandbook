@@ -73,6 +73,9 @@ export const FrontMatter: QuartzTransformerPlugin<Partial<Options>> = (userOpts)
 
             if (data.title != null && data.title.toString() !== "") {
               data.title = data.title.toString()
+            } else if (file.data.slug === "index") {
+              // The PSA build copies Welcome.md to index.md. Syncer may omit its title.
+              data.title = "Welcome"
             } else {
               data.title = file.stem ?? i18n(cfg.configuration.locale).propertyDefaults.title
             }

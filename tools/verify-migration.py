@@ -45,10 +45,19 @@ for path,slug in byfile.items():
     assert ('noindex' not in page.robots if mode=='production' else 'noindex' in page.robots),(path,page.robots)
     all_canonicals[path]=url
 canonical_paths={unquote(urlsplit(url).path) for url in all_canonicals.values()}
+# Pages matches encoded punctuation literally. Also cover the browser spelling
+# of historical URLs seen in Search Console without expanding every variant.
+browser_paths=set(json.loads((ROOT/'migration/browser-paths.json').read_text()))
 def add_redirect(old_path,new):
     new_path=urlsplit(new).path
     decoded=unquote_plus(old_path)
-    for variant in {old_path,quote(decoded,safe="/-._~")}:
+    variants={old_path,quote(decoded,safe="/-._~")}
+    if decoded[1:] in browser_paths:
+        variants.add(quote(decoded,safe="/,!'()&"))
+    # A literal trailing '?' starts an empty query and never reaches Pages.
+    if decoded.endswith('?'):
+        variants.update({quote(decoded[:-1],safe="/"),quote_plus(decoded[:-1],safe="/")})
+    for variant in variants:
         if unquote(variant)==unquote(new_path):continue
         if unquote(variant) in canonical_paths:raise SystemExit('Redirect would hide a published page '+variant)
         if len(f'{variant} {new_path} 301')>1000:raise SystemExit('Redirect too long '+variant)

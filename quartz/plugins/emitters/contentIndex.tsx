@@ -1,3 +1,4 @@
+import { readFile } from "node:fs/promises"
 import { Root } from "hast"
 import { GlobalConfiguration } from "../../cfg"
 import { getDate } from "../../components/Date"
@@ -150,6 +151,22 @@ export const ContentIndex: QuartzEmitterPlugin<Partial<Options>> = (opts) => {
         content: JSON.stringify(navigation),
         slug: "static/navigation" as FullSlug,
         ext: ".json",
+      })
+
+      // Emit a standalone map from the same public entries as the explorer.
+      // No article bodies or unpublished notes are included.
+      if (linkIndex.has("map" as FullSlug) || linkIndex.has("map/index" as FullSlug)) {
+        throw new Error("The /map route is reserved for the PSA topic map.")
+      }
+      const template = await readFile("quartz/components/pages/topicMap.html", "utf8")
+      const mapData = JSON.stringify(
+        Array.from(linkIndex, ([slug, { filePath, title }]) => [slug, filePath, title]),
+      ).replaceAll("<", "\\u003c")
+      yield write({
+        ctx,
+        slug: "map" as FullSlug,
+        ext: ".html",
+        content: template.replace("__PSA_MAP_DATA__", () => mapData),
       })
 
       const fp = joinSegments("static", "contentIndex") as FullSlug

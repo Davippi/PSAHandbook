@@ -117,6 +117,13 @@ export default ((userOpts?: Partial<Options>) => {
           </svg>
         </button>
         <div class="explorer-content" aria-expanded={false}>
+          <a href="/map" class="psa-map-link" data-router-ignore data-no-popover="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 9h6v6H2zM16 2h6v6h-6zM16 16h6v6h-6zM8 12h4V5h4m-4 7v7h4" />
+            </svg>
+            Topic map
+          </a>
           <OverflowList class="explorer-ul" />
         </div>
         <template id="template-file">

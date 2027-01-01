@@ -1,0 +1,1512 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Interactive topic map | PSA Library</title>
+    <meta
+      name="description"
+      content="Explore the Prime Systems Academy reference library by subject. Expand topics, find an electrical lesson and open it directly from the map."
+    />
+    <link rel="canonical" href="https://docs.primesystemsacademy.com/map" />
+    <link rel="icon" href="/static/icon.png" />
+    <meta property="og:title" content="Interactive topic map | PSA Library" />
+    <meta
+      property="og:image"
+      content="https://docs.primesystemsacademy.com/static/psa/topic-map.webp"
+    />
+    <meta property="og:url" content="https://docs.primesystemsacademy.com/map" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        font:
+          15px/1.4 -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Arial,
+          sans-serif;
+        color: #122342;
+        --navy: #0a0a27;
+        --blue: #2e66b0;
+        --rule: #dbe3ee;
+        --shadow: 0 3px 12px #192e5010, 0 1px 3px #192e5009;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+        background: #f6f9fc;
+      }
+      button,
+      input,
+      a {
+        font: inherit;
+        color: inherit;
+      }
+      button,
+      a {
+        background: none;
+        text-decoration: none;
+        padding: 0;
+        border: 0;
+        cursor: pointer;
+      }
+      button,
+      a,
+      .center {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      button:hover,
+      a:hover {
+        color: #145aca;
+        background: #edf4ff;
+      }
+      button:focus-visible,
+      a:focus-visible {
+        outline: 3px solid #4588e2;
+        outline-offset: 3px;
+      }
+      button:disabled {
+        opacity: 0.42;
+        cursor: default;
+      }
+      svg {
+        display: block;
+        flex: none;
+      }
+      header {
+        height: 74px;
+        display: flex;
+        align-items: center;
+        background: var(--navy);
+        color: white;
+        gap: 22px;
+        padding: 0 30px;
+        position: relative;
+        z-index: 6;
+      }
+      .brand img {
+        width: 195px;
+        display: block;
+      }
+      .brand:hover {
+        background: transparent;
+      }
+      h1 {
+        font-size: 18px;
+        font-weight: 550;
+        letter-spacing: -0.4px;
+        line-height: 29px;
+        padding-left: 22px;
+        border-left: 1px solid #ffffff38;
+        margin: 0;
+        white-space: nowrap;
+      }
+      #lookup {
+        margin-left: auto;
+        width: min(33vw, 390px);
+        position: relative;
+      }
+      #finder {
+        display: flex;
+        align-items: center;
+        background: #ffffff10;
+        border: 1px solid #ffffff35;
+        border-radius: 9px;
+        gap: 11px;
+        height: 41px;
+        padding: 0 12px;
+        color: #d5e2f9;
+      }
+      #finder:focus-within {
+        outline: 2px solid #88b8fe;
+      }
+      input {
+        background: transparent;
+        outline: 0;
+        border: none;
+        min-width: 0;
+        flex: 1;
+        color: white;
+        padding: 0;
+        font-size: 14px;
+      }
+      input::placeholder {
+        color: #c1cada;
+      }
+      kbd {
+        font: 13px Arial;
+        border: 1px solid #ffffff42;
+        padding: 1px 6px;
+        border-radius: 4px;
+      }
+      #found {
+        position: absolute;
+        top: calc(100% + 10px);
+        right: 0;
+        width: min(480px, 93vw);
+        max-height: 65vh;
+        overflow: auto;
+        box-shadow: 0 9px 38px #18234230;
+        border-radius: 12px;
+        background: white;
+        color: #1a3053;
+      }
+      #found:empty {
+        display: none;
+      }
+      .hit {
+        display: block;
+        text-align: left;
+        width: 100%;
+        padding: 11px 16px;
+        border-bottom: 1px solid #edf1f7;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .hit small {
+        display: block;
+        font-size: 12px;
+        color: #54657f;
+        margin-top: 3px;
+        font-weight: 400;
+      }
+      .hit.sel {
+        background: #eaf2ff;
+        color: #154fa1;
+      }
+      #found p {
+        font-size: 14px;
+        padding: 4px 16px;
+      }
+      #full {
+        color: white;
+        width: 38px;
+        height: 38px;
+        border-radius: 6px;
+      }
+      #full:hover,
+      #clear:hover {
+        background: #ffffff21;
+        color: white;
+      }
+      #clear {
+        border-radius: 4px;
+        padding: 4px;
+      }
+      #bar {
+        height: 51px;
+        background: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 0 28px;
+        border-bottom: 1px solid var(--rule);
+        position: relative;
+        z-index: 2;
+      }
+      #crumbs {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        min-width: 0;
+        overflow: auto;
+        color: #74869b;
+        scrollbar-width: none;
+        white-space: nowrap;
+        font-size: 14px;
+        flex: 1;
+      }
+      #crumbs button,
+      #crumbs a,
+      #collapse,
+      #up {
+        color: #28588f;
+        gap: 7px;
+        white-space: nowrap;
+        flex: none;
+        font-size: 14px;
+        font-weight: 500;
+        padding: 6px;
+        border-radius: 5px;
+      }
+      #crumbs button:last-child {
+        font-weight: 650;
+        color: #192d4c;
+      }
+      #collapse,
+      #up {
+        color: #3f5573;
+        font-size: 13px;
+      }
+      #collapse:hover,
+      #up:hover {
+        color: #145aca;
+      }
+      #viewport {
+        position: absolute;
+        inset: 125px 0 0;
+        overflow: hidden;
+        cursor: grab;
+        touch-action: none;
+        outline: 0;
+        user-select: none;
+        background-color: #f7f9fc;
+        background-image: radial-gradient(#cfd9e7 0.85px, transparent 1px);
+        background-size: 21px 21px;
+      }
+      #viewport.grabbing {
+        cursor: grabbing;
+      }
+      #plane {
+        position: absolute;
+        left: 0;
+        top: 0;
+        transform-origin: 0 0;
+        width: 1px;
+        height: 1px;
+        will-change: transform;
+      }
+      #wires {
+        overflow: visible;
+        position: absolute;
+        pointer-events: none;
+      }
+      .node {
+        position: absolute;
+        display: flex;
+        align-items: center;
+        border-radius: 13px;
+        gap: 4px;
+        --t: #2e66b0;
+        background: #fff;
+        box-shadow: var(--shadow);
+        border: 1px solid #dbe3ed;
+      }
+      .node:hover,
+      .node:focus-within,
+      .node.chosen {
+        border-color: var(--t);
+        box-shadow: 0 4px 15px #19376316;
+      }
+      .node .label {
+        background: transparent;
+        border-radius: inherit;
+        flex: 1;
+        min-width: 0;
+        height: 100%;
+        text-align: left;
+        justify-content: flex-start;
+        gap: 12px;
+        padding: 0 11px 0 14px;
+      }
+      .label:hover {
+        color: var(--t);
+      }
+      .words {
+        display: block;
+        min-width: 0;
+        line-height: 1.23;
+        font-weight: 600;
+        letter-spacing: -0.23px;
+        font-size: 16px;
+        overflow-wrap: anywhere;
+      }
+      .words small {
+        display: block;
+        color: #64738b;
+        font-weight: 400;
+        letter-spacing: 0;
+        margin-top: 4px;
+        font-size: 13px;
+      }
+      .tile {
+        flex: none;
+        width: 41px;
+        height: 41px;
+        background: color-mix(in srgb, var(--t) 10%, white);
+        color: var(--t);
+        border-radius: 10px;
+      }
+      .node .go {
+        flex: none;
+        padding: 6px;
+        color: #708198;
+        border-radius: 6px;
+        margin-right: 13px;
+      }
+      .node .go:hover {
+        color: var(--t);
+      }
+      .knob {
+        position: absolute;
+        width: 27px;
+        height: 27px;
+        background: #fff;
+        border: 1.6px solid var(--t);
+        color: var(--t);
+        border-radius: 50%;
+        right: -14px;
+        top: calc(50% - 13.5px);
+      }
+      .knob:hover,
+      .opened > .knob {
+        background: var(--t);
+        color: #fff;
+      }
+      .root {
+        background: #101739;
+        color: white;
+        border: 0;
+        box-shadow: 0 5px 14px #1a2c5026;
+      }
+      .root .label {
+        padding: 0 20px;
+      }
+      .root .words {
+        font-size: 21px;
+        letter-spacing: -0.5px;
+      }
+      .root .words small {
+        color: #c3d4f0;
+        font-size: 14px;
+      }
+      .root .tile {
+        color: #abcfff;
+        background: #ffffff12;
+      }
+      .root .label:hover {
+        color: #b5daff;
+      }
+      .node.branch {
+        border-width: 1px;
+        border-radius: 10px;
+      }
+      .branch .words {
+        font-size: 15.5px;
+        font-weight: 550;
+      }
+      .branch .label {
+        gap: 9px;
+      }
+      .branch .amt {
+        color: var(--t);
+        font-size: 12px;
+        font-weight: 650;
+        border-radius: 5px;
+        min-width: 24px;
+        text-align: center;
+        background: color-mix(in srgb, var(--t) 8%, white);
+        padding: 3px 4px;
+        margin-right: 3px;
+      }
+      .branch .amt:last-of-type {
+        margin-right: 19px;
+      }
+      .branch:has(.go) .amt {
+        margin-right: 0;
+      }
+      .leaf .label {
+        padding-right: 14px;
+        justify-content: space-between;
+      }
+      .leaf .label svg {
+        color: var(--t);
+      }
+      .leaf .words {
+        font-weight: 500;
+      }
+      .chosen {
+        outline: 3px solid color-mix(in srgb, var(--t) 23%, transparent);
+      }
+      #tools {
+        position: absolute;
+        bottom: 22px;
+        left: 26px;
+        display: flex;
+        align-items: center;
+        border: 1px solid var(--rule);
+        box-shadow: var(--shadow);
+        border-radius: 11px;
+        background: white;
+        padding: 4px;
+        gap: 1px;
+        z-index: 4;
+      }
+      #tools button {
+        height: 36px;
+        min-width: 38px;
+        border-radius: 7px;
+        color: #223a59;
+      }
+      #tools #pct {
+        font-size: 13px;
+        min-width: 54px;
+        font-weight: 550;
+      }
+      #tools i {
+        height: 21px;
+        border-left: 1px solid var(--rule);
+        margin: 0 4px;
+      }
+      #hint {
+        position: absolute;
+        bottom: 33px;
+        right: 28px;
+        display: flex;
+        gap: 17px;
+        color: #526886;
+        font-size: 13px;
+        pointer-events: none;
+      }
+      #hint span {
+        gap: 7px;
+      }
+      #mini {
+        position: absolute;
+        right: 20px;
+        bottom: 18px;
+        background: #fffffff5;
+        border: 1px solid #ced9e8;
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        width: 155px;
+        height: 94px;
+        cursor: crosshair;
+        touch-action: none;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      #sheet {
+        color: #102843;
+        max-width: min(92vw, 432px);
+        border: none;
+        border-radius: 16px;
+        padding: 26px;
+        box-shadow: 0 15px 55px #10244930;
+      }
+      #sheet::backdrop {
+        background: #091c3a55;
+      }
+      #sheet h2 {
+        font-size: 21px;
+        margin: 0 0 14px;
+      }
+      #sheet p {
+        font-size: 14px;
+        color: #405577;
+      }
+      #sheet button {
+        background: var(--blue);
+        color: white;
+        border-radius: 8px;
+        padding: 8px 16px;
+      }
+      @media (max-width: 800px) {
+        header {
+          gap: 12px;
+          padding: 0 14px;
+        }
+        .brand img {
+          width: 156px;
+        }
+        h1 {
+          font-size: 16px;
+          padding-left: 12px;
+        }
+        #bar {
+          padding: 0 10px;
+          gap: 4px;
+        }
+        #hint {
+          display: none;
+        }
+        #tools {
+          bottom: 14px;
+          left: 14px;
+        }
+        #mini {
+          width: 105px;
+          height: 65px;
+          bottom: 14px;
+          right: 12px;
+        }
+      }
+      @media (max-width: 650px) {
+        header {
+          height: 108px;
+          flex-wrap: wrap;
+          gap: 0 12px;
+          padding: 7px 14px 12px;
+        }
+        #full {
+          margin-left: auto;
+        }
+        #lookup {
+          width: 100%;
+          order: 4;
+          margin: 6px 0 0;
+        }
+        #finder {
+          height: 37px;
+        }
+        input {
+          font-size: 16px;
+        }
+        #viewport {
+          top: 157px;
+        }
+        #bar {
+          height: 49px;
+        }
+        #crumbs button,
+        #crumbs a {
+          font-size: 13px;
+        }
+        #collapse span,
+        #up span,
+        kbd {
+          display: none;
+        }
+        #tools {
+          left: 50%;
+          transform: translateX(-50%);
+          bottom: 12px;
+        }
+        #mini {
+          display: none;
+        }
+        #found {
+          left: 0;
+          right: auto;
+          width: 100%;
+        }
+        .node .label {
+          padding-left: 11px;
+        }
+        .node .go {
+          margin-right: 14px;
+        }
+        .words {
+          font-size: 15px;
+        }
+        .knob {
+          width: 31px;
+          height: 31px;
+          right: -16px;
+          top: calc(50% - 15.5px);
+        }
+      }
+      .branch.leaf .label .amt {
+        margin: 0 0 0 auto;
+        font-size: 11px;
+      }
+      .leaf .label {
+        gap: 8px;
+      }
+      .branch > .amt {
+        cursor: pointer;
+      }
+      .root .label {
+        padding: 0 16px;
+      }
+      .category > .label {
+        padding-right: 0;
+      }
+      .branch:has(.go) > .label {
+        padding-right: 2px;
+      }
+      .node.chosen .label {
+        color: var(--t);
+      }
+      .node .label:focus-visible {
+        outline-offset: 1px;
+      }
+      @media (max-width: 360px) {
+        .brand img {
+          width: 133px;
+        }
+        h1 {
+          font-size: 14px;
+        }
+        .tile {
+          width: 32px;
+          height: 32px;
+        }
+        .words {
+          font-size: 14px;
+        }
+        .branch .words {
+          font-size: 14px;
+        }
+        .node .label {
+          gap: 6px;
+        }
+      }
+      #return {
+        display: inline-flex;
+        gap: 6px;
+        color: #28588f;
+        font-size: 14px;
+        white-space: nowrap;
+        border-right: 1px solid var(--rule);
+        padding: 0 15px 0 0;
+        margin-right: 5px;
+      }
+      #return:hover {
+        text-decoration: underline;
+        background: transparent;
+      }
+      @media (max-width: 650px) {
+        #return {
+          padding-right: 9px;
+          margin: 0;
+          font-size: 13px;
+        }
+        #return span {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/" aria-label="Prime Systems Academy library"
+        ><img alt="Prime Systems Academy" src="/static/psa/white-logo.png"
+      /></a>
+      <h1>Topic map</h1>
+      <div id="lookup">
+        <div id="finder">
+          <span class="center" data-i="search"></span
+          ><input
+            id="q"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Search all topics and lessons"
+            placeholder="Search topics and lessons"
+          /><kbd>/</kbd><button id="clear" hidden aria-label="Clear search" data-i="close"></button>
+        </div>
+        <div id="found"></div>
+      </div>
+      <button id="full" title="Full screen" aria-label="Full screen" data-i="full"></button>
+    </header>
+    <div id="bar">
+      <a id="return" href="/" aria-label="Back to the PSA Library homepage" data-i="home"
+        >Library<span>home</span></a
+      ><button
+        id="up"
+        title="Back one level"
+        aria-label="Back one level"
+        data-i="back"
+        hidden
+      ></button>
+      <nav id="crumbs" aria-label="Topic path"></nav>
+      <button id="collapse" title="Collapse all branches" data-i="fold">
+        <span>Collapse all</span>
+      </button>
+    </div>
+    <main
+      id="viewport"
+      tabindex="0"
+      aria-label="Interactive topic tree. Use arrow keys to pan, plus or minus to zoom, and slash to search."
+    >
+      <div id="plane"></div>
+    </main>
+    <div id="tools">
+      <button id="out" data-i="minus" aria-label="Zoom out" title="Zoom out"></button
+      ><button id="pct" title="Actual size">100%</button
+      ><button id="in" data-i="plus" aria-label="Zoom in" title="Zoom in"></button><i></i
+      ><button
+        id="fit"
+        data-i="fit"
+        aria-label="Fit branches on screen"
+        title="Fit branches"
+      ></button
+      ><button id="reset" data-i="reset" title="Reset map" aria-label="Reset map"></button><i></i
+      ><button id="help" data-i="help" aria-label="Help" title="Help"></button>
+    </div>
+    <div id="hint">
+      <span class="center" data-i="pan">Drag to pan</span
+      ><span class="center" data-i="wheel">Scroll to move</span
+      ><span class="center" data-i="zoom">Pinch or Ctrl + scroll to zoom</span>
+    </div>
+    <canvas id="mini" width="310" height="188" hidden title="Jump to a branch"></canvas>
+    <dialog id="sheet">
+      <h2>Using the topic map</h2>
+      <p>
+        Choose a subject to open its branches. Use + or − beside a topic to expand or collapse it.
+        The diagonal arrow opens the overview or lesson in another tab.
+      </p>
+      <p>
+        Search a title to reveal its full path. Choose the highlighted lesson to read it. On a
+        phone, tap a branch to see its contents and use the back arrow to move up.
+      </p>
+      <p>
+        Drag, swipe or scroll to move. Pinch to zoom, or hold Ctrl or ⌘ while scrolling. The small
+        map lets you jump across large trees.
+      </p>
+      <p>
+        Keyboard shortcuts include / for search, arrow keys to move, + and − for zoom, F to fit and
+        0 to reset.
+      </p>
+      <button onclick="this.closest('dialog').close()">Got it</button>
+    </dialog>
+    <noscript
+      >JavaScript is required for the topic map.
+      <a href="/">Browse the library by subject</a>.</noscript
+    >
+    <script type="application/json" id="map-data">
+      __PSA_MAP_DATA__
+    </script>
+    <script>
+      const snap = JSON.parse(document.getElementById("map-data").textContent)
+      const $ = (id) => document.getElementById(id),
+        V = $("viewport"),
+        P = $("plane"),
+        q = $("q"),
+        found = $("found"),
+        mini = $("mini"),
+        crumb = $("crumbs")
+      const icons = {
+        plus: "M5 12h14M12 5v14",
+        minus: "M5 12h14",
+        close: "M6 6l12 12M18 6L6 18",
+        back: "M20 12H4m7-7-7 7 7 7",
+        arr: "M9 5l7 7-7 7",
+        go: "M6 18 18 6M7 6h11v11",
+        full: "M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6",
+        fit: "M9 3v6H3m12-6v6h6M9 21v-6H3m12 6v-6h6",
+        fold: "M6 3l6 6 6-6M6 21l6-6 6 6",
+        reset: "M3 11a9 9 0 1 1 2 7M3 4v7h7",
+        search: "M17 10a7 7 0 1 0-14 0 7 7 0 1 0 14 0M15 15l6 6",
+        zoom: "M17 10a7 7 0 1 0-14 0 7 7 0 1 0 14 0M15 15l6 6M7 10h6M10 7v6",
+        help: "M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M9 9a3 3 0 1 1 5 2c-1 1-2 1-2 3m0 3h.01",
+        wheel: "M5 10a7 7 0 0 1 14 0v4a7 7 0 0 1-14 0zM12 6v4",
+        pan: "M12 2v20M2 12h20M8 6l4-4 4 4M8 18l4 4 4-4M6 8l-4 4 4 4M18 8l4 4-4 4",
+        tree: "M3 9h5v6H3zm13-6h5v5h-5zm0 13h5v5h-5zM8 12h4V5.5h4m-4 6.5v6.5h4",
+        bolt: "M14 2 4 14h7l-1 8 10-13h-7z",
+        eq: "M3 4h18v16H3zM3 13h18M7 17h2m6 0h2M7 8h4m5 0h1",
+        math: "M4 7h6M7 4v6m7-3h6M4 14l6 6m0-6-6 6m10-3h6m-3-3h.1m-.1 6h.1",
+        atom: "M5 5C11-1 25 15 19 19S-1 11 5 5ZM5 19C-1 13 14-1 19 5S11 25 5 19ZM12 12h.1",
+        meter: "M3 18a10 10 0 1 1 18 0H3zm9-3 5-6M7 10l1 1m4-4v1",
+        wrench: "M21 4l-5 5-2-2 5-5a6 6 0 0 0-8 7L3 17a3 3 0 0 0 4 4l8-8a6 6 0 0 0 6-9Z",
+        home: "M3 10l9-8 9 8M5 9v12h5v-7h4v7h5V9",
+      }
+      function ico(i, s = 19) {
+        return (
+          '<svg aria-hidden="true" width="' +
+          s +
+          '" height="' +
+          s +
+          '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="' +
+          icons[i] +
+          '"/></svg>'
+        )
+      }
+      document
+        .querySelectorAll("[data-i]")
+        .forEach((e) =>
+          e.insertAdjacentHTML("afterbegin", ico(e.dataset.i, e.closest("#hint") ? 16 : 19)),
+        )
+      const E = (name, cls = "", txt = "") => {
+        let a = document.createElement(name)
+        a.className = cls
+        a.textContent = txt
+        return a
+      }
+      const clean = (s) => s.replace(/^(?:[A-Z]|\d+)\.\s+/, ""),
+        norm = (s) =>
+          s
+            .toLowerCase()
+            .normalize("NFKD")
+            .replace(/[^a-z0-9]+/g, " ")
+            .trim(),
+        cmp = new Intl.Collator("en", { numeric: true }),
+        pal = ["#2768bf", "#008378", "#8853bc", "#c45e1d", "#087c9e", "#b34767"]
+      const site = location.origin + "/"
+      let root,
+        all,
+        openSet,
+        selection,
+        phone,
+        focusNode,
+        nodes,
+        W,
+        H,
+        z = 1,
+        tx = 0,
+        ty = 0,
+        box,
+        miniBox,
+        results = [],
+        hi = 0
+      function build(data) {
+        let dirs = new Map()
+        all = []
+        function make(p, k, n) {
+          let t = { p, k, n, children: [], id: all.length, count: 0, level: p ? p.level + 1 : 0 }
+          all.push(t)
+          if (p) p.children.push(t)
+          return t
+        }
+        root = make(null, "", "PSA Library")
+        root.url = site
+        for (let [slug, path, title] of data) {
+          if (slug === "index" || !path || !title) continue
+          const arr = path.split("/"),
+            f = arr.pop()
+          let p = root,
+            key = ""
+          for (let k of arr) {
+            key += "/" + k
+            if (!dirs.has(key)) dirs.set(key, make(p, k, clean(k)))
+            p = dirs.get(key)
+          }
+          const t = p !== root && /^0\.\s/.test(f) && !p.url ? p : make(p, f, title)
+          t.url = site + slug
+          if (t === p) {
+            t.n = clean(title)
+            t.overview = true
+          }
+        }
+        const order = [
+          "Electrical Theory",
+          "Equipment and Apparatus",
+          "Math for Electricians",
+          "Physics",
+          "Test Procedures",
+          "Tools and Equipment",
+        ]
+        function calc(t, color, icon) {
+          t.color = color
+          t.icon = icon
+          t.name = norm(t.n)
+          t.trail = t.p ? [...t.p.trail, t.p] : []
+          t.path = t.trail
+            .slice(1)
+            .map((x) => x.n)
+            .join(" › ")
+          t.pathKey = norm(t.path + " " + t.n)
+          t.children.sort((a, b) => cmp.compare(a.k, b.k))
+          if (t === root)
+            t.children.sort(
+              (a, b) => (order.indexOf(a.n) + 1 || 99) - (order.indexOf(b.n) + 1 || 99),
+            )
+          t.count = t.children.length
+            ? t.children.reduce(
+                (num, c, i) =>
+                  num +
+                  calc(
+                    c,
+                    t === root ? pal[i % 6] : color,
+                    t === root ? ["bolt", "eq", "math", "atom", "meter", "wrench"][i % 6] : icon,
+                  ),
+                0,
+              )
+            : t.overview
+              ? 0
+              : 1
+          return t.count
+        }
+        calc(root, "#12214b", "tree")
+        reset()
+      }
+      function reset() {
+        phone = V.clientWidth < 690
+        focusNode = root
+        selection = root
+        openSet = new Set([root])
+        const featured = root.children.find((t) => t.n === "Equipment and Apparatus")
+        if (!phone && featured) openSet.add(featured)
+        closeSearch(true)
+        layout()
+        fit()
+      }
+      function label(t) {
+        return t.count + " lesson" + (t.count === 1 ? "" : "s")
+      }
+      function layout() {
+        if (
+          root &&
+          nodes &&
+          nodes.length &&
+          P.children.length &&
+          !matchMedia("(prefers-reduced-motion: reduce)").matches
+        ) {
+          const prior = getComputedStyle(P).transform
+          P.getAnimations().forEach((a) => a.cancel())
+          requestAnimationFrame(() => {
+            if (prior !== "none" && P.style.transform) {
+              P.animate([{ transform: prior }, { transform: P.style.transform }], {
+                duration: 240,
+                easing: "cubic-bezier(.2,.65,.32,1)",
+              })
+            }
+          })
+        }
+        W = V.clientWidth
+        H = V.clientHeight
+        nodes = []
+        const coordinates = [0, 320, 767, 1233, 1693, 2153, 2613]
+        function dim(t) {
+          t.w = phone
+            ? Math.min(380, W - 68)
+            : t === root
+              ? 224
+              : t.level === 1
+                ? 341
+                : t.level === 2
+                  ? 354
+                  : t.children.length
+                    ? 344
+                    : 372
+          t.h = t === root ? 88 : t.level === 1 ? 72 : t.children.length ? 49 : 55
+          if (t.level > 1) {
+            const space = t.w - 43 - (t.children.length ? (t.url ? 67 : 38) : t.overview ? 97 : 0)
+            const ctx = ctxMeasure
+            let line = "",
+              lines = 1
+            for (let word of t.n.split(" ")) {
+              if (ctx.measureText(line + word).width > space) {
+                lines++
+                line = ""
+              }
+              line += word + " "
+            }
+            t.h = Math.max(t.h, lines * 20 + 19)
+          }
+          if (phone) t.h = Math.max(57, t.h)
+        }
+        function visit(t) {
+          dim(t)
+          nodes.push(t)
+          t.x = coordinates[t.level] ?? 2565 + 460 * (t.level - 6)
+          t.y = 0
+          const parts = openSet.has(t) ? t.children.map(visit) : []
+          let low = [],
+            high = [],
+            prev = 0,
+            group = [t]
+          for (let i = 0; i < parts.length; i++) {
+            let b = parts[i],
+              off = i
+                ? Math.max(
+                    ...b.low.map((v, j) =>
+                      high[j] === undefined ? 0 : high[j] - v + (t === root ? 23 : 14),
+                    ),
+                  )
+                : 0
+            if (i) off = Math.max(off, prev + 12)
+            prev = off
+            b.group.forEach((c) => (c.y += off))
+            group.push(...b.group)
+            b.low.forEach((v, j) => {
+              low[j] = Math.min(low[j] ?? Infinity, v + off)
+              high[j] = Math.max(high[j] ?? -Infinity, b.high[j] + off)
+            })
+          }
+          const mid = prev / 2
+          group.slice(1).forEach((c) => (c.y -= mid))
+          return {
+            group,
+            low: [-t.h / 2, ...low.map((v) => v - mid)],
+            high: [t.h / 2, ...high.map((v) => v - mid)],
+          }
+        }
+        if (phone) {
+          let y = 0
+          for (let c of focusNode.children) {
+            dim(c)
+            c.x = 24
+            c.y = y + c.h / 2
+            nodes.push(c)
+            y += c.h + 14
+          }
+        } else visit(root)
+        box = {
+          l: Math.min(...nodes.map((c) => c.x)) - (phone ? 24 : 0),
+          r: Math.max(...nodes.map((c) => c.x + c.w)) + 16,
+          t: Math.min(...nodes.map((c) => c.y - c.h / 2)),
+          b: Math.max(...nodes.map((c) => c.y + c.h / 2)),
+        }
+        P.replaceChildren()
+        const wire = document.createElementNS("http://www.w3.org/2000/svg", "svg")
+        wire.id = "wires"
+        wire.setAttribute("width", "1")
+        wire.setAttribute("height", "1")
+        P.append(wire)
+        for (let t of nodes) {
+          if (!phone && t === root) continue
+          const a = t.p,
+            x = phone ? 1 : a.x + a.w,
+            y = phone ? 0 : a.y,
+            m = (x + t.x) / 2
+          const curve = document.createElementNS(wire.namespaceURI, "path")
+          curve.setAttribute(
+            "d",
+            phone
+              ? "M1 " +
+                  (t === nodes[0] ? 0 : nodes[nodes.indexOf(t) - 1].y - 11) +
+                  "V" +
+                  (t.y - 12) +
+                  "q0 12 12 12H24"
+              : "M" + x + " " + y + "C" + m + " " + y + " " + m + " " + t.y + " " + t.x + " " + t.y,
+          )
+          curve.setAttribute("stroke", t.color)
+          curve.setAttribute("stroke-width", !phone && t.level === 1 ? "2.7" : "2")
+          curve.setAttribute("opacity", t.level === 1 ? ".84" : ".58")
+          curve.setAttribute("fill", "none")
+          wire.append(curve)
+        }
+        for (let t of nodes) drawNode(t)
+        const nav = phone ? focusNode : selection.children.length ? selection : selection.p
+        crumb.replaceChildren()
+        for (let c of [...nav.trail, nav]) {
+          if (c !== root) crumb.insertAdjacentHTML("beforeend", ico("arr", 14))
+          let el = E("button", "", c === root ? "All subjects" : c.n)
+          el.onclick = () => reveal(c)
+          crumb.append(el)
+        }
+        if (phone && nav !== root && nav.url) {
+          let l = link(nav, "")
+          l.innerHTML = ico("go", 17)
+          crumb.append(l)
+        }
+        crumb.scrollLeft = crumb.scrollWidth
+        $("up").hidden = !phone || focusNode === root
+        $("collapse").disabled = phone ? focusNode === root : openSet.size < 2
+      }
+      const ctxMeasure = document.createElement("canvas").getContext("2d")
+      ctxMeasure.font = "600 16px Arial"
+      function link(t, cls) {
+        const l = E("a", cls)
+        l.href = t.url
+        l.target = "_blank"
+        l.rel = "noopener"
+        l.title = "Open " + t.n + " in a new tab"
+        l.ariaLabel = l.title
+        return l
+      }
+      function drawNode(t) {
+        let branch = !!t.children.length,
+          expanded = openSet.has(t) && !phone
+        const el = E(
+          "div",
+          "node " +
+            (t === root ? "root" : t.level === 1 ? "category" : "branch") +
+            (expanded ? " opened" : "") +
+            (!branch ? " leaf" : "") +
+            (selection === t && t !== root ? " chosen" : ""),
+        )
+        el.style.cssText =
+          "--t:" +
+          t.color +
+          ";left:" +
+          t.x +
+          "px;top:" +
+          (t.y - t.h / 2) +
+          "px;width:" +
+          t.w +
+          "px;height:" +
+          t.h +
+          "px"
+        el.dataset.id = t.id
+        let b = branch ? E("button", "label") : link(t, "label")
+        if (t.level <= 1) b.innerHTML = '<span class="tile center">' + ico(t.icon, 24) + "</span>"
+        const name = E("span", "words", t.n)
+        b.append(name)
+        if (t.level <= 1 && branch) name.append(E("small", "", label(t)))
+        if (!branch && t.overview) {
+          const tag = E("span", "amt", "Overview")
+          b.append(tag)
+        }
+        if (!branch) b.insertAdjacentHTML("beforeend", ico("go", 18))
+        el.append(b)
+        if (branch) {
+          let action =
+            t === root
+              ? openSet.size === 1
+                ? "Reset"
+                : "Collapse all branches in"
+              : phone
+                ? "Browse"
+                : expanded
+                  ? "Collapse"
+                  : "Expand"
+          b.title = action + " " + t.n + " · " + label(t)
+          b.setAttribute("aria-expanded", String(expanded))
+          b.onclick = (e) => toggle(t, e.detail === 0)
+          if (t.level > 1) {
+            let count = E("span", "amt", String(t.count))
+            count.title = label(t)
+            count.onclick = () => toggle(t)
+            el.append(count)
+          }
+          if (t.url && t !== root) {
+            let go = link(t, "go")
+            go.innerHTML = ico("go", 16)
+            el.append(go)
+          }
+          if (t !== root) {
+            let k = E("button", "knob")
+            k.innerHTML = ico(phone ? "arr" : expanded ? "minus" : "plus", 16)
+            k.title = action + " " + t.n
+            k.ariaLabel = k.title
+            k.tabIndex = -1
+            k.onclick = () => toggle(t)
+            el.append(k)
+          }
+        }
+        el.addEventListener("focusin", () => {
+          if (el.matches(":focus-within") && document.activeElement.matches(":focus-visible"))
+            ensure(t)
+        })
+        P.append(el)
+      }
+      function toggle(t, key = false) {
+        if (phone) {
+          focusNode = t
+          selection = t
+          layout()
+          fit()
+        } else if (t === root) {
+          if (openSet.size === 1) reset()
+          else collapse()
+        } else {
+          const was = openSet.has(t)
+          if (was) openSet.delete(t)
+          else openSet.add(t)
+          selection = t
+          let ox = tx + t.x * z,
+            oy = ty + t.y * z
+          layout()
+          if (nodes.length <= 16 && t.level === 1) {
+            fit()
+            if (!was && z < 0.69) spotlight(t)
+          } else if (was) {
+            tx = ox - t.x * z
+            ty = oy - t.y * z
+            ensure(t)
+            paint()
+          } else spotlight(t)
+        }
+        if (key) P.querySelector('[data-id="' + t.id + '"] .label')?.focus({ preventScroll: true })
+      }
+      function spotlight(t) {
+        const list = t.children,
+          first = list[0],
+          last = list.at(-1)
+        let end = first ? Math.max(...list.map((n) => n.x + n.w)) + 20 : t.x + t.w + 18
+        let top = first ? first.y - first.h / 2 : t.y - t.h / 2,
+          bottom = last ? last.y + last.h / 2 : t.y + t.h / 2
+        z = Math.min(
+          1.04,
+          Math.max(0.74, (W - 65) / (end - t.x)),
+          Math.max(0.8, (H - 134) / (bottom - top)),
+        )
+        tx = Math.min((W - (end - t.x) * z) / 2, W - 30 - (end - t.x) * z) - t.x * z
+        ty = (H - 48) / 2 - ((top + bottom) * z) / 2
+        if (top * z + ty < 18) ty = 22 - top * z
+        if (!t.children.length) {
+          tx =
+            (W - Math.min(W - 55, (t.x + t.w - t.p.x) * z)) / 2 +
+            Math.min(W - 55, (t.x + t.w - t.p.x) * z) -
+            (t.x + t.w) * z
+          ty = (H - 40) / 2 - t.y * z
+        }
+        paint()
+      }
+      function reveal(t) {
+        closeSearch(true)
+        selection = t
+        if (phone) {
+          focusNode = t.children.length ? t : t.p
+          layout()
+          fit()
+          if (!t.children.length) {
+            ty = (H - 62) / 2 - t.y * z
+            paint()
+          }
+        } else {
+          openSet = new Set([root, ...t.trail])
+          if (t.children.length) openSet.add(t)
+          layout()
+          if (t === root || t.level === 1) {
+            fit()
+            if (z < 0.69 && t !== root) spotlight(t)
+          } else spotlight(t)
+        }
+      }
+      function collapse() {
+        openSet = new Set([root])
+        focusNode = selection = root
+        layout()
+        fit()
+      }
+      function fit() {
+        z = phone
+          ? Math.min(1, (W - 22) / (box.r - box.l))
+          : Math.min(1.15, (W - 95) / (box.r - box.l), (H - 125) / (box.b - box.t))
+        z = Math.max(0.04, z)
+        tx = W / 2 - ((box.l + box.r) * z) / 2
+        ty = phone ? 18 - box.t * z : (H - 38) / 2 - ((box.t + box.b) * z) / 2
+        paint()
+      }
+      function ensure(t) {
+        let a = t.x * z + tx,
+          b = t.y * z + ty,
+          w = t.w * z,
+          h = t.h * z
+        if (a < 20) tx += 20 - a
+        else if (a + w > W - 32) tx += W - 32 - a - w
+        if (b - h / 2 < 10) ty += 10 - (b - h / 2)
+        else if (b + h / 2 > H - 75) ty += H - 75 - b - h / 2
+        paint()
+      }
+      function paint() {
+        const clamp = (v, l, h) => Math.max(l, Math.min(h, v))
+        let gap = Math.min(115, W * 0.21)
+        tx = clamp(tx, gap - box.r * z, W - gap - box.l * z)
+        ty = clamp(ty, 64 - box.b * z, H - 100 - box.t * z)
+        if (phone && z <= 1) {
+          tx = W / 2 - ((box.l + box.r) * z) / 2
+          ty = clamp(ty, Math.min(18, H - 80 - box.b * z), 18)
+        }
+        P.style.transform = "translate(" + tx + "px," + ty + "px) scale(" + z + ")"
+        V.style.backgroundPosition = tx + "px " + ty + "px"
+        $("pct").textContent = Math.round(z * 100) + "%"
+        mini.hidden =
+          phone ||
+          (box.l * z + tx >= -2 &&
+            box.r * z + tx <= W + 2 &&
+            box.t * z + ty >= -2 &&
+            box.b * z + ty <= H + 2)
+        $("hint").hidden = !mini.hidden
+        if (!mini.hidden) {
+          let c = mini.getContext("2d"),
+            s = Math.min(284 / (box.r - box.l), 162 / (box.b - box.t)),
+            x = 155 - ((box.l + box.r) * s) / 2,
+            y = 94 - ((box.t + box.b) * s) / 2
+          miniBox = { x, y, s }
+          c.clearRect(0, 0, 310, 188)
+          for (let t of nodes) {
+            c.fillStyle = t.color
+            c.fillRect(x + t.x * s, y + (t.y - t.h / 2) * s, t.w * s, Math.max(2, t.h * s))
+          }
+          c.fillStyle = "#4186dc22"
+          c.strokeStyle = "#2e66b0"
+          c.lineWidth = 2.4
+          c.beginPath()
+          c.rect(x - (tx * s) / z, y - (ty * s) / z, (W * s) / z, (H * s) / z)
+          c.fill()
+          c.stroke()
+        }
+      }
+      function zoom(f, x = W / 2, y = H / 2) {
+        let zz = Math.min(3, Math.max(0.04, z * f))
+        tx = x - ((x - tx) * zz) / z
+        ty = y - ((y - ty) * zz) / z
+        z = zz
+        paint()
+      }
+      const pts = new Map()
+      let start,
+        dragged = false
+      const xy = (e) => [e.clientX, e.clientY - V.getBoundingClientRect().top]
+      function pair() {
+        let [a, b] = pts.values()
+        if (!b) return [...a, 0]
+        return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, Math.hypot(a[0] - b[0], a[1] - b[1])]
+      }
+      V.onpointerdown = (e) => {
+        if (e.button !== 0) return
+        P.getAnimations().forEach((a) => a.finish())
+        if (!pts.size) dragged = false
+        pts.set(e.pointerId, xy(e))
+        start = pair()
+        if (pts.size > 1) dragged = true
+      }
+      V.addEventListener("dragstart", (e) => e.preventDefault())
+      window.addEventListener("pointermove", (e) => {
+        if (!pts.has(e.pointerId)) return
+        pts.set(e.pointerId, xy(e))
+        let next = pair(),
+          dx = next[0] - start[0],
+          dy = next[1] - start[1]
+        if (!dragged && Math.hypot(dx, dy) < 5) return
+        dragged = true
+        V.classList.add("grabbing")
+        tx += dx
+        ty += dy
+        if (next[2] && start[2]) zoom(next[2] / start[2], next[0], next[1])
+        else paint()
+        start = next
+      })
+      function end(e) {
+        if (!pts.delete(e.pointerId)) return
+        if (pts.size) start = pair()
+        else V.classList.remove("grabbing")
+      }
+      window.addEventListener("pointerup", end)
+      window.addEventListener("pointercancel", end)
+      V.addEventListener(
+        "click",
+        (e) => {
+          if (dragged && e.detail !== 0) {
+            e.preventDefault()
+            e.stopImmediatePropagation()
+          }
+        },
+        true,
+      )
+      V.addEventListener(
+        "wheel",
+        (e) => {
+          e.preventDefault()
+          P.getAnimations().forEach((a) => a.finish())
+          let k = e.deltaMode === 1 ? 16 : 1
+          if (e.ctrlKey || e.metaKey) zoom(Math.exp(-e.deltaY * k * 0.006), ...xy(e))
+          else {
+            tx -= (e.deltaX + (e.shiftKey ? e.deltaY : 0)) * k
+            ty -= e.shiftKey ? 0 : e.deltaY * k
+            paint()
+          }
+        },
+        { passive: false },
+      )
+      mini.onpointerdown = (e) => {
+        let a = mini.getBoundingClientRect(),
+          { x, y, s } = miniBox
+        tx = W / 2 - ((((e.clientX - a.left) * 310) / a.width - x) * z) / s
+        ty = H / 2 - ((((e.clientY - a.top) * 188) / a.height - y) * z) / s
+        paint()
+      }
+      $("in").onclick = () => zoom(1.22)
+      $("out").onclick = () => zoom(1 / 1.22)
+      $("pct").onclick = () => zoom(1 / z)
+      $("fit").onclick = fit
+      $("reset").onclick = reset
+      $("collapse").onclick = collapse
+      $("up").onclick = () => reveal(focusNode.p)
+      $("help").onclick = () => $("sheet").showModal()
+      $("full").onclick = async () => {
+        try {
+          if (document.fullscreenElement) await document.exitFullscreen()
+          else await document.documentElement.requestFullscreen()
+        } catch {
+          if (window.self !== window.top) window.open(location.href, "_blank", "noopener")
+          else $("sheet").showModal()
+        }
+      }
+      document.onfullscreenchange = () => {
+        $("full").innerHTML = ico(document.fullscreenElement ? "fit" : "full")
+        $("full").title = document.fullscreenElement ? "Exit full screen" : "Full screen"
+      }
+      function closeSearch(clear = false) {
+        found.replaceChildren()
+        if (clear) {
+          q.value = ""
+          $("clear").hidden = true
+          q.blur()
+        }
+      }
+      function find() {
+        const val = norm(q.value)
+        $("clear").hidden = !q.value
+        found.replaceChildren()
+        if (!val) return
+        const words = val.split(" ")
+        const rank = (t) =>
+          t.name === val
+            ? 0
+            : t.name.startsWith(val)
+              ? 1
+              : t.name.includes(val)
+                ? 2
+                : words.every((a) => t.name.includes(a))
+                  ? 3
+                  : 4
+        results = all
+          .filter(
+            (t) =>
+              t !== root &&
+              words.every((a) => t.pathKey.includes(a)) &&
+              words.some((a) => t.name.includes(a)),
+          )
+          .sort((a, b) => rank(a) - rank(b) || a.level - b.level || a.n.length - b.n.length)
+          .slice(0, 32)
+        hi = 0
+        if (!results.length)
+          found.append(E("p", "", "No matching title. Try “transformer” or “grounding”."))
+        results.forEach((t, i) => {
+          let b = E("button", "hit" + (!i ? " sel" : ""), t.n)
+          b.append(E("small", "", t.path || label(t)))
+          b.onclick = () => reveal(t)
+          found.append(b)
+        })
+      }
+      q.oninput = find
+      q.onfocus = find
+      $("clear").onclick = () => {
+        closeSearch(true)
+        q.focus()
+      }
+      q.onkeydown = (e) => {
+        if (e.key === "Escape") {
+          closeSearch(true)
+          return
+        }
+        if (!found.children.length || !results.length) return
+        if (e.key === "Enter") {
+          e.preventDefault()
+          reveal(results[hi])
+          return
+        }
+        if (!["ArrowDown", "ArrowUp"].includes(e.key)) return
+        e.preventDefault()
+        found.children[hi].classList.remove("sel")
+        hi = (hi + (e.key === "ArrowDown" ? 1 : -1) + results.length) % results.length
+        found.children[hi].classList.add("sel")
+        found.children[hi].scrollIntoView({ block: "nearest" })
+      }
+      document.addEventListener("pointerdown", (e) => {
+        if (!e.target.closest("#lookup")) closeSearch()
+      })
+      document.addEventListener("keydown", (e) => {
+        if (e.target === q || e.metaKey || e.altKey || e.ctrlKey || $("sheet").open) return
+        const pan = {
+          ArrowRight: [-75, 0],
+          ArrowLeft: [75, 0],
+          ArrowDown: [0, -75],
+          ArrowUp: [0, 75],
+        }[e.key]
+        if (pan) {
+          tx += pan[0]
+          ty += pan[1]
+          paint()
+        } else if (e.key === "/") q.focus()
+        else if (e.key === "0") reset()
+        else if (e.key === "f") fit()
+        else if (e.key === "+" || e.key === "=") zoom(1.22)
+        else if (e.key === "-") zoom(1 / 1.22)
+        else return
+        e.preventDefault()
+      })
+      new ResizeObserver(() => {
+        if (!root || (W === V.clientWidth && H === V.clientHeight)) return
+        if (phone !== V.clientWidth < 690) reset()
+        else {
+          layout()
+          fit()
+        }
+      }).observe(V)
+      build(snap)
+    </script>
+  </body>
+</html>

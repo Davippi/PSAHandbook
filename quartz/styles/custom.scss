@@ -408,3 +408,84 @@ body .popover article {line-height:1.5;}
   cursor: pointer;
 }
 #psa-consent button:hover, #psa-consent button:focus-visible {background: #3c509e;}
+
+/* Keep the topic map visible while the library tree scrolls independently. */
+.explorer .explorer-content {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  > .explorer-ul { min-height: 0; }
+  > .psa-map-link {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 10px;
+    margin: 0 0 8px;
+    background: var(--psa-selected);
+    color: var(--psa-accent);
+    font-size: 14px;
+    font-weight: 650;
+    border-radius: 7px;
+    line-height: 1.5;
+    text-decoration: none;
+    &:hover { text-decoration: underline; }
+  }
+}
+article a.psa-map-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  align-items: center;
+  margin: 1.2rem 0 1.6rem;
+  border: 1px solid var(--psa-rule);
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--darkgray);
+  background: var(--psa-panel);
+  .psa-map-copy {
+    padding: clamp(17px, 2vw, 28px);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: .94rem;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+  strong {
+    color: var(--dark);
+    font-size: clamp(1.15rem, 1.6vw, 1.45rem);
+    letter-spacing: -.025em;
+    line-height: 1.22;
+  }
+  .psa-map-action {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 10px;
+    font-weight: 650;
+    color: var(--psa-accent);
+    span { font-size: 1.3em; }
+  }
+  img {
+    display: block;
+    background: #f7f9fc;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    min-width: 0;
+    object-fit: contain;
+    border-radius: 0;
+  }
+  &:hover, &:focus-visible {
+    border-color: var(--psa-accent);
+    .psa-map-action { text-decoration: underline; text-underline-offset: 3px; }
+  }
+}
+@media (max-width: 610px) {
+  article a.psa-map-card {
+    grid-template-columns: 1fr;
+    .psa-map-copy { flex-direction: row; align-items: center; justify-content: space-between; padding: 14px 15px; }
+    .psa-map-copy > span:not(.psa-map-action) { display: none; }
+    .psa-map-action { align-self: center; white-space: nowrap; gap: 5px; }
+  }
+}

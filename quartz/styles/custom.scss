@@ -489,3 +489,9 @@ article a.psa-map-card {
     .psa-map-action { align-self: center; white-space: nowrap; gap: 5px; }
   }
 }
+
+article a.psa-map-card img.map-night {display: none;}
+:root[saved-theme="dark"] article a.psa-map-card {
+  img.map-day {display: none;}
+  img.map-night {display: block; background: #0d1525;}
+}

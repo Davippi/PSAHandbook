@@ -16,6 +16,18 @@
       content="https://docs.primesystemsacademy.com/static/psa/topic-map.webp"
     />
     <meta property="og:url" content="https://docs.primesystemsacademy.com/map" />
+    <script>
+      // Apply the library preference before the first paint.
+      const systemTheme = matchMedia("(prefers-color-scheme: dark)")
+      function preferredTheme() {
+        try {
+          const saved = localStorage.getItem("theme")
+          if (saved === "dark" || saved === "light") return saved
+        } catch {}
+        return systemTheme.matches ? "dark" : "light"
+      }
+      document.documentElement.setAttribute("saved-theme", preferredTheme())
+    </script>
     <style>
       * {
         box-sizing: border-box;
@@ -27,16 +39,42 @@
           "Segoe UI",
           Arial,
           sans-serif;
-        color: #122342;
+        color: var(--text);
         --navy: #0a0a27;
         --blue: #2e66b0;
+        color-scheme: light;
+        --panel: white;
+        --text: #122342;
+        --canvas: #f7f9fc;
+        --dot: #cfd9e7;
+        --muted: #566780;
+        --link: #28588f;
+        --action: #154fa1;
+        --hover: #eaf2ff;
         --rule: #dbe3ee;
         --shadow: 0 3px 12px #192e5010, 0 1px 3px #192e5009;
+      }
+      :root[saved-theme="dark"] {
+        color-scheme: dark;
+        --panel: #1b263b;
+        --text: #edf3ff;
+        --canvas: #0d1525;
+        --dot: #2a3851;
+        --muted: #b0bfd6;
+        --link: #a5c7ff;
+        --action: #d7e7ff;
+        --hover: #2b4165;
+        --rule: #364763;
+        --shadow: 0 3px 12px #03061540, 0 1px 3px #03061538;
+      }
+      :root[saved-theme="dark"] .root {
+        background: #253d70;
+        border: 1px solid #6689d2;
       }
       body {
         margin: 0;
         overflow: hidden;
-        background: #f6f9fc;
+        background: var(--canvas);
       }
       button,
       input,
@@ -61,8 +99,8 @@
       }
       button:hover,
       a:hover {
-        color: #145aca;
-        background: #edf4ff;
+        color: var(--action);
+        background: var(--hover);
       }
       button:focus-visible,
       a:focus-visible {
@@ -152,8 +190,8 @@
         overflow: auto;
         box-shadow: 0 9px 38px #18234230;
         border-radius: 12px;
-        background: white;
-        color: #1a3053;
+        background: var(--panel);
+        color: var(--text);
       }
       #found:empty {
         display: none;
@@ -163,31 +201,38 @@
         text-align: left;
         width: 100%;
         padding: 11px 16px;
-        border-bottom: 1px solid #edf1f7;
+        border-bottom: 1px solid var(--rule);
         font-weight: 600;
         font-size: 14px;
       }
       .hit small {
         display: block;
         font-size: 12px;
-        color: #54657f;
+        color: var(--muted);
         margin-top: 3px;
         font-weight: 400;
       }
       .hit.sel {
-        background: #eaf2ff;
-        color: #154fa1;
+        background: var(--hover);
+        color: var(--action);
       }
       #found p {
         font-size: 14px;
         padding: 4px 16px;
       }
+      .actions {
+        display: flex;
+        gap: 4px;
+        flex: none;
+      }
+      #theme,
       #full {
         color: white;
         width: 38px;
         height: 38px;
         border-radius: 6px;
       }
+      #theme:hover,
       #full:hover,
       #clear:hover {
         background: #ffffff21;
@@ -199,7 +244,7 @@
       }
       #bar {
         height: 51px;
-        background: white;
+        background: var(--panel);
         display: flex;
         align-items: center;
         justify-content: space-between;
@@ -215,7 +260,7 @@
         gap: 6px;
         min-width: 0;
         overflow: auto;
-        color: #74869b;
+        color: var(--muted);
         scrollbar-width: none;
         white-space: nowrap;
         font-size: 14px;
@@ -225,7 +270,7 @@
       #crumbs a,
       #collapse,
       #up {
-        color: #28588f;
+        color: var(--link);
         gap: 7px;
         white-space: nowrap;
         flex: none;
@@ -236,16 +281,16 @@
       }
       #crumbs button:last-child {
         font-weight: 650;
-        color: #192d4c;
+        color: var(--text);
       }
       #collapse,
       #up {
-        color: #3f5573;
+        color: var(--link);
         font-size: 13px;
       }
       #collapse:hover,
       #up:hover {
-        color: #145aca;
+        color: var(--action);
       }
       #viewport {
         position: absolute;
@@ -255,8 +300,8 @@
         touch-action: none;
         outline: 0;
         user-select: none;
-        background-color: #f7f9fc;
-        background-image: radial-gradient(#cfd9e7 0.85px, transparent 1px);
+        background-color: var(--canvas);
+        background-image: radial-gradient(var(--dot) 0.85px, transparent 1px);
         background-size: 21px 21px;
       }
       #viewport.grabbing {
@@ -283,9 +328,9 @@
         border-radius: 13px;
         gap: 4px;
         --t: #2e66b0;
-        background: #fff;
+        background: var(--panel);
         box-shadow: var(--shadow);
-        border: 1px solid #dbe3ed;
+        border: 1px solid var(--rule);
       }
       .node:hover,
       .node:focus-within,
@@ -318,7 +363,7 @@
       }
       .words small {
         display: block;
-        color: #64738b;
+        color: var(--muted);
         font-weight: 400;
         letter-spacing: 0;
         margin-top: 4px;
@@ -328,14 +373,14 @@
         flex: none;
         width: 41px;
         height: 41px;
-        background: color-mix(in srgb, var(--t) 10%, white);
+        background: color-mix(in srgb, var(--t) 10%, var(--panel));
         color: var(--t);
         border-radius: 10px;
       }
       .node .go {
         flex: none;
         padding: 6px;
-        color: #708198;
+        color: var(--muted);
         border-radius: 6px;
         margin-right: 13px;
       }
@@ -346,7 +391,7 @@
         position: absolute;
         width: 27px;
         height: 27px;
-        background: #fff;
+        background: var(--panel);
         border: 1.6px solid var(--t);
         color: var(--t);
         border-radius: 50%;
@@ -356,7 +401,7 @@
       .knob:hover,
       .opened > .knob {
         background: var(--t);
-        color: #fff;
+        color: var(--panel);
       }
       .root {
         background: #101739;
@@ -400,7 +445,7 @@
         border-radius: 5px;
         min-width: 24px;
         text-align: center;
-        background: color-mix(in srgb, var(--t) 8%, white);
+        background: color-mix(in srgb, var(--t) 8%, var(--panel));
         padding: 3px 4px;
         margin-right: 3px;
       }
@@ -432,7 +477,7 @@
         border: 1px solid var(--rule);
         box-shadow: var(--shadow);
         border-radius: 11px;
-        background: white;
+        background: var(--panel);
         padding: 4px;
         gap: 1px;
         z-index: 4;
@@ -441,7 +486,7 @@
         height: 36px;
         min-width: 38px;
         border-radius: 7px;
-        color: #223a59;
+        color: var(--text);
       }
       #tools #pct {
         font-size: 13px;
@@ -459,7 +504,7 @@
         right: 28px;
         display: flex;
         gap: 17px;
-        color: #526886;
+        color: var(--muted);
         font-size: 13px;
         pointer-events: none;
       }
@@ -470,8 +515,8 @@
         position: absolute;
         right: 20px;
         bottom: 18px;
-        background: #fffffff5;
-        border: 1px solid #ced9e8;
+        background: var(--panel);
+        border: 1px solid var(--rule);
         border-radius: 10px;
         box-shadow: var(--shadow);
         width: 155px;
@@ -483,7 +528,8 @@
         display: none !important;
       }
       #sheet {
-        color: #102843;
+        background: var(--panel);
+        color: var(--text);
         max-width: min(92vw, 432px);
         border: none;
         border-radius: 16px;
@@ -499,7 +545,7 @@
       }
       #sheet p {
         font-size: 14px;
-        color: #405577;
+        color: var(--muted);
       }
       #sheet button {
         background: var(--blue);
@@ -544,7 +590,7 @@
           gap: 0 12px;
           padding: 7px 14px 12px;
         }
-        #full {
+        .actions {
           margin-left: auto;
         }
         #lookup {
@@ -627,9 +673,21 @@
       .node .label:focus-visible {
         outline-offset: 1px;
       }
+      @media (max-width: 380px) {
+        header {
+          column-gap: 6px;
+          padding-inline: 10px;
+        }
+        h1 {
+          padding-left: 7px;
+        }
+        .actions {
+          gap: 0;
+        }
+      }
       @media (max-width: 360px) {
         .brand img {
-          width: 133px;
+          width: min(36vw, 127px);
         }
         h1 {
           font-size: 14px;
@@ -651,7 +709,7 @@
       #return {
         display: inline-flex;
         gap: 6px;
-        color: #28588f;
+        color: var(--link);
         font-size: 14px;
         white-space: nowrap;
         border-right: 1px solid var(--rule);
@@ -694,7 +752,10 @@
         </div>
         <div id="found"></div>
       </div>
-      <button id="full" title="Full screen" aria-label="Full screen" data-i="full"></button>
+      <div class="actions">
+        <button id="theme" aria-label="Switch theme"></button>
+        <button id="full" title="Full screen" aria-label="Full screen" data-i="full"></button>
+      </div>
     </header>
     <div id="bar">
       <a id="return" href="/" aria-label="Back to the PSA Library homepage" data-i="home"
@@ -774,6 +835,8 @@
         mini = $("mini"),
         crumb = $("crumbs")
       const icons = {
+        sun: "M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4L19 5",
+        moon: "M21 13a9 9 0 1 1-10-10 7 7 0 0 0 10 10Z",
         plus: "M5 12h14M12 5v14",
         minus: "M5 12h14",
         close: "M6 6l12 12M18 6L6 18",
@@ -827,8 +890,42 @@
             .normalize("NFKD")
             .replace(/[^a-z0-9]+/g, " ")
             .trim(),
-        cmp = new Intl.Collator("en", { numeric: true }),
-        pal = ["#2768bf", "#008378", "#8853bc", "#c45e1d", "#087c9e", "#b34767"]
+        cmp = new Intl.Collator("en", { numeric: true })
+      const palettes = {
+        light: ["#2768bf", "#00746a", "#8046b4", "#ae4b0d", "#066d8a", "#ac365a", "#12214b"],
+        dark: ["#86baff", "#5bdaca", "#cbabff", "#ffaf72", "#68d5f9", "#ff96b4", "#adcaff"],
+      }
+      let palette
+      function applyTheme(theme) {
+        const dark = theme === "dark"
+        const html = document.documentElement
+        html.setAttribute("saved-theme", theme)
+        palette = palettes[theme]
+        palette.forEach((value, i) => html.style.setProperty("--branch-" + i, value))
+        const button = $("theme")
+        button.title = dark ? "Switch to light mode" : "Switch to dark mode"
+        button.setAttribute("aria-label", button.title)
+        button.innerHTML = ico(dark ? "sun" : "moon", 21)
+        if (root) paint()
+      }
+      function syncTheme() {
+        applyTheme(preferredTheme())
+      }
+      $("theme").onclick = () => {
+        const next =
+          document.documentElement.getAttribute("saved-theme") === "dark" ? "light" : "dark"
+        applyTheme(next)
+        try {
+          localStorage.setItem("theme", next)
+        } catch {}
+      }
+      window.addEventListener("storage", (e) => {
+        if (e.key === "theme" || e.key === null) syncTheme()
+      })
+      window.addEventListener("pageshow", (e) => {
+        if (e.persisted) syncTheme()
+      })
+      systemTheme.addEventListener("change", syncTheme)
       const site = location.origin + "/"
       let root,
         all,
@@ -884,7 +981,8 @@
           "Tools and Equipment",
         ]
         function calc(t, color, icon) {
-          t.color = color
+          t.color = "var(--branch-" + color + ")"
+          t.colorIndex = color
           t.icon = icon
           t.name = norm(t.n)
           t.trail = t.p ? [...t.p.trail, t.p] : []
@@ -904,7 +1002,7 @@
                   num +
                   calc(
                     c,
-                    t === root ? pal[i % 6] : color,
+                    t === root ? i % 6 : color,
                     t === root ? ["bolt", "eq", "math", "atom", "meter", "wrench"][i % 6] : icon,
                   ),
                 0,
@@ -914,7 +1012,7 @@
               : 1
           return t.count
         }
-        calc(root, "#12214b", "tree")
+        calc(root, 6, "tree")
         reset()
       }
       function reset() {
@@ -1296,11 +1394,11 @@
           miniBox = { x, y, s }
           c.clearRect(0, 0, 310, 188)
           for (let t of nodes) {
-            c.fillStyle = t.color
+            c.fillStyle = palette[t.colorIndex]
             c.fillRect(x + t.x * s, y + (t.y - t.h / 2) * s, t.w * s, Math.max(2, t.h * s))
           }
           c.fillStyle = "#4186dc22"
-          c.strokeStyle = "#2e66b0"
+          c.strokeStyle = palette[0]
           c.lineWidth = 2.4
           c.beginPath()
           c.rect(x - (tx * s) / z, y - (ty * s) / z, (W * s) / z, (H * s) / z)
@@ -1506,6 +1604,7 @@
           fit()
         }
       }).observe(V)
+      syncTheme()
       build(snap)
     </script>
   </body>

@@ -29,8 +29,16 @@ const Content: QuartzComponent = ({ fileData, tree }: QuartzComponentProps) => {
                 <span>Expand a subject or search for a lesson.</span>
                 <span class="psa-map-action">Open map <span aria-hidden="true">→</span></span>
               </span>
-              <img
+              <img class="map-day"
                 src="/static/psa/topic-map.webp"
+                alt="PSA Library tree with Equipment and Apparatus expanded"
+                width="1050"
+                height="642"
+                decoding="async"
+                loading="lazy"
+              />
+              <img class="map-night"
+                src="/static/psa/topic-map-dark.webp"
                 alt="PSA Library tree with Equipment and Apparatus expanded"
                 width="1050"
                 height="642"

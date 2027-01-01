@@ -1,3 +1,4 @@
+import { psaSchema } from "./psaSchema"
 import { i18n } from "../i18n"
 import { FullSlug, getFileExtension, joinSegments, pathToRoot, simplifySlug } from "../util/path"
 import { CSSResourceToStyleElement, JSResourceToScriptElement } from "../util/resources"
@@ -9,6 +10,8 @@ export default (() => {
   const Head: QuartzComponent = ({
     cfg,
     fileData,
+    allFiles,
+    tree,
     externalResources,
     ctx,
   }: QuartzComponentProps) => {
@@ -30,6 +33,11 @@ export default (() => {
     // Url of current page
     const socialUrl =
       fileData.slug === "404" ? url.toString() : new URL(simplifySlug(fileData.slug!), url).toString()
+
+    const indexable = process.env.PSA_BUILD_MODE === "production" && fileData.slug !== "404" && !!fileData.relativePath
+    const schema = indexable && fileData.slug && fileData.frontmatter
+      ? psaSchema(fileData.slug, fileData.frontmatter.title, description, socialUrl, cfg, allFiles, tree)
+      : undefined
 
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some(
       (e) => e.name === CustomOgImagesEmitterName,
@@ -86,8 +94,10 @@ export default (() => {
         <link rel="apple-touch-icon" href={iconPath} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
-        <meta name="robots" content={process.env.PSA_BUILD_MODE === "production" && fileData.slug !== "404" && fileData.relativePath ? "index, follow" : "noindex, nofollow"} />
+        <meta name="robots" content={indexable ? "index, follow" : "noindex, nofollow"} />
         {fileData.slug !== "404" && <link rel="canonical" href={socialUrl} />}
+
+        {schema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: schema }} />}
 
         {css.map((resource) => CSSResourceToStyleElement(resource, true))}
         {js

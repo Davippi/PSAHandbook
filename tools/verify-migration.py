@@ -52,6 +52,11 @@ def add_redirect(old_path,new):
     new_path=urlsplit(new).path
     decoded=unquote_plus(old_path)
     variants={old_path,quote(decoded,safe="/-._~")}
+    # Old Publish links can leave the colon before a space literal (Review:).
+    # Limit this to that punctuation context to avoid Pages :name placeholders.
+    if ': ' in decoded:
+        variants.add(quote(decoded,safe='/').replace('%3A%20', ':%20'))
+        variants.add(quote_plus(decoded,safe='/').replace('%3A+', ':+'))
     if decoded[1:] in browser_paths:
         variants.add(quote(decoded,safe="/,!'()&"))
     # A literal trailing '?' starts an empty query and never reaches Pages.

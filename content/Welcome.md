@@ -2,7 +2,7 @@
 publish: true
 description: Free electrical references, worked examples, and simulations from Prime Systems Academy. Explore circuits, power systems, transformers, and electrical testing.
 created: 2026-12-31T05:32:15.019Z
-modified: 2026-12-31T20:48:23.462Z
+modified: 2027-01-01T23:10:07.297Z
 ---
 
 
@@ -41,6 +41,7 @@ modified: 2026-12-31T20:48:23.462Z
 > - [[0. Math for Electricians|Foundations learning path and math lessons]]
 > - [[7.6 Percent Error and Tolerance in Electrical Work|Percent error and tolerance]]
 > - [[8.4 Scientific Notation in Electrical Testing|Scientific notation]]
+> - [[Safety and Arc Flash/0. Electrical Safety|Electrical safety and arc flash]]
 > - [[0. Electrical Testing and Commissioning|Electrical testing and commissioning]]
 > - [[Tools and Equipment/A. Electrical Test Equipment/1. Primary Current Injection/1.1 INGVAR Primary Current Injection Test System|Primary current injection]]
 

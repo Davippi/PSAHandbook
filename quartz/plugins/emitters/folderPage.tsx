@@ -18,7 +18,7 @@ import { defaultListPageLayout, sharedPageComponents } from "../../../quartz.lay
 import { FolderContent } from "../../components"
 import { write } from "./helpers"
 import { i18n, TRANSLATIONS } from "../../i18n"
-import { BuildCtx } from "../../util/ctx"
+import { BuildCtx, trieFromAllFiles } from "../../util/ctx"
 import { StaticResources } from "../../util/resources"
 interface FolderPageOptions extends FullPageLayout {
   sort?: (f1: QuartzPluginData, f2: QuartzPluginData) => number
@@ -37,6 +37,14 @@ async function* processFolderInfo(
   ][]) {
     const slug = joinSegments(folder, "index") as FullSlug
     const [tree, file] = folderContent
+    if (!file.data.relativePath && file.data.frontmatter) {
+      const trie = (ctx.trie ??= trieFromAllFiles(allFiles))
+      const name = trie.findNode(folder.split("/"))?.displayName
+      if (name) {
+        file.data.frontmatter.title = name
+        file.data.frontmatter.description = `Browse the published sections and lessons in ${name} at Prime Systems Academy.`
+      }
+    }
     const cfg = ctx.cfg.configuration
     const externalResources = pageResources(pathToRoot(slug), resources)
     const componentData: QuartzComponentProps = {

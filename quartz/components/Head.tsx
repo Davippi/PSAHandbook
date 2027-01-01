@@ -35,6 +35,8 @@ export default (() => {
       fileData.slug === "404" ? url.toString() : new URL(simplifySlug(fileData.slug!), url).toString()
 
     const indexable = process.env.PSA_BUILD_MODE === "production" && fileData.slug !== "404" && !!fileData.relativePath
+    const sectionList = process.env.PSA_BUILD_MODE === "production" &&
+      fileData.slug?.endsWith("/index") && !fileData.slug.startsWith("tags/")
     const schema = indexable && fileData.slug && fileData.frontmatter
       ? psaSchema(fileData.slug, fileData.frontmatter.title, description, socialUrl, cfg, allFiles, tree)
       : undefined
@@ -87,7 +89,7 @@ export default (() => {
         <link rel="apple-touch-icon" href={iconPath} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
-        <meta name="robots" content={indexable ? "index, follow" : "noindex, nofollow"} />
+        <meta name="robots" content={indexable ? "index, follow" : sectionList ? "noindex, follow" : "noindex, nofollow"} />
         {fileData.slug !== "404" && <link rel="canonical" href={socialUrl} />}
 
         {schema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: schema }} />}

@@ -1,3 +1,4 @@
+import { overviewOf } from "../../util/sections"
 import { FileTrieNode } from "../../util/fileTrie"
 import { FullSlug, resolveRelative, simplifySlug } from "../../util/path"
 import { ContentDetails } from "../../plugins/emitters/contentIndex"
@@ -39,20 +40,10 @@ function toggleExplorer(this: HTMLElement) {
 
 function toggleFolder(evt: MouseEvent) {
   evt.stopPropagation()
-  const target = evt.target as MaybeHTMLElement
+  const target = evt.currentTarget as MaybeHTMLElement
   if (!target) return
 
-  // Check if target was svg icon or button
-  const isSvg = target.nodeName === "svg"
-
-  // corresponding <ul> element relative to clicked button/folder
-  const folderContainer = (
-    isSvg
-      ? // svg -> div.folder-container
-        target.parentElement
-      : // button.folder-button -> div -> div.folder-container
-        target.parentElement?.parentElement
-  ) as MaybeHTMLElement
+  const folderContainer = target.closest<HTMLElement>(".folder-container")
   if (!folderContainer) return
   const childFolderContainer = folderContainer.nextElementSibling as MaybeHTMLElement
   if (!childFolderContainer) return
@@ -62,6 +53,8 @@ function toggleFolder(evt: MouseEvent) {
   // Collapse folder container
   const isCollapsed = !childFolderContainer.classList.contains("open")
   setFolderState(childFolderContainer, isCollapsed)
+  folderContainer.querySelector("button")?.setAttribute("aria-expanded", String(!isCollapsed))
+  childFolderContainer.inert = isCollapsed
 
   const currentFolderState = currentExplorerState.find(
     (item) => item.path === folderContainer.dataset.folderpath,
@@ -140,7 +133,33 @@ function createFolderNode(
     folderOuter.classList.add("open")
   }
 
+  const open = folderOuter.classList.contains("open")
+  titleContainer.querySelector("button")?.setAttribute("aria-expanded", String(open))
+  folderOuter.inert = !open
+
+  // Keep click-to-expand. Put the index above its lessons instead of after all folders.
+  const overview = overviewOf(node)
+  if (overview) {
+    ul.appendChild(createFileNode(currentSlug, overview))
+  } else if (opts.folderClickBehavior === "collapse" && node.children.length > 1) {
+    const item = document.createElement("li")
+    const link = document.createElement("a")
+    link.href = resolveRelative(currentSlug, folderPath)
+    link.textContent = node.children.some((child) => child.isFolder)
+      ? "View sections"
+      : "View lesson list"
+    link.setAttribute("aria-label", link.textContent + " for " + node.displayName)
+    link.className = "psa-list-link"
+    if (currentSlug === folderPath) {
+      link.classList.add("active")
+      link.setAttribute("aria-current", "page")
+    }
+    item.appendChild(link)
+    ul.appendChild(item)
+  }
+
   for (const child of node.children) {
+    if (child === overview) continue
     const childNode = child.isFolder
       ? createFolderNode(currentSlug, child, opts)
       : createFileNode(currentSlug, child)

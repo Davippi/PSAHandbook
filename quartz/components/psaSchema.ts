@@ -1,3 +1,4 @@
+import { isOverview } from "../util/sections"
 import type { Node, Root } from "hast"
 import { visit, EXIT } from "unist-util-visit"
 import type { GlobalConfiguration } from "../cfg"
@@ -22,9 +23,6 @@ function illustration(tree: Node, canonical: string) {
   })
   return image
 }
-
-// PSA's "0. Topic" notes are section indexes. "0.1 Topic" is a lesson.
-const isOverview = (slug: string) => /(^|\/)0\.-[^/]+$/.test(slug)
 
 export function psaSchema(
   slug: FullSlug,
@@ -70,7 +68,10 @@ export function psaSchema(
     for (let i = 1; i < segments.length; i++) {
       const prefix = segments.slice(0, i).join("/") + "/"
       const parent = files.find(
-        (f) => f.slug?.startsWith(prefix + "0.-") && !f.slug.slice(prefix.length).includes("/"),
+        (f) =>
+          f.slug?.startsWith(prefix) &&
+          isOverview(f.slug) &&
+          !f.slug.slice(prefix.length).includes("/"),
       )
       if (parent?.slug && parent.slug !== slug && parent.frontmatter?.title) {
         trail.push({

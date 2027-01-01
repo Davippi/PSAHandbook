@@ -1,6 +1,7 @@
+import { overviewOf } from "../util/sections"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import breadcrumbsStyle from "./styles/breadcrumbs.scss"
-import { FullSlug, SimpleSlug, resolveRelative, simplifySlug } from "../util/path"
+import { resolveRelative } from "../util/path"
 import { classNames } from "../util/lang"
 import { trieFromAllFiles } from "../util/ctx"
 
@@ -35,13 +36,6 @@ const defaultOptions: BreadcrumbOptions = {
   showCurrentPage: true,
 }
 
-function formatCrumb(displayName: string, baseSlug: FullSlug, currentSlug: SimpleSlug): CrumbData {
-  return {
-    displayName: displayName.replaceAll("-", " "),
-    path: resolveRelative(baseSlug, currentSlug),
-  }
-}
-
 export default ((opts?: Partial<BreadcrumbOptions>) => {
   const options: BreadcrumbOptions = { ...defaultOptions, ...opts }
   const Breadcrumbs: QuartzComponent = ({
@@ -58,19 +52,18 @@ export default ((opts?: Partial<BreadcrumbOptions>) => {
       return null
     }
 
-    const crumbs: CrumbData[] = pathNodes.map((node, idx) => {
-      const crumb = formatCrumb(node.displayName, fileData.slug!, simplifySlug(node.slug))
-      if (idx === 0) {
-        crumb.displayName = options.rootName
-      }
-
-      // For last node (current page), set empty path
-      if (idx === pathNodes.length - 1) {
-        crumb.path = ""
-      }
-
-      return crumb
-    })
+    const crumbs: CrumbData[] = []
+    for (const [idx, node] of pathNodes.entries()) {
+      const current = idx === pathNodes.length - 1
+      const overview =
+        idx > 0 && !current && node.isFolder && !node.data ? overviewOf(node) : undefined
+      // On the overview itself, collapse the repeated folder and page into one label.
+      if (overview && overview.slug === fileData.slug) continue
+      crumbs.push({
+        displayName: idx === 0 ? options.rootName : node.displayName,
+        path: current ? "" : resolveRelative(fileData.slug!, overview?.slug ?? node.slug),
+      })
+    }
 
     if (!options.showCurrentPage) {
       crumbs.pop()
@@ -80,8 +73,12 @@ export default ((opts?: Partial<BreadcrumbOptions>) => {
       <nav class={classNames(displayClass, "breadcrumb-container")} aria-label="breadcrumbs">
         {crumbs.map((crumb, index) => (
           <div class="breadcrumb-element">
-            <a href={crumb.path}>{crumb.displayName}</a>
-            {index !== crumbs.length - 1 && <p>{` ${options.spacerSymbol} `}</p>}
+            {crumb.path ? (
+              <a href={crumb.path}>{crumb.displayName}</a>
+            ) : (
+              <span aria-current="page">{crumb.displayName}</span>
+            )}
+            {index !== crumbs.length - 1 && <p aria-hidden="true">{` ${options.spacerSymbol} `}</p>}
           </div>
         ))}
       </nav>

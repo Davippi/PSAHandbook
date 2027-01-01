@@ -1,3 +1,4 @@
+import { SectionList } from "../SectionList"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "../types"
 
 import style from "../styles/listPage.scss"
@@ -34,6 +35,11 @@ export default ((opts?: Partial<FolderContentOptions>) => {
     const folder = trie.findNode(fileData.slug!.split("/"))
     if (!folder) {
       return null
+    }
+
+    if (!fileData.relativePath) {
+      const chain = trie.ancestryChain(fileData.slug!.split("/"))
+      return <SectionList folder={folder} parent={chain?.at(-2)} />
     }
 
     const allPagesInFolder: QuartzPluginData[] =

@@ -95,9 +95,10 @@ export default ((opts?: Partial<GraphOptions>) => {
           </button>
           <span class="psa-graph-footer">Prime Systems Academy</span>
         </div>
-        <div class="global-graph-outer">
+        <dialog class="global-graph-outer" aria-label="Full library graph">
+          <button type="button" class="close-graph" aria-label="Close graph">×</button>
           <div class="global-graph-container" data-cfg={JSON.stringify(globalGraph)}></div>
-        </div>
+        </dialog>
       </div>
     )
   }

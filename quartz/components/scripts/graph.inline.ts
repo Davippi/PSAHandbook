@@ -16,7 +16,7 @@ import {
 } from "d3"
 import { Text, Graphics, Application, Container, Circle } from "pixi.js"
 import { Group as TweenGroup, Tween as Tweened } from "@tweenjs/tween.js"
-import { registerEscapeHandler, removeAllChildren } from "./util"
+import { removeAllChildren } from "./util"
 import { FullSlug, SimpleSlug, getFullSlug, resolveRelative, simplifySlug } from "../../util/path"
 import { D3Config } from "../Graph"
 
@@ -186,9 +186,22 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   }
 
   const isLocalGraph = graph.classList.contains("graph-container")
-  const width = graph.offsetWidth || 248
-  const height = graph.offsetHeight || 258
+  let width = graph.clientWidth || 248
+  let height = graph.clientHeight || 258
   const showAllLocalLabels = isLocalGraph && graphData.nodes.length <= 9
+
+  // Degrees stay fixed while the force layout moves.
+  const radii = new Map<NodeData, number>()
+  function nodeRadius(d: NodeData) {
+    const cached = radii.get(d)
+    if (cached !== undefined) return cached
+    const numLinks = graphData.links.filter(
+      (l) => l.source.id === d.id || l.target.id === d.id,
+    ).length
+    const r = 3 + Math.sqrt(numLinks) + (d.id === slug ? 2 : 0)
+    radii.set(d, r)
+    return r
+  }
 
   // we virtualize the simulation and use pixi to actually render it
   const simulation: Simulation<NodeData, LinkData> = forceSimulation<NodeData>(graphData.nodes)
@@ -235,13 +248,6 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     } else {
       return computedStyleMap["--psa-graph-node"]
     }
-  }
-
-  function nodeRadius(d: NodeData) {
-    const numLinks = graphData.links.filter(
-      (l) => l.source.id === d.id || l.target.id === d.id,
-    ).length
-    return 3 + Math.sqrt(numLinks) + (d.id === slug ? 2 : 0)
   }
 
   let hoveredNodeId: string | null = null
@@ -486,12 +492,16 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   }
 
   let currentTransform = zoomIdentity
+  let autoFit = !isLocalGraph && enableZoom
+  let fitView: (() => void) | undefined
+  let resizeObserver: ResizeObserver | undefined
   if (enableDrag) {
     select<HTMLCanvasElement, NodeData | undefined>(app.canvas).call(
       drag<HTMLCanvasElement, NodeData | undefined>()
         .container(() => app.canvas)
         .subject(() => graphData.nodes.find((n) => n.id === hoveredNodeId))
         .on("start", function dragstarted(event) {
+          autoFit = false
           if (!event.active) simulation.alphaTarget(1).restart()
           event.subject.fx = event.subject.x
           event.subject.fy = event.subject.y
@@ -533,32 +543,66 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   }
 
   if (enableZoom) {
-    select<HTMLCanvasElement, NodeData>(app.canvas).call(
-      zoom<HTMLCanvasElement, NodeData>()
-        .extent([
-          [0, 0],
-          [width, height],
-        ])
-        .scaleExtent([0.25, 4])
-        .on("zoom", ({ transform }) => {
-          currentTransform = transform
-          stage.scale.set(transform.k, transform.k)
-          stage.position.set(transform.x, transform.y)
+    const canvas = select<HTMLCanvasElement, NodeData>(app.canvas)
+    const camera = zoom<HTMLCanvasElement, NodeData>()
+      .extent((): [[number, number], [number, number]] => [[0, 0], [width, height]])
+      .scaleExtent([isLocalGraph ? 0.25 : 0.02, 4])
+      .on("start", ({ sourceEvent }) => {
+        if (sourceEvent) autoFit = false
+      })
+      .on("zoom", ({ transform }) => {
+        currentTransform = transform
+        stage.scale.set(transform.k, transform.k)
+        stage.position.set(transform.x, transform.y)
+        if (autoFit) return
 
-          // zoom adjusts opacity of labels too
-          const scale = transform.k * opacityScale
-          let scaleOpacity = Math.max((scale - 1) / 3.75, 0)
-          const activeNodes = nodeRenderData.filter((n) => n.active).flatMap((n) => n.label)
-
-          for (const node of nodeRenderData) {
-            if (!activeNodes.includes(node.label)) {
-              node.label.alpha = showAllLocalLabels || node.simulationData.id === slug
-                ? 1
-                : Math.min(scaleOpacity, 1)
-            }
+        // zoom adjusts opacity of labels too
+        const scale = transform.k * opacityScale
+        let scaleOpacity = Math.max((scale - 1) / 3.75, 0)
+        const activeNodes = nodeRenderData.filter((n) => n.active).flatMap((n) => n.label)
+        for (const node of nodeRenderData) {
+          if (!activeNodes.includes(node.label)) {
+            node.label.alpha = showAllLocalLabels || node.simulationData.id === slug
+              ? 1
+              : Math.min(scaleOpacity, 1)
           }
-        }),
-    )
+        }
+      })
+    canvas.call(camera)
+
+    if (!isLocalGraph) {
+      // Fit the complete layout, including node radii, until the user takes
+      // control. Apply through D3 so wheel and drag start at the fitted view.
+      fitView = () => {
+        if (!autoFit || !graphData.nodes.length) return
+        let left = Infinity, right = -Infinity, top = Infinity, bottom = -Infinity
+        for (const node of graphData.nodes) {
+          const r = nodeRadius(node) + 2
+          const x = node.x ?? 0
+          const y = node.y ?? 0
+          left = Math.min(left, x - r)
+          right = Math.max(right, x + r)
+          top = Math.min(top, y - r)
+          bottom = Math.max(bottom, y + r)
+        }
+        const padding = Math.min(32, width * 0.07, height * 0.07)
+        const k = Math.min(scale, (width - 2 * padding) / (right - left),
+          (height - 2 * padding) / (bottom - top))
+        const transform = zoomIdentity.translate(width / 2, height / 2).scale(k)
+          .translate(-(width + left + right) / 2, -(height + top + bottom) / 2)
+        canvas.call(camera.transform, transform)
+      }
+      fitView()
+      simulation.on("tick.fit", fitView)
+      resizeObserver = new ResizeObserver(() => {
+        if (!graph.clientWidth || !graph.clientHeight) return
+        width = graph.clientWidth
+        height = graph.clientHeight
+        app.renderer.resize(width, height)
+        fitView?.()
+      })
+      resizeObserver.observe(graph)
+    }
   }
 
   // Small local graphs show their names immediately. Position labels around the
@@ -633,8 +677,9 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   requestAnimationFrame(animate)
   return () => {
     stopAnimation = true
+    resizeObserver?.disconnect()
     simulation.stop()
-    app.destroy()
+    app.destroy(true)
   }
 }
 
@@ -677,41 +722,50 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     document.removeEventListener("themechange", handleThemeChange)
   })
 
-  const containers = [...document.getElementsByClassName("global-graph-outer")] as HTMLElement[]
+  const containers = [...document.querySelectorAll<HTMLDialogElement>("dialog.global-graph-outer")]
+  let generation = 0
   async function renderGlobalGraph() {
-    const slug = getFullSlug(window)
-    for (const container of containers) {
-      container.classList.add("active")
-      const sidebar = container.closest(".sidebar") as HTMLElement
-      if (sidebar) {
-        sidebar.style.zIndex = "1"
-      }
-
-      const graphContainer = container.querySelector(".global-graph-container") as HTMLElement
-      registerEscapeHandler(container, hideGlobalGraph)
-      if (graphContainer) {
-        globalGraphCleanups.push(await renderGraph(graphContainer, slug))
-      }
+    if (containers.some((dialog) => dialog.open)) return
+    const current = ++generation
+    for (const dialog of containers) {
+      const graph = dialog.querySelector<HTMLElement>(".global-graph-container")
+      if (!graph) continue
+      dialog.showModal()
+      const cleanup = await renderGraph(graph, getFullSlug(window))
+      if (current === generation && dialog.open) globalGraphCleanups.push(cleanup)
+      else cleanup()
     }
   }
 
   function hideGlobalGraph() {
+    generation++
     cleanupGlobalGraphs()
-    for (const container of containers) {
-      container.classList.remove("active")
-      const sidebar = container.closest(".sidebar") as HTMLElement
-      if (sidebar) {
-        sidebar.style.zIndex = ""
-      }
-    }
+    for (const dialog of containers) dialog.close()
   }
 
-  async function shortcutHandler(e: HTMLElementEventMap["keydown"]) {
+  for (const dialog of containers) {
+    const close = dialog.querySelector(".close-graph")
+    const dismiss = (event: Event) => {
+      if (event.target === dialog || event.target === close) hideGlobalGraph()
+    }
+    dialog.addEventListener("click", dismiss)
+    dialog.addEventListener("cancel", hideGlobalGraph)
+    window.addCleanup(() => {
+      dialog.removeEventListener("click", dismiss)
+      dialog.removeEventListener("cancel", hideGlobalGraph)
+    })
+  }
+
+  function shortcutHandler(e: HTMLElementEventMap["keydown"]) {
+    // Other Quartz overlays prevent the native Escape action.
+    if (e.key === "Escape" && containers.some((dialog) => dialog.open)) {
+      e.preventDefault()
+      hideGlobalGraph()
+      return
+    }
     if (e.key === "g" && (e.ctrlKey || e.metaKey) && !e.shiftKey) {
       e.preventDefault()
-      const anyGlobalGraphOpen = containers.some((container) =>
-        container.classList.contains("active"),
-      )
+      const anyGlobalGraphOpen = containers.some((dialog) => dialog.open)
       anyGlobalGraphOpen ? hideGlobalGraph() : renderGlobalGraph()
     }
   }
@@ -726,6 +780,6 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
   window.addCleanup(() => {
     document.removeEventListener("keydown", shortcutHandler)
     cleanupLocalGraphs()
-    cleanupGlobalGraphs()
+    hideGlobalGraph()
   })
 })

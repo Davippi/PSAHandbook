@@ -26,13 +26,16 @@ export function pageResources(
   baseDir: FullSlug | RelativeURL,
   staticResources: StaticResources,
 ): StaticResources {
+  // Keep the theme and graph code in sync with the HTML across cached releases.
+  const revision = process.env.CF_PAGES_COMMIT_SHA?.slice(0, 12)
+  const version = revision ? "?v=" + revision : ""
   const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json")
   const contentIndexScript = `const fetchData = fetch("${contentIndexPath}").then(data => data.json())`
 
   const resources: StaticResources = {
     css: [
       {
-        content: joinSegments(baseDir, "index.css"),
+        content: joinSegments(baseDir, "index.css") + version,
       },
       ...staticResources.css,
     ],
@@ -54,7 +57,7 @@ export function pageResources(
   }
 
   resources.js.push({
-    src: joinSegments(baseDir, "postscript.js"),
+    src: joinSegments(baseDir, "postscript.js") + version,
     loadTime: "afterDOMReady",
     moduleType: "module",
     contentType: "external",

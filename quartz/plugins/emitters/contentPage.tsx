@@ -1,3 +1,4 @@
+import { prepareReading, publicationOrder } from "../../components/lessonIndex"
 import path from "path"
 import { QuartzEmitterPlugin } from "../types"
 import { QuartzComponentProps } from "../../components/types"
@@ -5,7 +6,7 @@ import HeaderConstructor from "../../components/Header"
 import BodyConstructor from "../../components/Body"
 import { pageResources, renderPage } from "../../components/renderPage"
 import { FullPageLayout } from "../../cfg"
-import { pathToRoot } from "../../util/path"
+import { FullSlug, pathToRoot } from "../../util/path"
 import { defaultContentPageLayout, sharedPageComponents } from "../../../quartz.layout"
 import { Content } from "../../components"
 import { styleText } from "util"
@@ -75,6 +76,14 @@ export const ContentPage: QuartzEmitterPlugin<Partial<FullPageLayout>> = (userOp
     },
     async *emit(ctx, content, resources) {
       const allFiles = content.map((c) => c[1].data)
+      const cleaned = prepareReading(content)
+      const history = await publicationOrder(allFiles)
+      yield write({
+        ctx,
+        slug: "static/lesson-order" as FullSlug,
+        ext: ".json",
+        content: JSON.stringify(history),
+      })
       let containsIndex = false
 
       for (const [tree, file] of content) {
@@ -85,7 +94,7 @@ export const ContentPage: QuartzEmitterPlugin<Partial<FullPageLayout>> = (userOp
 
         // only process home page, non-tag pages, and non-index pages
         if (slug.endsWith("/index") || slug.startsWith("tags/")) continue
-        yield processContent(ctx, tree, file.data, allFiles, opts, resources)
+        yield processContent(ctx, cleaned.get(tree) ?? tree, file.data, allFiles, opts, resources)
       }
 
       if (!containsIndex) {
@@ -97,24 +106,15 @@ export const ContentPage: QuartzEmitterPlugin<Partial<FullPageLayout>> = (userOp
         )
       }
     },
-    async *partialEmit(ctx, content, resources, changeEvents) {
+    async *partialEmit(ctx, content, resources) {
+      // A single change can affect neighboring lessons, backlinks and the homepage.
       const allFiles = content.map((c) => c[1].data)
-
-      // find all slugs that changed or were added
-      const changedSlugs = new Set<string>()
-      for (const changeEvent of changeEvents) {
-        if (!changeEvent.file) continue
-        if (changeEvent.type === "add" || changeEvent.type === "change") {
-          changedSlugs.add(changeEvent.file.data.slug!)
-        }
-      }
-
+      const cleaned = prepareReading(content)
+      await publicationOrder(allFiles)
       for (const [tree, file] of content) {
         const slug = file.data.slug!
-        if (!changedSlugs.has(slug)) continue
         if (slug.endsWith("/index") || slug.startsWith("tags/")) continue
-
-        yield processContent(ctx, tree, file.data, allFiles, opts, resources)
+        yield processContent(ctx, cleaned.get(tree) ?? tree, file.data, allFiles, opts, resources)
       }
     },
   }

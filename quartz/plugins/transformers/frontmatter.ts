@@ -1,3 +1,4 @@
+import lessonDescriptions from "./lessonDescriptions.json"
 import matter from "gray-matter"
 import remarkFrontmatter from "remark-frontmatter"
 import { QuartzTransformerPlugin } from "../types"
@@ -78,6 +79,12 @@ export const FrontMatter: QuartzTransformerPlugin<Partial<Options>> = (userOpts)
               data.title = "Welcome"
             } else {
               data.title = file.stem ?? i18n(cfg.configuration.locale).propertyDefaults.title
+            }
+
+            // Fill legacy gaps at build time. A synced description always wins.
+            if (!data.description?.trim() && file.data.relativePath) {
+              const fallback = (lessonDescriptions as Record<string, string>)[file.data.relativePath]
+              if (fallback) data.description = fallback
             }
 
             const tags = coerceToArray(coalesceAliases(data, ["tags", "tag"]))

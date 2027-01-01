@@ -1,3 +1,4 @@
+import { prepareImages } from "./articleImages"
 import { prepareReading, publicationOrder } from "../../components/lessonIndex"
 import path from "path"
 import { QuartzEmitterPlugin } from "../types"
@@ -76,6 +77,7 @@ export const ContentPage: QuartzEmitterPlugin<Partial<FullPageLayout>> = (userOp
     },
     async *emit(ctx, content, resources) {
       const allFiles = content.map((c) => c[1].data)
+      await prepareImages(ctx, content)
       const cleaned = prepareReading(content)
       const history = await publicationOrder(allFiles)
       yield write({
@@ -109,6 +111,7 @@ export const ContentPage: QuartzEmitterPlugin<Partial<FullPageLayout>> = (userOp
     async *partialEmit(ctx, content, resources) {
       // A single change can affect neighboring lessons, backlinks and the homepage.
       const allFiles = content.map((c) => c[1].data)
+      await prepareImages(ctx, content)
       const cleaned = prepareReading(content)
       await publicationOrder(allFiles)
       for (const [tree, file] of content) {

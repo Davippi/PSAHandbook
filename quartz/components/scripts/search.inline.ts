@@ -143,7 +143,7 @@ function highlightHTML(searchTerm: string, el: HTMLElement) {
   return html.body
 }
 
-async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: ContentIndex) {
+function setupSearch(searchElement: Element, currentSlug: FullSlug) {
   const container = searchElement.querySelector(".search-container") as HTMLElement
   if (!container) return
 
@@ -158,7 +158,9 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
   const searchLayout = searchElement.querySelector(".search-layout") as HTMLElement
   if (!searchLayout) return
 
-  const idDataMap = Object.keys(data) as FullSlug[]
+  let data: ContentIndex
+  let idDataMap: FullSlug[]
+  let queryId = 0
   const appendLayout = (el: HTMLElement) => {
     searchLayout.appendChild(el)
   }
@@ -177,6 +179,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
   }
 
   function hideSearch() {
+    queryId++
     container.classList.remove("active")
     searchBar.value = "" // clear the input when we dismiss the search
     if (sidebar) sidebar.style.zIndex = ""
@@ -194,6 +197,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
     if (sidebar) sidebar.style.zIndex = "1"
     container.classList.add("active")
     searchBar.focus()
+    void loadSearch().catch(() => {}) // Typing retries a failed preload.
   }
 
   let currentHover: HTMLInputElement | null = null
@@ -393,7 +397,27 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
 
   async function onType(e: HTMLElementEventMap["input"]) {
     if (!searchLayout || !index) return
-    currentSearchTerm = (e.target as HTMLInputElement).value
+    const request = ++queryId
+    const value = (e.target as HTMLInputElement).value
+    if (!value) {
+      searchLayout.classList.remove("display-results")
+      removeAllChildren(results)
+      return
+    }
+    if (!data) {
+      searchLayout.classList.add("display-results")
+      results.textContent = "Loading search…"
+      try {
+        const loaded = await loadSearch()
+        if (request !== queryId || !container.isConnected) return
+        data = loaded
+        idDataMap = Object.keys(data) as FullSlug[]
+      } catch {
+        if (request === queryId) results.textContent = "Search could not load. Type again to retry."
+        return
+      }
+    }
+    currentSearchTerm = value
     searchLayout.classList.toggle("display-results", currentSearchTerm !== "")
     searchType = currentSearchTerm.startsWith("#") ? "tags" : "basic"
 
@@ -434,6 +458,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
       })
     }
 
+    if (request !== queryId || !container.isConnected) return
     const getByField = (field: string): number[] => {
       const results = searchResults.filter((x) => x.field === field)
       return results.length === 0 ? [] : ([...results[0].result] as number[])
@@ -457,7 +482,6 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
   window.addCleanup(() => searchBar.removeEventListener("input", onType))
 
   registerEscapeHandler(container, hideSearch)
-  await fillDocument(data)
 }
 
 /**
@@ -465,9 +489,8 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
  * @param index index to fill
  * @param data data to fill index with
  */
-let indexPopulated = false
+
 async function fillDocument(data: ContentIndex) {
-  if (indexPopulated) return
   let id = 0
   const promises: Array<Promise<unknown>> = []
   for (const [slug, fileData] of Object.entries<ContentDetails>(data)) {
@@ -483,14 +506,27 @@ async function fillDocument(data: ContentIndex) {
   }
 
   await Promise.all(promises)
-  indexPopulated = true
+  return data
 }
 
-document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
+let searchReady: Promise<ContentIndex> | undefined
+function loadSearch() {
+  return (searchReady ??= fetch(searchIndexUrl)
+    .then((response) => {
+      if (!response.ok) throw new Error("Search index unavailable")
+      return response.json()
+    })
+    .then(fillDocument)
+    .catch((error) => {
+      searchReady = undefined
+      throw error
+    }))
+}
+
+document.addEventListener("nav", (e: CustomEventMap["nav"]) => {
   const currentSlug = e.detail.url
-  const data = await fetchData
   const searchElement = document.getElementsByClassName("search")
   for (const element of searchElement) {
-    await setupSearch(element, currentSlug, data)
+    setupSearch(element, currentSlug)
   }
 })

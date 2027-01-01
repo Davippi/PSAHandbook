@@ -117,7 +117,7 @@ article > h3 {font-size:1.18rem;letter-spacing:-.01em;}
 .callout {margin:1rem 0; border-radius:10px; padding:0 1rem 0.8rem;}
 .callout-title {font-weight:700; padding:.8rem 0;}
 .callout[data-callout="psa-cover"] {
-  background:linear-gradient(100deg,#101d38 12%,rgba(16,29,56,.96) 38%,rgba(16,29,56,.67) 75%,rgba(16,29,56,.36)),url("/static/psa/SF6%20Switchgear%20in%20Substation.png") center right / cover;
+  background:linear-gradient(100deg,#101d38 12%,rgba(16,29,56,.96) 38%,rgba(16,29,56,.67) 75%,rgba(16,29,56,.36)),url("/static/psa/switchgear.webp") center right / cover;
   border:1px solid #546989; border-radius:14px; color:#f1f5ff; padding:clamp(22px,3.2vw,44px); margin-top:12px;
 }
 .callout[data-callout="psa-cover"] .callout-title {color:#b8dfff;text-transform:uppercase;letter-spacing:.11em;font-size:.78rem;padding:0;}

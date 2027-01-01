@@ -137,6 +137,21 @@ export const ContentIndex: QuartzEmitterPlugin<Partial<Options>> = (opts) => {
         })
       }
 
+      // Explorer and graph only need the navigation fields. Keep the full index
+      // at its stable URL for search, older clients, and migration checks.
+      const navigation = Object.fromEntries(
+        Array.from(linkIndex, ([slug, { title, links, tags, filePath }]) => [
+          slug,
+          { slug, title, links, tags, filePath },
+        ]),
+      )
+      yield write({
+        ctx,
+        content: JSON.stringify(navigation),
+        slug: "static/navigation" as FullSlug,
+        ext: ".json",
+      })
+
       const fp = joinSegments("static", "contentIndex") as FullSlug
       const simplifiedIndex = Object.fromEntries(
         Array.from(linkIndex).map(([slug, content]) => {

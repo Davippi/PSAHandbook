@@ -29,8 +29,14 @@ export function pageResources(
   // Keep the theme and graph code in sync with the HTML across cached releases.
   const revision = process.env.CF_PAGES_COMMIT_SHA?.slice(0, 12)
   const version = revision ? "?v=" + revision : ""
-  const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json")
-  const contentIndexScript = `const fetchData = fetch("${contentIndexPath}").then(data => data.json())`
+  const navigationPath = joinSegments(baseDir, "static/navigation.json") + version
+  const searchPath = joinSegments(baseDir, "static/contentIndex.json") + version
+  // Resolve both URLs on first load, before SPA navigation changes the base URL.
+  const contentIndexScript = `const searchIndexUrl = new URL("${searchPath}", location.href).href;
+    const fetchData = fetch("${navigationPath}").then(r => {
+      if (!r.ok) throw Error(r.status);
+      return r.json()
+    }).catch(() => fetch(searchIndexUrl).then(r => r.json()))`
 
   const resources: StaticResources = {
     css: [

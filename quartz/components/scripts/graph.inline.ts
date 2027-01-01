@@ -317,7 +317,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     tweens.get("label")?.stop()
     const tweenGroup = new TweenGroup()
 
-    const defaultScale = 1 / scale
+    const defaultScale = isLocalGraph ? 1 / Math.min(scale, currentTransform.k) : 1 / scale
     const activeScale = defaultScale * 1.1
     for (const n of nodeRenderData) {
       const nodeId = n.simulationData.id
@@ -492,8 +492,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   }
 
   let currentTransform = zoomIdentity
-  let autoFit = !isLocalGraph && enableZoom
-  let fitView: (() => void) | undefined
+  let autoFit = enableZoom
   let resizeObserver: ResizeObserver | undefined
   if (enableDrag) {
     select<HTMLCanvasElement, NodeData | undefined>(app.canvas).call(
@@ -546,7 +545,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     const canvas = select<HTMLCanvasElement, NodeData>(app.canvas)
     const camera = zoom<HTMLCanvasElement, NodeData>()
       .extent((): [[number, number], [number, number]] => [[0, 0], [width, height]])
-      .scaleExtent([isLocalGraph ? 0.25 : 0.02, 4])
+      .scaleExtent([0.02, 4])
       .on("start", ({ sourceEvent }) => {
         if (sourceEvent) autoFit = false
       })
@@ -554,11 +553,16 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
         currentTransform = transform
         stage.scale.set(transform.k, transform.k)
         stage.position.set(transform.x, transform.y)
+        // Keep sidebar labels readable even on densely connected pages.
+        if (isLocalGraph) {
+          const labelScale = 1 / Math.min(scale, transform.k)
+          for (const node of nodeRenderData) node.label.scale.set(labelScale)
+        }
         if (autoFit) return
 
         // zoom adjusts opacity of labels too
-        const scale = transform.k * opacityScale
-        let scaleOpacity = Math.max((scale - 1) / 3.75, 0)
+        const labelZoom = transform.k * opacityScale
+        const scaleOpacity = Math.max((labelZoom - 1) / 3.75, 0)
         const activeNodes = nodeRenderData.filter((n) => n.active).flatMap((n) => n.label)
         for (const node of nodeRenderData) {
           if (!activeNodes.includes(node.label)) {
@@ -570,39 +574,43 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       })
     canvas.call(camera)
 
-    if (!isLocalGraph) {
-      // Fit the complete layout, including node radii, until the user takes
-      // control. Apply through D3 so wheel and drag start at the fitted view.
-      fitView = () => {
-        if (!autoFit || !graphData.nodes.length) return
-        let left = Infinity, right = -Infinity, top = Infinity, bottom = -Infinity
-        for (const node of graphData.nodes) {
-          const r = nodeRadius(node) + 2
-          const x = node.x ?? 0
-          const y = node.y ?? 0
-          left = Math.min(left, x - r)
-          right = Math.max(right, x + r)
-          top = Math.min(top, y - r)
-          bottom = Math.max(bottom, y + r)
-        }
-        const padding = Math.min(32, width * 0.07, height * 0.07)
-        const k = Math.min(scale, (width - 2 * padding) / (right - left),
-          (height - 2 * padding) / (bottom - top))
-        const transform = zoomIdentity.translate(width / 2, height / 2).scale(k)
-          .translate(-(width + left + right) / 2, -(height + top + bottom) / 2)
-        canvas.call(camera.transform, transform)
+    // Fit the complete layout, including node radii, until the user takes
+    // control. Apply through D3 so wheel and drag start at the fitted view.
+    const fitView = () => {
+      if (!autoFit || !graphData.nodes.length) return
+      let left = Infinity, right = -Infinity, top = Infinity, bottom = -Infinity
+      for (const node of graphData.nodes) {
+        const r = nodeRadius(node) + 2
+        const x = node.x ?? 0
+        const y = node.y ?? 0
+        left = Math.min(left, x - r)
+        right = Math.max(right, x + r)
+        top = Math.min(top, y - r)
+        bottom = Math.max(bottom, y + r)
       }
-      fitView()
-      simulation.on("tick.fit", fitView)
-      resizeObserver = new ResizeObserver(() => {
-        if (!graph.clientWidth || !graph.clientHeight) return
-        width = graph.clientWidth
-        height = graph.clientHeight
-        app.renderer.resize(width, height)
-        fitView?.()
-      })
-      resizeObserver.observe(graph)
+      // Leave space for the expand button and the PSA credit in the sidebar.
+      const padding = Math.min(32, width * 0.07, height * 0.07)
+      const padX = isLocalGraph ? Math.min(12, padding) : padding
+      const padY = isLocalGraph ? Math.min(36, height * 0.2) : padding
+      const k = Math.min(
+        scale,
+        (width - 2 * padX) / (right - left),
+        (height - 2 * padY) / (bottom - top),
+      )
+      const transform = zoomIdentity.translate(width / 2, height / 2).scale(k)
+        .translate(-(width + left + right) / 2, -(height + top + bottom) / 2)
+      canvas.call(camera.transform, transform)
     }
+    fitView()
+    simulation.on("tick.fit", fitView)
+    resizeObserver = new ResizeObserver(() => {
+      if (!graph.clientWidth || !graph.clientHeight) return
+      width = graph.clientWidth
+      height = graph.clientHeight
+      app.renderer.resize(width, height)
+      fitView()
+    })
+    resizeObserver.observe(graph)
   }
 
   // Small local graphs show their names immediately. Position labels around the
@@ -612,18 +620,25 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top
 
   function placeLocalLabels() {
+    // Label placement uses graph coordinates. Convert the visible canvas
+    // bounds back through the same transform used to fit, zoom and pan.
+    const minX = currentTransform.invertX(5)
+    const maxX = currentTransform.invertX(width - 5)
+    const minY = currentTransform.invertY(34)
+    const maxY = currentTransform.invertY(height - 32)
     const occupied: Rect[] = nodeRenderData.map((n) => {
       const r = nodeRadius(n.simulationData) + 2
       const { x, y } = n.gfx.position
       return { left: x - r, right: x + r, top: y - r, bottom: y + r }
     })
-    const ordered = [...nodeRenderData].sort((a, b) => {
+    const ordered = nodeRenderData.filter((n) => n.label.alpha > 0).sort((a, b) => {
       const priority = (n: NodeRenderData) =>
         n.simulationData.id === hoveredNodeId ? 2 : n.simulationData.id === slug ? 1 : 0
       return priority(b) - priority(a)
     })
     for (const n of ordered) {
       const { x, y } = n.gfx.position
+      if (x < minX || x > maxX || y < minY || y > maxY) continue
       const w = n.label.width
       const h = n.label.height
       const r = nodeRadius(n.simulationData) + 5
@@ -636,8 +651,8 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
         [x + r, y - r - h],
       ]
       const rects = candidates.map(([left, top]) => {
-        left = Math.max(5, Math.min(left, width - w - 5))
-        top = Math.max(26, Math.min(top, height - h - 26))
+        left = Math.max(minX, Math.min(left, maxX - w))
+        top = Math.max(minY, Math.min(top, maxY - h))
         return { left, top, right: left + w, bottom: top + h }
       })
       const best = rects.find((rect) => !occupied.some((other) => intersects(rect, other))) ?? rects[0]
@@ -658,7 +673,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       }
     }
 
-    if (showAllLocalLabels) placeLocalLabels()
+    if (isLocalGraph) placeLocalLabels()
 
     for (const l of linkRenderData) {
       const linkData = l.simulationData

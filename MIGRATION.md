@@ -20,3 +20,27 @@ The custom theme is Quartz v4.5.1. This branch replaces only the public library;
 - One-time migration: from a separate checkout of this branch run `python3 tools/mark-vault-published.py "/path/to/PSA Docs"` (Python 3.9+). This checks paths against the original list, not whether local edits are public. Back up the vault, review changes and exclusions, and only then repeat with `--apply` to flag eligible notes. Do not rerun after intentional removals. The script leaves Obsidian Publish's key alone, stops for conflicting flags and only handles listed paths. It does not publish.
 - Use the ribbon button to review and publish selected changes. Review the actual diff and attachments, especially on the first sync: imported links and media paths were normalized and local edits could contain private information. A public repository exposes raw Markdown and Git history. Unpublishing removes the current repository copy, not the local note or Git history.
 - Keep Welcome.md in the vault. The build copies it as index.md for the homepage; no vault rename is needed.
+
+## Legacy redirects on the production library
+
+The Cloudflare account rule **PSA Library legacy links** uses the list
+`psa_library_legacy`. The headerless CSV in `migration/psa_library_legacy.csv`
+is the import snapshot. These are exact 301s for docs.primesystemsacademy.com
+with query strings preserved. No other subdomains or subpaths are matched.
+
+The migration checked 1,983 original URL spellings. Cloudflare accepted 1,931
+entries after combining equivalent punctuation. Live requests confirmed that
+1,927 original paths redirected directly at the edge. The remaining 56
+encoded spellings in `migration/pages-fallbacks.json` must stay on Pages,
+including four which were accepted in the list but did not match in live tests.
+The build keeps new legacy paths in Pages by default. Ordinary new articles
+do not need redirect entries. Staging retains the full old rule set.
+
+To update an existing destination, update the live list and its CSV snapshot
+together. Review list entries when retiring a note. Check every original URL,
+including plus signs, %20 and encoded punctuation, and verify its 301 target
+and the target's 200 response. A saved list entry alone does not prove a match.
+
+For rollback set `PSA_RESTORE_PAGES_REDIRECTS=1` in the production Pages build
+environment and redeploy. Verify the full rule set fits the Pages limit and the
+deployment succeeded before disabling the account rule. Keep the list for recovery.

@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.parse import urlsplit,unquote,unquote_plus,quote,quote_plus
 from html.parser import HTMLParser
 import xml.etree.ElementTree as ET
-import json,os,hashlib
+import csv,json,os,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 DIST=ROOT/'dist'
 legacy=json.loads((ROOT/'migration/legacy-urls.json').read_text())
@@ -80,10 +80,35 @@ for name,path in aliases.items():
     if path not in legacy.values():raise SystemExit('Unknown historical note '+path)
     if path not in all_canonicals:continue
     add_redirect('/'+quote_plus(name,safe="/-._~!'()"),all_canonicals[path])
-# Include old Welcome and all exact historic plus-space URL paths. No chain or loop.
-assert len(redirects)<=2000, f'{len(redirects)} redirects exceeds Cloudflare Pages static limit'
+# Preserve the complete redirect map for verification and rollback. Only retire
+# Pages rules whose exact source AND destination were verified at Cloudflare.
 assert not any(dst in redirects for dst in redirects.values()),'Redirect chain detected'
-(DIST/'_redirects').write_text(''.join(f'{a} {b} 301\n' for a,b in sorted(redirects.items())))
+bulk={}
+bulk_host='docs.primesystemsacademy.com'
+with (ROOT/'migration/psa_library_legacy.csv').open(encoding='utf-8',newline='') as handle:
+    for row in csv.reader(handle):
+        src,dst,*flags=row
+        if (not src.startswith(bulk_host+'/') or not dst.startswith('https://'+bulk_host+'/')
+            or flags!=['301','TRUE','FALSE','FALSE','FALSE']):
+            raise SystemExit('Unexpected Bulk Redirect host or settings: '+src)
+        path=src[len(bulk_host):]
+        if path in bulk or unquote(path) in canonical_paths:
+            raise SystemExit('Duplicate or conflicting Bulk Redirect: '+src)
+        bulk[path]=urlsplit(dst).path
+fallbacks=set(json.loads((ROOT/'migration/pages-fallbacks.json').read_text()))
+pages=dict(redirects)
+if mode=='production' and os.environ.get('PSA_RESTORE_PAGES_REDIRECTS')!='1':
+    for path,target in bulk.items():
+        if path in redirects and redirects[path]!=target:
+            raise SystemExit('Update the live Bulk Redirect and its CSV before changing '+path)
+        if path not in fallbacks:
+            pages.pop(path,None)
+    retired_bulk=set(bulk)-set(redirects)
+    if retired_bulk:
+        print(f'Warning: review {len(retired_bulk)} Cloudflare sources for removed notes.')
+if len(pages)>2000:
+    raise SystemExit(f'{len(pages)} redirects exceeds Cloudflare Pages static limit')
+(DIST/'_redirects').write_text(''.join(f'{a} {b} 301\n' for a,b in sorted(pages.items())))
 # Sitemap uses the canonical URL emitted in each real content page, rather than a second URL serializer.
 # Do not invent lastmod dates from migration file timestamps.
 ns='http://www.sitemaps.org/schemas/sitemap/0.9'
@@ -92,7 +117,7 @@ root=ET.Element(f'{{{ns}}}urlset')
 for url in sorted(all_canonicals.values()):
     ET.SubElement(ET.SubElement(root,f'{{{ns}}}url'),f'{{{ns}}}loc').text=url
 ET.ElementTree(root).write(DIST/'sitemap.xml',encoding='utf-8',xml_declaration=True)
-summary={'mode':mode,'host':host,'current_published_notes':len(legacy),'built_notes':len(byfile),'canonical_count':len(all_canonicals),'legacy_redirects':len(redirects),'missing':missing}
+summary={'mode':mode,'host':host,'current_published_notes':len(legacy),'built_notes':len(byfile),'canonical_count':len(all_canonicals),'legacy_redirects':len(redirects),'bulk_covered':len(redirects)-len(pages),'pages_redirects':len(pages),'missing':missing}
 (ROOT/'migration/build-check.json').write_text(json.dumps(summary,indent=2))
 (ROOT/'migration/url-map.json').write_text(json.dumps(canonical_by_legacy,indent=2,ensure_ascii=False))
 print(json.dumps(summary))

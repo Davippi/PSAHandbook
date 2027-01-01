@@ -114,11 +114,16 @@ button.desktop-explorer {
   overflow-y: auto;
   margin-top: 0.5rem;
 
+  // Nested folder lists clip when collapsed. Let trackpad gestures pass
+  // through those lists and stop only at the actual scrolling menu.
+  & > .explorer-ul {
+    overscroll-behavior: contain;
+  }
+
   & ul {
     list-style: none;
     margin: 0;
     padding: 0;
-    overscroll-behavior: contain;
 
     & li > a {
       color: var(--dark);

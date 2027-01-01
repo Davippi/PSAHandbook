@@ -1,3 +1,4 @@
+import { PSASocial } from "./quartz/plugins/emitters/psaSocial"
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
 
@@ -86,8 +87,7 @@ const config: QuartzConfig = {
       Plugin.Static(),
       Plugin.Favicon(),
       Plugin.NotFoundPage(),
-      // Comment out CustomOgImages to speed up build time
-      // Preview uses the custom brand assets, not generated social cards.
+      PSASocial(),
     ],
   },
 }
